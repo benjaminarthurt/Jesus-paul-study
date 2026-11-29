@@ -3,16 +3,104 @@ import Base from "../../layouts/Base.astro";
 import teachings from "../../../research/index/pauline-teachings.json";
 import passages from "../../../research/index/passages.json";
 import books from "../../../research/index/books.json";
-const parents = new Map(passages.map(p=>[p.id,p]));
-const names = new Map(books.map(b=>[b.id,b.title]));
-const groups = books.filter(b=>teachings.some(t=>t.bookId===b.id));
+import { corpusLabels } from "../../lib/passage-search.mjs";
+const parents = new Map(passages.map(p => [p.id, p]));
+const groups = books.filter(b => teachings.some(t => t.bookId === b.id));
+const forms = [...new Set(teachings.map(t => t.teachingType))].sort();
+const voices = [...new Set(teachings.map(t => t.attribution))].sort();
+const words = (value: string) => value.replaceAll("-", " ");
 ---
-<Base title="Pauline teaching catalog" description="Draft teaching candidates from thirteen traditionally attributed Pauline letters.">
+<Base title="Pauline teaching catalog" description="Browse draft teaching units by letter, authorship, attributed voice and literary form.">
   <h1>Pauline teaching catalog</h1>
-  <p class="lead">Teaching candidates arranged by letter and verse. Disputed authorship is explicitly distinguished from undisputed letters.</p>
-  <p class="warning">Draft editorial paraphrases, not verified quotations or an exhaustive concordance. A documented English-text inspection covers only the cited passage. Greek, textual and scholarly review remain separate.</p>
+  <p class="lead">Explore {teachings.length} teaching candidates across {groups.length} letters. Each entry links to the chapter inspected and the editorial decision about the passage.</p>
+  <p class="warning">The titles are draft paraphrases. An English passage inspection leaves Greek, textual and independent scholarly review open.</p>
   <p><a href="/teachings/">Browse teachings attributed to Jesus</a></p>
-  <p>{teachings.length} candidates across {groups.length} letters.</p>
-  <nav aria-label="Letters">{groups.map(b=><p><a href={'#'+b.id}>{b.title}</a></p>)}</nav>
-  {groups.map(b=><section id={b.id}><h2>{b.title}</h2><div class="card-grid">{teachings.filter(t=>t.bookId===b.id).sort((a,b)=>a.chapter-b.chapter || a.startVerse-b.startVerse || a.endVerse-b.endVerse).map(t=><article class="card" id={t.id}><div class="meta"><strong>{names.get(t.bookId)} {t.chapter}:{t.startVerse}{t.startVerse===t.endVerse?'':'–'+t.endVerse}</strong><span>{t.sourceLayer}</span><span>{t.status}</span></div><h3><a href={"/pauline-teachings/" + t.id + "/"}>{t.title}</a></h3><p>{t.attribution.replaceAll('-',' ')} · {t.teachingType?.replaceAll('-',' ') ?? 'form pending'}</p>{'attributionNote' in t && <p class="warning">{t.attributionNote}</p>}<p>{parents.get(t.passageId)?.summary}</p><p><a href={'/passages/'+t.passageId+'/'}>Parent passage</a> · <a href={t.sourceUrl}>Read source chapter</a></p></article>)}</div></section>)}
+
+  <form id="catalog-filters" class="panel" aria-label="Filter Pauline teachings" hidden>
+    <div class="study-controls">
+      <label>Reference or words<input type="search" name="q" placeholder="e.g. Galatians 1:20 or witness" /></label>
+      <label><span id="label-book">Letter</span><select name="book" aria-labelledby="label-book"><option value="">All letters</option>
+        {groups.map(b => <option value={b.id}>{b.title}</option>)}
+      </select></label>
+      <label><span id="label-corpus">Authorship</span><select name="corpus" aria-labelledby="label-corpus"><option value="">All authorship groups</option>
+        {["paul-undisputed","paul-disputed"].map(k => <option value={k}>{corpusLabels[k]}</option>)}
+      </select></label>
+      <label><span id="label-voice">Attributed voice</span><select name="voice" aria-labelledby="label-voice"><option value="">All voices</option>
+        {voices.map(v => <option value={v}>{words(v)}</option>)}
+      </select></label>
+      <label><span id="label-form">Literary form</span><select name="form" aria-labelledby="label-form"><option value="">All forms</option>
+        {forms.map(v => <option value={v}>{words(v)}</option>)}
+      </select></label>
+    </div>
+    <button type="reset">Clear filters</button>
+  </form>
+  <p id="catalog-count" role="status" aria-live="polite">{teachings.length} records shown</p>
+  <nav aria-label="Letters"><ul>{groups.map(b => <li data-letter={b.id}><a href={"#" + b.id}>{b.title}</a></li>)}</ul></nav>
+  {groups.map(b => <section id={b.id} data-catalog-group><h2>{b.title}</h2><div class="card-grid">
+    {teachings.filter(t => t.bookId === b.id).sort((a,b) => a.chapter-b.chapter || a.startVerse-b.startVerse || a.endVerse-b.endVerse).map(t =>
+      <article class="card teaching-card" id={t.id} data-book={b.id} data-corpus={t.sourceLayer} data-form={t.teachingType} data-voice={t.attribution}>
+        <div class="meta"><strong>{b.title} {t.chapter}:{t.startVerse}{t.startVerse !== t.endVerse && "–" + t.endVerse}</strong>
+          <span>{corpusLabels[t.sourceLayer]}</span><span>{t.status}</span></div>
+        <h3><a href={"/pauline-teachings/" + t.id + "/"}>{t.title}</a></h3>
+        <p>{words(t.attribution)} · {words(t.teachingType)}</p>
+        {t.attributionNote && <p class="warning">{t.attributionNote}</p>}
+        <p>{parents.get(t.passageId)?.summary}</p>
+        <p><a href={"/passages/" + t.passageId + "/"}>Parent passage</a> · <a href={t.sourceUrl}>Read source chapter</a></p>
+      </article>)}
+  </div></section>)}
+  <script>
+    import { matchesPassage, normalizeQuery } from "../../lib/passage-search.mjs";
+    const form = document.querySelector<HTMLFormElement>("#catalog-filters")!;
+    const fields = [...form.querySelectorAll<HTMLInputElement | HTMLSelectElement>("[name]")];
+    const cards = [...document.querySelectorAll<HTMLElement>("[data-voice]")].map(card => ({
+      card, record: {...card.dataset, search: normalizeQuery(card.innerText)}
+    }));
+    const groups = [...document.querySelectorAll<HTMLElement>("[data-catalog-group]")];
+    const jumps = [...document.querySelectorAll<HTMLElement>("[data-letter]")];
+    function apply(write: boolean) {
+      const filters = Object.fromEntries(fields.map(f => [f.name, f.value.trim()]));
+      const visibleBooks = new Set<string>();
+      let count = 0;
+      for (const {card, record} of cards) {
+        const visible = matchesPassage(record, {query: filters.q, book: filters.book, corpus: filters.corpus}) &&
+          (!filters.voice || record.voice === filters.voice) && (!filters.form || record.form === filters.form);
+        card.hidden = !visible;
+        if (visible) {
+          visibleBooks.add(card.dataset.book!);
+          count++;
+        }
+      }
+      for (const group of groups) group.hidden = !visibleBooks.has(group.id);
+      for (const jump of jumps) jump.hidden = !visibleBooks.has(jump.dataset.letter!);
+      document.querySelector("#catalog-count")!.textContent = count === 0 ? "No records match these filters." :
+        count + (count === 1 ? " record shown" : " records shown");
+      if (write) {
+        const url = new URL(location.href);
+        for (const [key,value] of Object.entries(filters)) {
+          if (value) url.searchParams.set(key, value);
+          else url.searchParams.delete(key);
+        }
+        url.hash = "";
+        history.replaceState(null, "", url);
+      }
+    }
+    function restore() {
+      const params = new URLSearchParams(location.search);
+      for (const field of fields) {
+        field.value = params.get(field.name) ?? "";
+        if (field instanceof HTMLSelectElement && field.selectedIndex < 0) field.selectedIndex = 0;
+      }
+      apply(false);
+    }
+    form.addEventListener("input", () => apply(true));
+    form.addEventListener("submit", event => { event.preventDefault(); apply(true); });
+    form.addEventListener("reset", event => {
+      event.preventDefault();
+      for (const field of fields) field.value = "";
+      apply(true);
+    });
+    window.addEventListener("popstate", restore);
+    restore();
+    form.hidden = false;
+  </script>
 </Base>

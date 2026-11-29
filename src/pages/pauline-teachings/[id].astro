@@ -24,8 +24,8 @@ const topics = await getCollection("topics");
     <h1>{teaching.title}</h1>
     <dl class="source-facts">
       <div><dt>Authorship</dt><dd>{teaching.sourceLayer === "paul-disputed" ? "Disputed Pauline authorship" : "Generally undisputed Pauline letter"}</dd></div>
-      <div><dt>Attributed voice</dt><dd>{teaching.attribution.replaceAll("-", " ")}</dd></div>
-      <div><dt>Literary form</dt><dd>{teaching.teachingType?.replaceAll("-", " ") ?? "Awaiting assessment"}</dd></div>
+      <div><dt>Attributed voice</dt><dd><a href={`/pauline-teachings/?voice=${teaching.attribution}`}>{teaching.attribution.replaceAll("-", " ")}</a></dd></div>
+      <div><dt>Literary form</dt><dd><a href={`/pauline-teachings/?form=${teaching.teachingType}`}>{teaching.teachingType.replaceAll("-", " ")}</a></dd></div>
       <div><dt>Primary source</dt><dd><a href={teaching.sourceUrl}>Read {book.title} {teaching.chapter} in WEBP</a></dd></div>
     </dl>
     {teaching.attributionNote && <p class="warning">{teaching.attributionNote}</p>}
