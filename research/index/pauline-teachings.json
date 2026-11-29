@@ -9945,5 +9945,62 @@
     "topics": [
       "inclusion"
     ]
+  },
+  {
+    "id": "2co-t-02-05-06",
+    "passageId": "2co-02-05-11",
+    "bookId": "2co",
+    "chapter": 2,
+    "startVerse": 5,
+    "endVerse": 6,
+    "title": "The sanction imposed by the many has been sufficient",
+    "sourceLayer": "paul-undisputed",
+    "attribution": "letter-discourse",
+    "topics": [
+      "forgiveness"
+    ],
+    "status": "draft",
+    "sourceUrl": "https://ebible.org/engwebp/2CO02.htm",
+    "granularity": "selected-unit",
+    "teachingType": "doctrinal-argument",
+    "attributionNote": "The author evaluates an action already taken. The offense and the parties remain unnamed."
+  },
+  {
+    "id": "2co-t-02-07-08",
+    "passageId": "2co-02-05-11",
+    "bookId": "2co",
+    "chapter": 2,
+    "startVerse": 7,
+    "endVerse": 8,
+    "title": "Forgive, comfort and reaffirm love to prevent overwhelming grief",
+    "sourceLayer": "paul-undisputed",
+    "attribution": "letter-discourse",
+    "topics": [
+      "forgiveness"
+    ],
+    "status": "draft",
+    "sourceUrl": "https://ebible.org/engwebp/2CO02.htm",
+    "granularity": "selected-unit",
+    "teachingType": "exhortation",
+    "attributionNote": "The appeals address the community. Excessive grief is the danger identified for the person who was punished."
+  },
+  {
+    "id": "2co-t-02-09-11",
+    "passageId": "2co-02-05-11",
+    "bookId": "2co",
+    "chapter": 2,
+    "startVerse": 9,
+    "endVerse": 11,
+    "title": "Paul joins the community’s forgiveness in the presence of Christ",
+    "sourceLayer": "paul-undisputed",
+    "attribution": "letter-discourse",
+    "topics": [
+      "forgiveness"
+    ],
+    "status": "draft",
+    "sourceUrl": "https://ebible.org/engwebp/2CO02.htm",
+    "granularity": "selected-unit",
+    "teachingType": "doctrinal-argument",
+    "attributionNote": "Paul speaks about his own forgiveness and the purpose of his earlier letter. No speech by Christ is reported."
   }
 ]

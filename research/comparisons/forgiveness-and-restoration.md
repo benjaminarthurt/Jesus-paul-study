@@ -3,8 +3,9 @@ title: Forgiveness, Restoration, and Community Discipline
 summary: Do Paul's disciplinary instructions conflict with Jesus' teachings on repeated forgiveness and reconciliation?
 status: draft
 jesus: [mt-06-05-15, mt-18-15-20, mt-18-21-35, lk-17-01-10, lk-06-37-42]
-paul: [1co-05-01-13, 2co-02-05-11, ro-12-14-21]
-sourceIds: [web-protestant-66]
+paul: [1co-05-01-13, 2co-02-05-11, ro-12-14-21, 2co-07-02-16]
+sourceIds: [web-protestant-66, net-matthew18-correction, sblgnt-forgiveness-luke17, sblgnt-forgiveness-2cor2, kruse-corinthian-offender, usccb-corinthian-offender]
+reviewIds: [corinthian-community-boundaries, schleitheim-discipline]
 classification: different-emphasis
 context: [eph-04-25-32, 2ti-02-22-26]
 ---
@@ -32,12 +33,17 @@ context: [eph-04-25-32, 2ti-02-22-26]
 
 Forgiveness does not necessarily entail immediate restoration of trust, removal of protective boundaries, or abandonment of legal accountability. Ancient assembly discipline cannot be transferred directly into modern criminal justice or safeguarding policies without additional ethical and historical argument.
 
-## Verification queue
+## Who must act, and at what point?
 
-Compare Greek terminology for forgiveness, repentance and restoration; investigate Matthew 18's community context and the Corinthian offender identification debate; consult competing scholarly treatments and obtain independent review.
+Matthew 18:15 opens differently across witnesses. WEBP specifies a wrong against the person addressed. The NET editors favor the shorter reading, in which the wrong has no stated object, and report that NA28 brackets the phrase. Either reading calls for private correction first and escalation if the person refuses to listen. Peter's question in verse 21 expressly concerns a wrong against himself. A private injury and a matter before the whole assembly can overlap, but their relationship in verse 15 partly depends on the reading adopted. [Matthew 18:15–20](/teachings/mt-s-18-15-20/) · [Peter's question and Jesus' answer](/teachings/mt-s-18-21-22/) · [Textual note and access scope](/sources/#source-net-matthew18-correction)
 
-**Disposition:** different emphasis with substantial agreement; possible tensions in disciplinary practice remain open. Primary-text draft only.
+Luke 17:3 places the command **ἄφες** after a condition about repentance. In verse 4 Jesus depicts a person returning and saying that they repent, even repeatedly on the same day. In 2 Corinthians 2:7 Paul pairs **χαρίσασθαι** with **παρακαλέσαι**, joining forgiveness to an act of comfort. His stated reason is the danger of overwhelming sorrow. The verbs and situations differ, yet each text asks the addressee to do something for the wrongdoer. Luke leaves open how to respond when a person never returns. Paul gives no speech of repentance to the individual in this passage. [Luke 17:3–4](/passages/lk-17-01-10/#unit-3-4-instruction) · [Paul's appeal to the assembly](/pauline-teachings/2co-t-02-07-08/)
 
+## Is Paul reversing his own decision?
+
+In 1 Corinthians 5 Paul calls for removal in a specified sexual misconduct case. In 2 Corinthians 2 he considers a sanction sufficient. Identifying the two offenders would allow a reader to trace exclusion followed by restoration. Colin Kruse makes that case with a further premise: the same person subsequently challenged Paul personally. Kruse identifies the person's repentance as part of his reconstruction. The USCCB note to 2 Corinthians 2 leaves the occasion of the hurt open. In 2 Corinthians 7:8–12 the people addressed in the plural respond to Paul's letter with earnestness. Their response does not establish what the unnamed individual said or did. The case for ending the sanction in chapter 2 stands even if the cases involved different people. [Discipline in Corinth](/pauline-teachings/1co-t-05-01-05/) · [Assessment of the sanction](/pauline-teachings/2co-t-02-05-06/) · [The community's response](/pauline-teachings/2co-t-07-08-11/) · [Kruse's argument](/sources/#source-kruse-corinthian-offender) · [USCCB edition note](/sources/#source-usccb-corinthian-offender)
+
+**Different emphasis** remains the draft classification. A real practical tension arises if repeated personal forgiveness is understood to require continued membership in every circumstance. Matthew's own escalation procedure weighs against that premise. Independent scholarly review and direct manuscript inspection remain open.
 
 ## Disputed-authorship contextual witnesses
 

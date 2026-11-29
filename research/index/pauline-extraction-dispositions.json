@@ -1256,13 +1256,16 @@
     "passageId": "2co-02-05-11",
     "disposition": "selected-candidates",
     "teachingIds": [
-      "2co-t-02-05-11"
+      "2co-t-02-05-11",
+      "2co-t-02-05-06",
+      "2co-t-02-07-08",
+      "2co-t-02-09-11"
     ],
     "reviewStatus": "pending",
-    "note": "The punishment by the majority is treated as sufficient. Paul requests comfort, forgiveness and reaffirmation of love.",
+    "note": "The broad passage remains a citation for the entire appeal. Verses 5–6 assess the sanction, 7–8 direct the assembly to forgive and comfort, and 9–11 explain Paul’s writing and participation in forgiveness. Paul does not name the offender.",
     "primaryTextCheck": {
       "edition": "WEBP",
-      "date": "2026-11-26",
+      "date": "2026-11-29",
       "scope": "English passage in chapter context",
       "chapterUrls": [
         "https://ebible.org/engwebp/2CO02.htm"

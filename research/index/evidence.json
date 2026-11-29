@@ -599,11 +599,12 @@
       "1co-05-01-13"
     ],
     "sourceIds": [
-      "web-protestant-66"
+      "web-protestant-66",
+      "net-matthew18-correction"
     ],
     "observation": "Matthew describes escalating responses to wrongdoing; Paul directs exclusion in a specific misconduct case.",
     "alternateReading": "The procedures and grounds for exclusion differ across the two settings.",
-    "limitation": "Neither passage supplies a comprehensive modern safeguarding policy."
+    "limitation": "Matthew 18:15 has a variant concerning who was wronged. In either reading the named stages belong to this community procedure. Whether it applies to a particular civil or institutional duty requires further argument."
   },
   {
     "id": "forgiveness-and-restoration-restoration",
@@ -618,11 +619,15 @@
       "2co-02-05-11"
     ],
     "sourceIds": [
-      "web-protestant-66"
+      "web-protestant-66",
+      "sblgnt-forgiveness-luke17",
+      "sblgnt-forgiveness-2cor2",
+      "kruse-corinthian-offender",
+      "usccb-corinthian-offender"
     ],
     "observation": "Jesus urges repeated forgiveness; Paul urges comfort and renewed love after punishment.",
-    "alternateReading": "Luke explicitly mentions repentance while Paul's immediate concern is excessive sorrow.",
-    "limitation": "The identity of the offender in the two Corinthian letters is disputed."
+    "alternateReading": "Luke’s example puts a profession of repentance in the offender’s mouth. Paul judges a sanction sufficient and fears the consequence of continued sorrow. Neither text states that the injured party must meet the offender.",
+    "limitation": "Second Corinthians 7:12 distinguishes the person who did wrong from the person wronged but names neither. Kruse proposes the same person as in 1 Corinthians 5 with a further offense. The identification remains disputed."
   },
   {
     "id": "salvation-and-judgment-works-faith",

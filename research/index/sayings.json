@@ -5096,11 +5096,18 @@
         "reference": "Matthew 18:6–7",
         "relationship": "related",
         "status": "candidate"
+      },
+      {
+        "bookId": "mt",
+        "reference": "Matthew 18:21–22",
+        "relationship": "related",
+        "status": "candidate"
       }
     ],
     "status": "draft",
     "sourceEdition": "World English Bible (Protestant edition)",
-    "sourceUrl": "https://ebible.org/engwebp/LUK17.htm"
+    "sourceUrl": "https://ebible.org/engwebp/LUK17.htm",
+    "caution": "In verse 4 Jesus voices the returning person’s declaration of repentance inside an example. The request for more faith in verse 5 belongs to the apostles."
   },
   {
     "id": "lk-s-17-14-19",
@@ -11612,7 +11619,8 @@
     ],
     "status": "draft",
     "sourceEdition": "World English Bible (Protestant edition)",
-    "sourceUrl": "https://ebible.org/engwebp/MAT18.htm"
+    "sourceUrl": "https://ebible.org/engwebp/MAT18.htm",
+    "caution": "In Matthew 18:15 WEBP specifies an offense against the person addressed. The NET note reports witnesses omitting “against you,” including Sinaiticus and Vaticanus. The shorter reading leaves the injured party unspecified. The witness report comes from the edition note."
   },
   {
     "id": "mt-s-18-21-22",

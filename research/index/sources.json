@@ -780,5 +780,71 @@
     "accessScope": "selected-excerpt",
     "location": "Volume 70, article 2715. Publisher abstract and final discussion of the harvest, sharing and exploitation.",
     "note": "Used for a proposed historical reconstruction of the story before its narrative explanation. The economic reconstruction and sources cited by the author were not independently verified."
+  },
+  {
+    "id": "net-matthew18-correction",
+    "type": "primary-edition",
+    "author": "NET Bible translation team",
+    "title": "NET Bible, Matthew 18 with textual notes",
+    "publisher": "Biblical Studies Press",
+    "url": "https://www.biblegateway.com/passage/?search=Matthew+18&version=NET",
+    "location": "Matthew 18:15, text-critical note on the words specifying the injured party.",
+    "note": "The apparatus and witness reports are cited through the NET editors. No manuscript was independently inspected.",
+    "accessScope": "selected-excerpt"
+  },
+  {
+    "id": "sblgnt-forgiveness-luke17",
+    "type": "primary-edition",
+    "author": "Michael W. Holmes, editor",
+    "title": "SBL Greek New Testament, Luke 17",
+    "publisher": "Society of Biblical Literature and Logos Bible Software",
+    "url": "https://www.biblegateway.com/passage/?search=Luke+17&version=SBLGNT",
+    "location": "Verses 3–4.",
+    "note": "Greek wording of rebuke, forgiveness or consolation inspected. No manuscript collation.",
+    "accessScope": "selected-excerpt"
+  },
+  {
+    "id": "sblgnt-forgiveness-2cor2",
+    "type": "primary-edition",
+    "author": "Michael W. Holmes, editor",
+    "title": "SBL Greek New Testament, 2 Corinthians 2",
+    "publisher": "Society of Biblical Literature and Logos Bible Software",
+    "url": "https://www.biblegateway.com/passage/?search=2+Corinthians+2&version=SBLGNT",
+    "location": "Verses 5–9.",
+    "note": "Greek wording of rebuke, forgiveness or consolation inspected. No manuscript collation.",
+    "accessScope": "selected-excerpt"
+  },
+  {
+    "id": "kruse-corinthian-offender",
+    "type": "peer-reviewed-article",
+    "author": "Colin G. Kruse",
+    "title": "The Offender and the Offence in 2 Corinthians 2:5 and 7:12",
+    "publisher": "The Evangelical Quarterly",
+    "url": "https://biblicalstudies.org.uk/pdf/eq/1988-2_129.pdf",
+    "location": "1988, pp. 129–139. Opening statement and conclusion on p. 139 inspected.",
+    "note": "Kruse identifies the person across the letters but proposes a further personal offense against Paul. The conclusion calls the reconstruction plausible and acknowledges the limits of proof.",
+    "accessScope": "selected-excerpt"
+  },
+  {
+    "id": "usccb-corinthian-offender",
+    "type": "primary-edition",
+    "author": "United States Conference of Catholic Bishops, publisher",
+    "title": "2 Corinthians 2, text and explanatory notes",
+    "publisher": "USCCB",
+    "url": "https://bible.usccb.org/bible/2corinthians/2",
+    "location": "Notes on 2:3–4 and 2:5–11.",
+    "note": "The edition presents the occasion of the pain as unclear and reports a possible challenge to Paul’s authority. This is an editorial note distinct from the biblical text.",
+    "accessScope": "selected-excerpt"
+  },
+  {
+    "id": "schleitheim-ban-text",
+    "type": "primary-edition",
+    "author": "Schleitheim assembly",
+    "title": "Schleitheim Articles, II–III",
+    "publisher": "German History in Documents and Images",
+    "url": "https://germanhistorydocs.org/en/from-the-reformations-to-the-thirty-years-war-1500-1648/an-anabaptist-confession-of-faith-the-schleitheim-articles-1527",
+    "location": "Article II on the ban and its relation to breaking bread, with the transition to Article III.",
+    "note": "The English translation was consulted for the order of admonition and the explicit citation of Matthew 18. Local enforcement was not surveyed.",
+    "accessScope": "selected-excerpt"
   }
 ]
