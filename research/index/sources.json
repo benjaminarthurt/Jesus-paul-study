@@ -603,5 +603,49 @@
     "accessScope": "selected-excerpt",
     "location": "Displayed Greek text of Luke 10:29–37, especially verses 29, 35–37 and notes on 36–37.",
     "note": "Edition comparisons in the displayed footnotes were inspected. No manuscript images or witness apparatus were collated."
+  },
+  {
+    "id": "sblgnt-mission-luke10",
+    "type": "primary-edition",
+    "author": "Michael W. Holmes, editor",
+    "title": "SBL Greek New Testament, Luke 10",
+    "publisher": "Society of Biblical Literature and Logos Bible Software",
+    "url": "https://www.biblegateway.com/passage/?search=Luke+10&version=SBLGNT",
+    "accessScope": "selected-excerpt",
+    "location": "Verse 7 and verses 21–24, including the edition note at 22.",
+    "note": "Displayed Greek edition inspected on November 29, 2026. Manuscripts were not examined."
+  },
+  {
+    "id": "sblgnt-mission-matt10",
+    "type": "primary-edition",
+    "author": "Michael W. Holmes, editor",
+    "title": "SBL Greek New Testament, Matthew 10",
+    "publisher": "Society of Biblical Literature and Logos Bible Software",
+    "url": "https://www.biblegateway.com/passage/?search=Matthew+10&version=SBLGNT",
+    "accessScope": "selected-excerpt",
+    "location": "Verses 9–11, especially the word for food in 10.",
+    "note": "Displayed Greek edition inspected on November 29, 2026. Manuscripts were not examined."
+  },
+  {
+    "id": "sblgnt-mission-1cor9",
+    "type": "primary-edition",
+    "author": "Michael W. Holmes, editor",
+    "title": "SBL Greek New Testament, 1 Corinthians 9",
+    "publisher": "Society of Biblical Literature and Logos Bible Software",
+    "url": "https://www.biblegateway.com/passage/?search=1+Corinthians+9&version=SBLGNT",
+    "accessScope": "selected-excerpt",
+    "location": "Verses 12–14, especially the form of the attributed ruling in 14.",
+    "note": "Displayed Greek edition inspected on November 29, 2026. Manuscripts were not examined."
+  },
+  {
+    "id": "net-luke10-textual-notes",
+    "type": "primary-edition",
+    "author": "NET Bible translation team",
+    "title": "NET Bible, Luke 10 with textual notes",
+    "publisher": "Biblical Studies Press",
+    "url": "https://www.biblegateway.com/passage/?search=Luke+10&version=NET",
+    "accessScope": "selected-excerpt",
+    "location": "Textual notes to verses 1 and 42, with the cross-reference to verse 17.",
+    "note": "Records the editors’ witness reports and competing explanations. The manuscript readings cited in those notes were not independently inspected."
   }
 ]

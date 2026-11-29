@@ -5775,9 +5775,9 @@
     "gospelAudit": {
       "disposition": "direct-speech",
       "edition": "WEBP",
-      "date": "2026-11-27",
+      "date": "2026-11-29",
       "sourceUrl": "https://ebible.org/engwebp/LUK10.htm",
-      "note": "A prayer to the Father precedes a saying about revelation. Verse 23 explicitly marks the turn to disciples in private.",
+      "note": "The narrator introduces the prayer in 21. WEBP also introduces the disciples at 22. The SBLGNT main text starts 22 directly with the claim about the Father and Son. Both mark the private turn to the disciples in 23.",
       "units": [
         {
           "startVerse": 21,
@@ -5790,7 +5790,7 @@
           "startVerse": 22,
           "endVerse": 22,
           "form": "claim",
-          "audience": "Hearers",
+          "audience": "Disciples explicitly in WEBP; audience unstated here in SBLGNT",
           "summary": "Mutual knowledge of Father and Son"
         },
         {
@@ -5868,9 +5868,9 @@
     "gospelAudit": {
       "disposition": "direct-speech",
       "edition": "WEBP",
-      "date": "2026-11-27",
+      "date": "2026-11-29",
       "sourceUrl": "https://ebible.org/engwebp/LUK10.htm",
-      "note": "Martha asks Jesus to direct her sister. His reply addresses Martha and defends Mary's choice.",
+      "note": "Martha asks Jesus to direct Mary to help her in 40. Jesus answers Martha in 41–42. WEBP speaks of one necessity. Another reading reported in the NET note allows a few things or one. Both retain the defense of Mary’s choice.",
       "units": [
         {
           "startVerse": 41,

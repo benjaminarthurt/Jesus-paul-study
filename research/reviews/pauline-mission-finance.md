@@ -19,4 +19,8 @@ Luke 10:7 and 1 Corinthians 9:14 recognize support for mission workers. Paul att
 
 ## Limitations and next checks
 
-Compare the Greek of Luke 10:7 and 1 Corinthians 9:14; investigate the relation to Matthew 10:10 and the transmission of Jesus traditions. Read full competing financial-policy studies and Lukan scholarship. Distinguish gifts, rights, patronage, labor and demands for payment. Modern clergy compensation cannot be settled by these ancient mission arrangements alone. All claims remain draft.
+The Greek comparison below addresses the wording. The transmission of the tradition remains open. Read full competing financial-policy studies and Lukan scholarship. Distinguish gifts, rights, patronage, labor and demands for payment. Modern clergy compensation cannot be settled by these ancient mission arrangements alone. All claims remain draft.
+
+## Greek wording checked November 29, 2026
+
+Matthew and Luke use a common formulation about a worker's worth, with different nouns for what is due. In Matthew the worker deserves food. In Luke the worker deserves pay, in an instruction permitting meals with the host. Paul's wording gives a livelihood to those who proclaim the gospel. The grammatical subject of the reported directive is the Lord. Paul resumes speaking about his own conduct immediately afterward. These forms support comparison of the entitlement while leaving the wording of any earlier oral tradition uncertain. The displayed SBLGNT passages were inspected alongside the English texts. [Matthew 10](/sources/#source-sblgnt-mission-matt10) · [Luke 10](/sources/#source-sblgnt-mission-luke10) · [1 Corinthians 9](/sources/#source-sblgnt-mission-1cor9) · [Comparative assessment](/comparisons/work-and-material-support/)

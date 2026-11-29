@@ -4000,8 +4000,8 @@
     "endVerse": 16,
     "reference": "Luke 10:13–16",
     "title": "Woes for unresponsive towns",
-    "summary": "Jesus criticizes towns that have not responded to his works.",
-    "audience": "public",
+    "summary": "Jesus addresses unresponsive towns in 13–15, then speaks to the envoys about hearing or rejecting them in 16.",
+    "audience": "disciples",
     "speechType": "warning",
     "topics": [
       "mission",
@@ -4017,7 +4017,8 @@
     ],
     "status": "draft",
     "sourceEdition": "World English Bible (Protestant edition)",
-    "sourceUrl": "https://ebible.org/engwebp/LUK10.htm"
+    "sourceUrl": "https://ebible.org/engwebp/LUK10.htm",
+    "caution": "The envoys hear the discourse. In verses 13–15 Jesus directly addresses named towns."
   },
   {
     "id": "lk-s-10-18-18",
@@ -4085,7 +4086,8 @@
     ],
     "status": "draft",
     "sourceEdition": "World English Bible (Protestant edition)",
-    "sourceUrl": "https://ebible.org/engwebp/LUK10.htm"
+    "sourceUrl": "https://ebible.org/engwebp/LUK10.htm",
+    "caution": "Only verse 21 addresses the Father in prayer. Verse 22 makes a claim about revelation and verses 23–24 bless the disciples privately. Editions differ over an audience cue in verse 22."
   },
   {
     "id": "lk-s-10-25-28",
@@ -4161,7 +4163,8 @@
     "parallels": [],
     "status": "draft",
     "sourceEdition": "World English Bible (Protestant edition)",
-    "sourceUrl": "https://ebible.org/engwebp/LUK10.htm"
+    "sourceUrl": "https://ebible.org/engwebp/LUK10.htm",
+    "caution": "Verse 42 has alternative readings about how much is necessary. The NET textual note reports both a single necessity and a longer reading allowing a few things or one."
   },
   {
     "id": "lk-s-11-02-04",
