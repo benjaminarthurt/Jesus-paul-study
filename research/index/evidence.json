@@ -1078,16 +1078,21 @@
     "kind": "textual-observation",
     "assessment": "interpretation-dependent",
     "title": "Jesus rejects oath-taking in Matthew 5",
-    "observation": "Jesus rejects oath-taking in Matthew 5; Paul invokes God as witness to his assertions.",
-    "alternateReading": "Paul may use solemn assurances rather than the oath practices targeted by Matthew.",
-    "limitation": "The exact scope of the prohibition and ancient conventions require verification.",
+    "observation": "Matthew 5:34 forbids swearing at all. In Galatians 1:20 Paul denies lying before God, and in 2 Corinthians 1:23 he explicitly summons God as witness to his motive.",
+    "alternateReading": "A functional definition of an oath can include either assurance. Distinguishing an appeal to a witness from inviting divine punishment changes how the Corinthian formula is classified.",
+    "limitation": "Neither letter prescribes an oath for all believers. The Greek texts do not establish which historical instruction Paul knew or whether Matthew would include these attestations.",
     "passageIds": [
       "mt-05-21-48",
       "ga-01-06-24",
       "2co-01-12-24"
     ],
     "sourceIds": [
-      "web-protestant-66"
+      "web-protestant-66",
+      "sblgnt-oaths-matt5",
+      "sblgnt-oaths-gal1",
+      "sblgnt-oaths-2cor1",
+      "novenson-divine-witness",
+      "hardin-galatians-without-mirror"
     ]
   },
   {
@@ -1475,6 +1480,26 @@
     ],
     "sourceIds": [
       "web-protestant-66"
+    ]
+  },
+  {
+    "id": "oaths-witnesses-conduct-and-motive",
+    "comparisonId": "truthfulness-and-oaths",
+    "status": "draft",
+    "kind": "textual-observation",
+    "assessment": "interpretation-dependent",
+    "title": "The letters call witnesses for different kinds of claims",
+    "observation": "Romans invokes God for private prayer, Philippians for affection, and 1 Thessalonians first for a hidden motive and then alongside the readers for conduct.",
+    "alternateReading": "Appealing to the one who knows a motive may express accountability. The same appeal can also lend a speaker the extra credibility Matthew questions.",
+    "limitation": "These are first-person assurances. They do not instruct a court how to receive testimony.",
+    "passageIds": [
+      "ro-01-01-15",
+      "php-01-03-26",
+      "1th-02-01-12"
+    ],
+    "sourceIds": [
+      "web-protestant-66",
+      "novenson-divine-witness"
     ]
   }
 ]

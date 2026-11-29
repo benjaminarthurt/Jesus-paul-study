@@ -1,19 +1,7 @@
-# Schleitheim: oath-taking
+# Schleitheim on promises, witnesses and oaths
 
-Draft historical reception study.
+Article VII of the Schleitheim Articles (1527) takes Matthew's prohibition to cover truthful oaths as well as false ones. It anticipates two objections. God swore to Abraham, yet the article reasons that only God has the power to guarantee fulfillment. The apostles appear to swear, yet the article reads Peter and Paul as bearing witness to what God promised. Its distinction turns on who made the promise and whether the speaker undertakes a future obligation. [English Article VII and inspection scope](/sources/#source-schleitheim-oaths-text)
 
-## Source and access
+The article also uses the throne argument familiar from Matthew 23. An oath by heaven still implicates God. Substituting an object of creation for the divine name therefore fails on the confession's own reasoning. Its apostolic example concerns the promise to Abraham. Applying its distinction to Paul's canceled visit is a further interpretive step. Article VII does not explicitly identify 2 Corinthians 1:23 in the inspected English text. [Matthew 23](/passages/mt-23-13-36/) · [Paul's appeal](/pauline-teachings/2co-t-01-23-23/)
 
-[Primary document in English](https://germanhistorydocs.org/en/from-the-reformations-to-the-thirty-years-war-1500-1648/ghdi%3Adocument-4315). Retrieved excerpts: Article VII, opening excerpt. No complete-document or original-language collation claimed.
-
-## Observation
-
-The confession interprets Matthew 5:33–37 as prohibiting truthful as well as false oaths. It addresses the counterexample of divine promises.
-
-## Comparative analysis
-
-Contrast Augsburg XVI's permission for official oaths. Review the remainder of Article VII before asserting how it handles Paul's divine-witness formulas.
-
-## Verification queue
-
-Check the complete document, original-language editions, independent scholarship, denominational reception and actual implementation. Retain draft status and original biblical classifications.
+Augsburg XVI permits an oath required by magistrates. The difference becomes concrete for a witness willing to give truthful evidence who objects to swearing. These confessions establish the positions their authors advocated. The English articles alone cannot establish how particular courts or congregations received them. The English text of Article VII through its conclusion was rechecked on November 29, 2026. Original-language and independent historical review remain pending. [Augsburg XVI](/research-reviews/augsburg-civil-authority-reception/) · [Public testimony](/modern-issues/oaths-and-public-testimony/)

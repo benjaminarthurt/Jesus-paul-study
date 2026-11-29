@@ -37,3 +37,13 @@ test("inspected chapters locate all numbered verses and preserve disputed voices
   assert.equal(rows.find(t => t.id === "1co-t-14-34-35").attribution, "contested-voice");
   assert.equal(rows.find(t => t.id === "1co-t-14-37-38").attribution, "claimed-lord-authority");
 });
+
+test("invoking a divine witness preserves the letter writer as speaker", () => {
+  const teachings = load("pauline-teachings");
+  for (const id of ["ga-t-01-20-20", "2co-t-01-23-23", "ro-t-09-01-02"]) {
+    const unit = teachings.find(t => t.id === id);
+    assert.equal(unit?.teachingType, "attestation", id);
+    assert.equal(unit.attribution, "letter-discourse", id);
+    assert.ok(unit.attributionNote, id);
+  }
+});
