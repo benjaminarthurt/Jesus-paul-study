@@ -1,0 +1,14 @@
+---
+import Base from "../../../layouts/Base.astro";
+import { forms, units } from "../../../lib/gospel-unit-index";
+---
+<Base title="Gospel speech and actions by form">
+  <p><a href="/teachings/">Gospel teaching catalog</a></p>
+  <h1>Gospel speech and actions by form</h1>
+  <p class="lead">Browse {units.length} units identified during the English passage audit. Choose a form to see the audience, verse range and source passage in each Gospel.</p>
+  <p>Some records describe an action or report earlier speech. A passage can also have a disputed text or an uncertain speaker. Each entry links to the editor’s explanation.</p>
+  <ul class="compact-list">{forms.map(form => <li>
+    <a href={`/teachings/units/${form}/`}>{form.replaceAll("-", " ")}</a>
+    · {units.filter(unit => unit.form === form).length} units
+  </li>)}</ul>
+</Base>
