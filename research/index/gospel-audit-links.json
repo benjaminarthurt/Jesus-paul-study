@@ -1141,5 +1141,32 @@
     "relationship": "partial-parallel",
     "note": "Luke 10:23–24 blesses witnesses after the envoys return and mentions prophets and kings. Matthew 13:16–17 blesses the disciples during the explanation of parables and mentions prophets and righteous people.",
     "status": "candidate"
+  },
+  {
+    "passages": [
+      "lk-08-04-15",
+      "mk-04-01-20"
+    ],
+    "relationship": "direct-synoptic-parallel",
+    "note": "Mark 4:3–20 and Luke 8:5–15 contain the story, a question and an interpretation. Mark names hearers around Jesus alongside the Twelve. Luke attributes its question to the disciples.",
+    "status": "candidate"
+  },
+  {
+    "passages": [
+      "lk-08-04-15",
+      "mt-13-01-09"
+    ],
+    "relationship": "partial-parallel",
+    "note": "Matthew 13:3–9 and Luke 8:5–8 tell the story to the crowd. Matthew lists three yields. Luke gives the hundredfold crop and then moves into a separate exchange with disciples.",
+    "status": "candidate"
+  },
+  {
+    "passages": [
+      "lk-08-04-15",
+      "mt-13-10-23"
+    ],
+    "relationship": "partial-parallel",
+    "note": "Matthew 13:10–23 and Luke 8:9–15 cover a question and explanation. Matthew highlights understanding, while Luke emphasizes holding fast and bearing fruit with endurance. The earlier public telling has a different parent passage in Matthew.",
+    "status": "candidate"
   }
 ]

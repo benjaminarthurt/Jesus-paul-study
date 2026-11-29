@@ -107,7 +107,6 @@ test("Luke is available in the book catalog and Gospel teaching filter",()=>{
   assert.ok(browser.includes("All four indexed Gospels"));
   assert.ok(browser.includes("data-book={s.bookId}"));
   assert.ok(details.includes("bookName.get(saying.bookId)"));
-  assert.ok(details.includes("candidateChapterUrl"));
   assert.ok(byPassage.has("lk-10-25-37"));
   assert.ok(byPassage.has("lk-15-11-32"));
 });

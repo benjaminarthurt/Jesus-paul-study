@@ -6,6 +6,7 @@
  * With PUBLIC_SITE_URL set, checks Astro's generated canonical URLs.
  */
 import { parseFrontmatter } from "./frontmatter.mjs";
+import { buildCandidateIndex } from "../src/lib/gospel-candidates.mjs";
 import { gospelUnitAnchor } from "../src/lib/gospel-unit.mjs";
 import { sitePath } from "../src/lib/site-path.mjs";
 import { readdirSync, readFileSync, statSync, existsSync } from "node:fs";
@@ -115,6 +116,15 @@ for (const [form, targets] of unitLinks) {
     .map(unescapeHtml).filter(href => href.includes("/#unit-")) : [];
   if (JSON.stringify(actual.sort()) !== JSON.stringify(targets.sort())) {
     failures.push(route + ": catalog must link each audited unit of this form exactly once.");
+  }
+}
+const candidates = buildCandidateIndex(indexData("sayings"), indexData("passages"));
+for (const [id, entries] of candidates.outgoing) {
+  for (const {targets} of entries) {
+    for (const target of targets) {
+      requirePageLink("teachings/" + id, "/passages/" + target.id + "/");
+      requirePageLink("passages/" + target.id, "/teachings/" + id + "/");
+    }
   }
 }
 const parallelPage = join(dist, "gospel-parallels/passages/index.html");

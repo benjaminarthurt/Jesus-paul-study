@@ -1,4 +1,5 @@
 ---
+import { outgoing } from "../../lib/gospel-candidate-index";
 import Base from "../../layouts/Base.astro";
 import { gospelUnitAnchor } from "../../lib/gospel-unit.mjs";
 import sayings from "../../../research/index/sayings.json";
@@ -21,14 +22,7 @@ const gospelStudies=gospelDossiers.filter(d=>d.witnesses.some(w=>
   (!("sayingId" in w) && w.passageId===saying.passageId)
 ));
 
-const sourcePrefixes: Record<string,string> = {mt:"MAT",mk:"MRK",lk:"LUK",jn:"JHN"};
-const candidateChapterUrl = (p: {bookId:string,reference:string}) => {
-  const chapter = Number(p.reference.match(/ (\d+):/)?.[1]);
-  const prefix = sourcePrefixes[p.bookId];
-  return prefix && Number.isInteger(chapter) && chapter > 0
-    ? "https://ebible.org/engwebp/" + prefix + String(chapter).padStart(2,"0") + ".htm"
-    : undefined;
-};
+const candidates = outgoing.get(saying.id) ?? [];
 ---
 <Base title={saying.title} description={saying.summary}>
   <div class="study">
@@ -66,11 +60,12 @@ const candidateChapterUrl = (p: {bookId:string,reference:string}) => {
     <section class="panel">
       <h2>Other Gospel references</h2>
       <p class="muted">Candidates for comparison, not verified identical sayings or a claim of independent sources. Relationships and wording must be checked against each Gospel's context.</p>
-      {saying.parallels.length ? <ul class="parallel-list">
-        {saying.parallels.map(p=><li>
+      {candidates.length ? <ul class="parallel-list">
+        {candidates.map(({candidate: p, targets})=><li>
           <strong>{p.reference}</strong>
           <span class="meta">{bookName.get(p.bookId)} · {p.relationship === "parallel" ? "similar narrative/saying" : "related tradition or theme"} · {p.status}</span>
-          {candidateChapterUrl(p) && <a href={candidateChapterUrl(p)} target="_blank" rel="noopener noreferrer">Read candidate Gospel chapter</a>}
+          <ul>{targets.map(target => <li><a href={`/passages/${target.id}/`}>{target.reference} · {target.title}</a></li>)}</ul>
+          <a href={targets[0].sourceUrl} target="_blank" rel="noopener noreferrer">Read candidate Gospel chapter</a>
         </li>)}
       </ul> : <p class="muted">No parallel candidate has been recorded for this entry.</p>}
     </section>

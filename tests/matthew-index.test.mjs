@@ -89,7 +89,6 @@ test("Matthew is a teaching-browser source alongside Mark",()=>{
   assert.ok(browser.includes('data-book={s.bookId}'));
   assert.ok(browser.includes("normalizeQuery"));
   assert.ok(detail.includes("bookName.get(saying.bookId)"));
-  assert.ok(detail.includes("candidateChapterUrl"));
   assert.ok(book.includes("matthew ? 28"));
   assert.ok(book.includes("sourcePrefix"));
 });

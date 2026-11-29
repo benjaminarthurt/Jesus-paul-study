@@ -1,3 +1,4 @@
+import { buildCandidateIndex } from "../src/lib/gospel-candidates.mjs";
 import { validateExtraction } from "./validate-extraction.mjs";
 import { readFileSync, readdirSync } from "node:fs";
 import { join } from "node:path";
@@ -335,6 +336,11 @@ for (const saying of sayings) {
     if (seen.has(p.reference)) errors.push(label + ": repeated parallel " + p.reference);
     seen.add(p.reference);
   }
+}
+try {
+  buildCandidateIndex(sayings, passages);
+} catch (error) {
+  errors.push(error.message);
 }
 if (sayings.filter(s => s.bookId==="mk").length < 35) errors.push("Mark sayings pilot unexpectedly incomplete");
 if (sayings.filter(s => s.bookId==="mt").length < 65) errors.push("Matthew sayings pilot unexpectedly incomplete");
