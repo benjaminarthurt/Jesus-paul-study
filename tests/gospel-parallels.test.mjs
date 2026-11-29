@@ -172,3 +172,16 @@ test("four-Gospel comparison cards show selected saying-specific textual caution
     assert.ok(saying?.caution?.length>40,bookId);
   }
 });
+
+test("a sayings citation spanning two literary passages has both return paths", async () => {
+  const { buildCandidateIndex } = await import("../src/lib/gospel-candidates.mjs");
+  const origin = sayings.get("lk-s-08-05-15");
+  const index = buildCandidateIndex([origin], [...passages.values()]);
+  const entry = index.outgoing.get(origin.id).find(e => e.candidate.bookId === "mt");
+  assert.deepEqual(entry.targets.map(p => p.id), ["mt-13-01-09", "mt-13-10-23"]);
+  for (const p of entry.targets) assert.deepEqual(index.incoming.get(p.id), [entry]);
+  for (const reference of ["Matthew 13:23–3", "Matthew 13:999", "Mark 13:3"]) {
+    const bad = {...origin, parallels: [{bookId: "mt", reference}]};
+    assert.throws(() => buildCandidateIndex([bad], [...passages.values()]));
+  }
+});

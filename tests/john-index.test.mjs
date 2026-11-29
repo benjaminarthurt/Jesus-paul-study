@@ -126,7 +126,7 @@ test("John is exposed in all four Gospel book and teaching navigation",()=>{
   assert.ok(book.includes('"JHN"'));
   assert.ok(browser.includes("All four indexed Gospels"));
   assert.ok(browser.includes("data-book={s.bookId}"));
-  assert.ok(detail.includes('jn:"JHN"'));
+  assert.ok(detail.includes("targets[0].sourceUrl"));
   assert.ok(home.includes("Matthew, Mark, Luke, and John"));
 });
 

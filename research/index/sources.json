@@ -735,5 +735,50 @@
     "accessScope": "selected-excerpt",
     "location": "Rule 603 and the Advisory Committee note on the proposed rules.",
     "note": "Used for the form required of witnesses under this U.S. federal rule. No state procedures or case outcomes were surveyed."
+  },
+  {
+    "id": "sblgnt-sower-matthew",
+    "type": "primary-edition",
+    "author": "Michael W. Holmes, editor",
+    "title": "SBL Greek New Testament, Matthew 13",
+    "publisher": "Society of Biblical Literature and Logos Bible Software",
+    "url": "https://www.biblegateway.com/passage/?search=Matthew+13&version=SBLGNT",
+    "accessScope": "selected-excerpt",
+    "location": "13:22–23 and the edition note on the participle in verse 23",
+    "note": "Greek wording of the fruitful hearer checked on November 29, 2026. Manuscript witnesses were not independently collated."
+  },
+  {
+    "id": "sblgnt-sower-mark",
+    "type": "primary-edition",
+    "author": "Michael W. Holmes, editor",
+    "title": "SBL Greek New Testament, Mark 4",
+    "publisher": "Society of Biblical Literature and Logos Bible Software",
+    "url": "https://www.biblegateway.com/passage/?search=Mark+4&version=SBLGNT",
+    "accessScope": "selected-excerpt",
+    "location": "4:18–20",
+    "note": "Greek wording of the fruitful hearer checked on November 29, 2026. Manuscript witnesses were not independently collated."
+  },
+  {
+    "id": "sblgnt-sower-luke",
+    "type": "primary-edition",
+    "author": "Michael W. Holmes, editor",
+    "title": "SBL Greek New Testament, Luke 8",
+    "publisher": "Society of Biblical Literature and Logos Bible Software",
+    "url": "https://www.biblegateway.com/passage/?search=Luke+8&version=SBLGNT",
+    "accessScope": "selected-excerpt",
+    "location": "8:14–15",
+    "note": "Greek wording of the fruitful hearer checked on November 29, 2026. Manuscript witnesses were not independently collated."
+  },
+  {
+    "id": "van-eck-sower-harvest",
+    "type": "peer-reviewed-article",
+    "author": "Ernest van Eck",
+    "title": "The harvest and the kingdom: An interpretation of the Sower (Mk 4:3b–8) as a parable of Jesus the Galilean",
+    "publisher": "HTS Teologiese Studies/Theological Studies",
+    "year": 2014,
+    "url": "https://hts.org.za/index.php/hts/article/view/2715/5204",
+    "accessScope": "selected-excerpt",
+    "location": "Volume 70, article 2715. Publisher abstract and final discussion of the harvest, sharing and exploitation.",
+    "note": "Used for a proposed historical reconstruction of the story before its narrative explanation. The economic reconstruction and sources cited by the author were not independently verified."
   }
 ]

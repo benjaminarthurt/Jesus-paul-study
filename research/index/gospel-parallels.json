@@ -568,7 +568,12 @@
   {
     "status": "draft",
     "sourceIds": [
-      "kloppenborg-2023-synoptic"
+      "kloppenborg-2023-synoptic",
+      "web-protestant-66",
+      "sblgnt-sower-matthew",
+      "sblgnt-sower-mark",
+      "sblgnt-sower-luke",
+      "van-eck-sower-harvest"
     ],
     "id": "sower-and-hearing",
     "title": "The sower: seed, ground and hearing",
@@ -577,13 +582,13 @@
     "researchQuestion": "How do the Synoptic narrators introduce and explain differing responses to the message?",
     "commonGround": "The three Synoptic Gospels tell a sower parable with seed falling on different ground and later interpret the image as responses to the word.",
     "observedDifferences": [
-      "Mark includes an extended explanation about why parables are used and a detailed exposition.",
-      "Matthew places the teaching among a gathered set of kingdom parables with an emphasis on understanding.",
-      "Luke highlights hearing and holding fast amid trials and competing concerns."
+      "Matthew 13:19 describes failing to understand. At the other end of the explanation, 13:23 uses συνιείς for the fruitful hearer who understands. The yields descend from a hundred to sixty to thirty.",
+      "Mark 4:20 describes hearing and accepting (παραδέχονται) before bearing fruit. The same three yields ascend. At 4:10 the question comes from those around Jesus together with the Twelve.",
+      "Luke 8:8 gives a hundredfold yield in the story. The disciples ask the question in 8:9. In the explanation at 8:15 the hearers hold the word fast (κατέχουσιν) and bear fruit with endurance. No numerical scale follows."
     ],
-    "literaryContext": "The metaphor is closely related across the Synoptics, but explanatory framing and nearby parables shift between accounts.",
-    "alternativeReading": "Similarities can reflect a common teaching tradition, literary dependence or editorial retention of shared material; the index does not settle source priority.",
-    "limitation": "The editorial summaries are not a complete phrase-by-phrase comparison of Greek or translation wording.",
+    "literaryContext": "All three separate the story delivered to a crowd from an exchange about hearing. Matthew inserts an extended appeal to Isaiah and a blessing before interpreting the soils. Mark has Jesus ask his hearers how they will understand the other parables. Luke identifies the seed as God’s word and distinguishes a temporary belief from perseverance.",
+    "alternativeReading": "Ernest van Eck asks what Mark 4:3b–8 could have meant to Galilean cultivators facing demands on their harvest. He proposes sharing the remaining crop as one way to make the kingdom visible. That reconstruction isolates the public story. Mark 4:14–20 itself explicitly interprets the soils as responses to the word. These readings address different textual boundaries and historical questions.",
+    "limitation": "Selected WEBP passages and the Greek descriptions of the fruitful hearer were inspected. The SBLGNT edition note at Matthew 13:23 also reports συνιών in Robinson–Pierpont. Both forms express understanding. No manuscript images or complete critical apparatus were checked. Differences of phrasing establish neither three separate events nor an exact transcript of an earlier telling.",
     "witnesses": [
       {
         "bookId": "mk",

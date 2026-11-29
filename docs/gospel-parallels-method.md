@@ -32,3 +32,7 @@ The repository validator and `tests/gospel-parallels.test.mjs` enforce unique ID
 4. Add reciprocal links from individual teaching pages to relevant curated dossiers.
 5. Add a separate, evidence-ledger comparison layer for teachings attributed to Jesus and the seven undisputed Pauline letters.
 6. Keep all dossiers as **draft** until source review and independent editorial signoff.
+
+## Navigating the sayings catalog's candidate references
+
+Each candidate retains its recorded direction, verse range and editorial relationship. The site resolves each cited verse to its indexed Gospel passage and lists all passages a range crosses. Each destination links back to the citing saying. A backlink identifies the origin of a citation. It carries no separate judgment about literary dependence or the identity of the two sayings. The validator rejects missing, reversed and ambiguous ranges. The build audit checks the forward and return links in the published HTML.
