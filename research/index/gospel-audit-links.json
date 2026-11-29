@@ -1168,5 +1168,23 @@
     "relationship": "partial-parallel",
     "note": "Matthew 13:10–23 and Luke 8:9–15 cover a question and explanation. Matthew highlights understanding, while Luke emphasizes holding fast and bearing fruit with endurance. The earlier public telling has a different parent passage in Matthew.",
     "status": "candidate"
+  },
+  {
+    "passages": [
+      "lk-17-01-10",
+      "mt-18-15-20"
+    ],
+    "relationship": "related-in-different-context",
+    "status": "candidate",
+    "note": "Luke 17:3 addresses rebuke and repentance. Matthew 18:15–17 develops a sequence from private correction to the assembly when the person refuses to listen."
+  },
+  {
+    "passages": [
+      "lk-17-01-10",
+      "mt-18-21-35"
+    ],
+    "relationship": "partial-parallel",
+    "status": "candidate",
+    "note": "Luke 17:4 describes repeated returns in one day. Peter asks about seven occasions in Matthew 18:21–22. The debt parable in Matthew has no counterpart in this Luke passage."
   }
 ]

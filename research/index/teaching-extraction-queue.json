@@ -6852,16 +6852,23 @@
     "gospelAudit": {
       "disposition": "direct-speech",
       "edition": "WEBP",
-      "date": "2026-11-27",
+      "date": "2026-11-29",
       "sourceUrl": "https://ebible.org/engwebp/LUK17.htm",
-      "note": "The apostles request more faith in 5. The master's directions and servants' assessment appear inside an analogy.",
+      "note": "Jesus warns the disciples about causing others to stumble in 1–2. Verses 3–4 address rebuke and repeated forgiveness. The profession of repentance in verse 4 belongs to the offender within the example. The apostles request faith in verse 5. The servant’s words in 10 conclude an analogy.",
       "units": [
         {
           "startVerse": 1,
+          "endVerse": 2,
+          "form": "warning",
+          "audience": "Disciples",
+          "summary": "Warning about causing a little one to stumble"
+        },
+        {
+          "startVerse": 3,
           "endVerse": 4,
           "form": "instruction",
           "audience": "Disciples",
-          "summary": "Causing others to stumble, rebuke, repentance and repeated forgiveness"
+          "summary": "Rebuke wrongdoing and forgive the person who repeatedly returns professing repentance"
         },
         {
           "startVerse": 6,
