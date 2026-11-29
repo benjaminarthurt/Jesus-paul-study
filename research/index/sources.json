@@ -647,5 +647,93 @@
     "accessScope": "selected-excerpt",
     "location": "Textual notes to verses 1 and 42, with the cross-reference to verse 17.",
     "note": "Records the editors’ witness reports and competing explanations. The manuscript readings cited in those notes were not independently inspected."
+  },
+  {
+    "id": "sblgnt-oaths-matt5",
+    "type": "primary-edition",
+    "author": "Michael W. Holmes, editor",
+    "title": "SBL Greek New Testament, Matthew 5",
+    "publisher": "Society of Biblical Literature and Logos Bible Software",
+    "url": "https://www.biblegateway.com/passage/?search=Matthew+5&version=SBLGNT",
+    "accessScope": "selected-excerpt",
+    "location": "Verses 33–37.",
+    "note": "Displayed Greek wording inspected alongside WEBP. Manuscript witnesses were not collated."
+  },
+  {
+    "id": "sblgnt-oaths-gal1",
+    "type": "primary-edition",
+    "author": "Michael W. Holmes, editor",
+    "title": "SBL Greek New Testament, Galatians 1",
+    "publisher": "Society of Biblical Literature and Logos Bible Software",
+    "url": "https://www.biblegateway.com/passage/?search=Galatians+1&version=SBLGNT",
+    "accessScope": "selected-excerpt",
+    "location": "Verses 18–21.",
+    "note": "Displayed Greek wording inspected alongside WEBP. Manuscript witnesses were not collated."
+  },
+  {
+    "id": "sblgnt-oaths-2cor1",
+    "type": "primary-edition",
+    "author": "Michael W. Holmes, editor",
+    "title": "SBL Greek New Testament, 2 Corinthians 1",
+    "publisher": "Society of Biblical Literature and Logos Bible Software",
+    "url": "https://www.biblegateway.com/passage/?search=2+Corinthians+1&version=SBLGNT",
+    "accessScope": "selected-excerpt",
+    "location": "Verses 23–24.",
+    "note": "Displayed Greek wording inspected alongside WEBP. Manuscript witnesses were not collated."
+  },
+  {
+    "id": "novenson-divine-witness",
+    "type": "peer-reviewed-article",
+    "author": "Matthew V. Novenson",
+    "title": "“God Is Witness”: A Classical Rhetorical Idiom in Its Pauline Usage",
+    "publisher": "Novum Testamentum",
+    "url": "https://www.research.ed.ac.uk/files/9902533/NOVENSON_2010_God_Is_Witness.pdf",
+    "accessScope": "selected-excerpt",
+    "location": "Abstract, list of five formulas and discussions of 1 Thessalonians 2 and 2 Corinthians 1.",
+    "note": "Used for differences among the five witness formulas and the proposed rhetorical function. The argument about them does not automatically cover Galatians 1:20."
+  },
+  {
+    "id": "hardin-galatians-without-mirror",
+    "type": "peer-reviewed-article",
+    "author": "Justin K. Hardin",
+    "title": "Galatians 1–2 Without a Mirror: Reflections on Paul’s Conflict with the Agitators",
+    "publisher": "Tyndale Bulletin",
+    "url": "https://www.tyndalebulletin.org/article/29379.pdf",
+    "accessScope": "selected-excerpt",
+    "location": "Volume 65.2 (2014), discussion on page 289.",
+    "note": "Hardin calls the Galatian appeal an oath and questions the inference that it answers a specific accusation. Sampley was cited there and not separately inspected."
+  },
+  {
+    "id": "schleitheim-oaths-text",
+    "type": "primary-edition",
+    "author": "Schleitheim assembly",
+    "title": "Schleitheim Articles, VII",
+    "publisher": "German History in Documents and Images",
+    "url": "https://germanhistorydocs.org/en/from-the-reformations-to-the-thirty-years-war-1500-1648/an-anabaptist-confession-of-faith-the-schleitheim-articles-1527",
+    "accessScope": "selected-excerpt",
+    "location": "Article VII",
+    "note": "English article inspected for its reasoning about oaths. No independent evidence of enforcement or participation was examined."
+  },
+  {
+    "id": "augsburg-civil-authority-reception-text",
+    "type": "primary-edition",
+    "author": "Augsburg Confession",
+    "title": "Article XVI, Of Civil Affairs",
+    "publisher": "Book of Concord",
+    "url": "https://bookofconcord.org/augsburg-confession/of-civil-affairs/",
+    "accessScope": "selected-excerpt",
+    "location": "Article XVI §§1–7",
+    "note": "English article inspected for its reasoning about oaths. No independent evidence of enforcement or participation was examined."
+  },
+  {
+    "id": "federal-evidence-rule-603",
+    "type": "primary-edition",
+    "author": "Federal Rules of Evidence",
+    "title": "Rule 603. Oath or Affirmation to Testify Truthfully",
+    "publisher": "Legal Information Institute, Cornell Law School",
+    "url": "https://www.law.cornell.edu/rules/fre/rule_603",
+    "accessScope": "selected-excerpt",
+    "location": "Rule 603 and the Advisory Committee note on the proposed rules.",
+    "note": "Used for the form required of witnesses under this U.S. federal rule. No state procedures or case outcomes were surveyed."
   }
 ]

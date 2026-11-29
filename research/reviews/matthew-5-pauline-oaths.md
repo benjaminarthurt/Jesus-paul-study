@@ -27,4 +27,16 @@ James 5:12 supplies a relevant non-Pauline comparison for eventual review. Matth
 
 ## Remaining verification
 
-Collate Greek and translation witnesses for Matthew 5:33–37, Galatians 1:20 and 2 Corinthians 1:23; review the full Novenson and Hardin articles; obtain independent Matthew scholarship and review the historical transmission question. Keep status draft until these tasks are addressed.
+The displayed Greek and WEBP texts for these three passages were compared on November 29, 2026. Manuscript collation, full-article review, independent Matthew scholarship and the historical transmission question remain open. Keep status draft until these tasks are addressed.
+
+## What the witness can know
+
+| Letter | Claim and speaker |
+| --- | --- |
+| [Romans 1:9–10](/pauline-teachings/ro-t-01-09-10/) | Paul calls God as witness to his remembrance of the Romans in prayer, including his request to visit. |
+| [Philippians 1:8](/pauline-teachings/php-t-01-08-08/) | The appeal concerns the depth of Paul's affection. It stands within a thanksgiving while making its own claim. |
+| [1 Thessalonians 2:5](/pauline-teachings/1th-t-02-05-05/) and [2:10](/pauline-teachings/1th-t-02-10-10/) | The letter writers appeal to God when denying concealed greed. When recalling conduct the recipients observed, they name the recipients and God together. |
+| [2 Corinthians 11:31](/pauline-teachings/2co-t-11-31-31/) | Paul says God knows he speaks truth between the boast about weakness and the escape narrative. Which details he intends to cover is uncertain. |
+| [Romans 9:1–2](/pauline-teachings/ro-t-09-01-02/) | Paul locates his testimony in Christ and describes his conscience as bearing witness in the Holy Spirit. The conscience is the grammatical witness in this account of grief. |
+
+In 2 Corinthians 1:23 the appeal is especially forceful because Paul places his own life in relation to the witness he summons. Even here he states no penalty. Novenson singles out the explicit act of invocation in this verse within his five witness formulas. Galatians 1:20 lacks the witness noun. Hardin reads its solemn denial in the context of Paul's account of Jerusalem without inferring a particular accusation from an opponent. Treating the two scholarly discussions as opposing answers to exactly the same question would conceal that difference in scope. [Greek Matthew](/sources/#source-sblgnt-oaths-matt5) · [Greek Galatians](/sources/#source-sblgnt-oaths-gal1) · [Greek 2 Corinthians](/sources/#source-sblgnt-oaths-2cor1) · [Novenson](/sources/#source-novenson-divine-witness) · [Hardin](/sources/#source-hardin-galatians-without-mirror)
