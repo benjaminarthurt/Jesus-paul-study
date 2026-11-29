@@ -6,6 +6,7 @@
  * With PUBLIC_SITE_URL set, checks Astro's generated canonical URLs.
  */
 import { parseFrontmatter } from "./frontmatter.mjs";
+import { gospelUnitAnchor } from "../src/lib/gospel-unit.mjs";
 import { sitePath } from "../src/lib/site-path.mjs";
 import { readdirSync, readFileSync, statSync, existsSync } from "node:fs";
 import { resolve, join, dirname, relative, sep } from "node:path";
@@ -94,6 +95,26 @@ function requirePageLink(from, to) {
   const page = join(dist, from, "index.html");
   if (!existsSync(page) || !matchAttr(readFileSync(page, "utf8"), "href").map(unescapeHtml).includes(sitePath(to, base))) {
     failures.push(from + ": missing required evidence link " + to);
+  }
+}
+// A catalog of selected sayings can miss audited units with no corresponding saying.
+const unitLinks = new Map();
+for (const row of indexData("teaching-extraction-queue")) {
+  for (const unit of row.gospelAudit?.units ?? []) {
+    if (!unitLinks.has(unit.form)) unitLinks.set(unit.form, []);
+    const target = "/passages/" + row.passageId + "/#" + gospelUnitAnchor(unit);
+    unitLinks.get(unit.form).push(sitePath(target, base));
+  }
+}
+requirePageLink("teachings", "/teachings/units/");
+for (const [form, targets] of unitLinks) {
+  const route = "teachings/units/" + form;
+  requirePageLink("teachings/units", "/" + route + "/");
+  const page = join(dist, route, "index.html");
+  const actual = existsSync(page) ? matchAttr(readFileSync(page, "utf8"), "href")
+    .map(unescapeHtml).filter(href => href.includes("/#unit-")) : [];
+  if (JSON.stringify(actual.sort()) !== JSON.stringify(targets.sort())) {
+    failures.push(route + ": catalog must link each audited unit of this form exactly once.");
   }
 }
 const parallelPage = join(dist, "gospel-parallels/passages/index.html");

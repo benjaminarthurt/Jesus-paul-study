@@ -1,0 +1,28 @@
+---
+import Base from "../../../layouts/Base.astro";
+import { forms, gospels, units } from "../../../lib/gospel-unit-index";
+export function getStaticPaths() {
+  return forms.map(form => ({params: {form}}));
+}
+const { form } = Astro.params;
+const title = form.replaceAll("-", " ");
+const groups = gospels.map(book => ({
+  book, rows: units.filter(unit => unit.form === form && unit.bookId === book.id)
+})).filter(group => group.rows.length);
+---
+<Base title={`Gospel units by form · ${title}`}>
+  <p><a href="/teachings/units/">All speech and action forms</a></p>
+  <h1>{title[0].toUpperCase() + title.slice(1)}</h1>
+  <p class="lead">Draft units from the English passage audit. Follow a reference to inspect its boundaries, speaker and source.</p>
+  <nav aria-label="Gospels with this form"><ul>{groups.map(({book, rows}) =>
+    <li><a href={"#" + book.id}>{book.title}</a> ({rows.length})</li>
+  )}</ul></nav>
+  {groups.map(({book, rows}) => <section aria-labelledby={book.id}>
+    <h2 id={book.id}>{book.title}</h2>
+    <ul class="compact-list">{rows.map(unit => <li>
+      <a href={unit.href}>{book.title} {unit.chapter}:{unit.startVerse}{unit.startVerse !== unit.endVerse && "–" + unit.endVerse}</a>
+      · {unit.summary}
+      <div class="meta">{unit.audience} · {unit.disposition.replaceAll("-", " ")}</div>
+    </li>)}</ul>
+  </section>)}
+</Base>
