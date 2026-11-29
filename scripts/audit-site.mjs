@@ -142,6 +142,8 @@ for (const file of readdirSync("research/modern-issues").filter(file => file.end
 for (const teaching of indexData("pauline-teachings")) {
   requirePageLink("passages/" + teaching.passageId, "/pauline-teachings/" + teaching.id + "/");
   requirePageLink("pauline-teachings/" + teaching.id, "/passages/" + teaching.passageId + "/");
+  requirePageLink("pauline-teachings/" + teaching.id, "/pauline-teachings/?voice=" + teaching.attribution);
+  requirePageLink("pauline-teachings/" + teaching.id, "/pauline-teachings/?form=" + teaching.teachingType);
 }
 if(!count)failures.push("No generated HTML files found");
 const summary=`Audited ${count} HTML pages, ${checkedLinks} internal links, ${checkedFragments} fragments, ${checkedCanonicals} canonicals.`;
