@@ -1078,5 +1078,68 @@
     "relationship": "related-in-different-context",
     "note": "Matthew’s question ranks commandments and Jesus gives both. Luke’s question concerns inheriting life and the lawyer voices both commands. The Samaritan episode has no counterpart in this Matthew passage.",
     "status": "candidate"
+  },
+  {
+    "passages": [
+      "lk-10-01-12",
+      "mt-09-35-38"
+    ],
+    "relationship": "partial-parallel",
+    "note": "Luke 10:2 and Matthew 9:37–38 ask for workers for the harvest. Matthew frames the prayer with compassion for crowds before the Twelve are sent. Luke places it within the larger group’s commission.",
+    "status": "candidate"
+  },
+  {
+    "passages": [
+      "lk-10-01-12",
+      "mk-06-07-13"
+    ],
+    "relationship": "related-in-different-context",
+    "note": "Mark sends the Twelve in pairs and permits a staff and worn sandals. Luke sends a larger group in pairs and prohibits carrying sandals. Both tell messengers to remain with a host.",
+    "status": "candidate"
+  },
+  {
+    "passages": [
+      "lk-10-01-12",
+      "mt-10-16-25"
+    ],
+    "relationship": "partial-parallel",
+    "note": "Luke 10:3 compares those sent to lambs among wolves. Matthew 10:16 gives the Twelve a sheep-and-wolves comparison and immediately adds instructions on prudence and innocence.",
+    "status": "candidate"
+  },
+  {
+    "passages": [
+      "lk-10-13-16",
+      "mt-11-20-24"
+    ],
+    "relationship": "partial-parallel",
+    "note": "Luke 10:13–15 and Matthew 11:21–24 name Chorazin, Bethsaida, Tyre, Sidon and Capernaum. Matthew attaches Sodom to Capernaum. Luke 10:12 has already invoked Sodom for a town that rejects the messengers.",
+    "status": "candidate"
+  },
+  {
+    "passages": [
+      "lk-10-13-16",
+      "mt-10-34-42"
+    ],
+    "relationship": "partial-parallel",
+    "note": "Luke 10:16 links hearing or rejecting the envoys to Jesus and his sender. Matthew 10:40 links welcoming the disciples to welcoming Jesus and his sender. The overlap concerns one saying within each passage.",
+    "status": "candidate"
+  },
+  {
+    "passages": [
+      "lk-09-46-48",
+      "mt-10-34-42"
+    ],
+    "relationship": "related-in-different-context",
+    "note": "Luke 9:48 begins with welcoming a child during a dispute over greatness. Matthew 10:40 begins with welcoming the people sent on mission. Both connect welcome to Jesus and his sender.",
+    "status": "candidate"
+  },
+  {
+    "passages": [
+      "lk-10-21-24",
+      "mt-13-10-23"
+    ],
+    "relationship": "partial-parallel",
+    "note": "Luke 10:23–24 blesses witnesses after the envoys return and mentions prophets and kings. Matthew 13:16–17 blesses the disciples during the explanation of parables and mentions prophets and righteous people.",
+    "status": "candidate"
   }
 ]

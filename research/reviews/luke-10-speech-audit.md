@@ -1,4 +1,4 @@
-# Luke 10:1–37 — speech and parallel audit
+# Luke 10:1–42 — speech and parallel audit
 
 **Issue:** #2 · **Status:** draft; not independently source-checked
 
@@ -13,19 +13,20 @@
 | 10:17 | Narrator / returning disciples | Return report; **not** Jesus' words. The seventy / seventy-two variation recurs. |
 | 10:18–20 | Jesus | Reply to returning disciples, including Satan imagery, authority and the admonition to rejoice over names written in heaven. |
 | 10:21 | Narrator introduces Jesus' rejoicing and thanksgiving | Narrative introduction followed by Jesus' prayer of thanksgiving to the Father. |
-| 10:22 | Jesus (in the transmitted narrative) | Saying about Father/Son knowledge and revelation. Some editions differ in paragraph presentation, not necessarily in speaker attribution. |
+| 10:22 | Jesus (in the transmitted narrative) | Saying about Father/Son knowledge and revelation. WEBP adds a narrative turn to the disciples at 22. The SBLGNT main text introduces the saying without that clause. Jesus remains the speaker in both. |
 | 10:23–24 | Narrator's aside, then Jesus | He turns privately to disciples and pronounces a blessing on those seeing what they see. |
 
-## Synoptic parallel candidates requiring verse-level verification
+## What overlaps in the mission accounts?
 
-- **Matthew 9:37–38:** harvest/laborers prayer alongside Luke 10:2.
-- **Matthew 10:5–15 and Mark 6:7–13:** mission instructions, hospitality, and rejection; mission groups and narrative settings are not identical.
-- **Matthew 11:20–24:** woes against Galilean towns parallel Luke 10:13–15.
-- **Matthew 10:40 and Luke 9:48:** receiving or rejecting the messenger; compare wording and referents before treating as identical.
-- **Matthew 11:25–27:** thanksgiving and Father/Son revelation parallels Luke 10:21–22.
-- **Matthew 13:16–17:** blessing of seeing/hearing parallels Luke 10:23–24.
+| Luke | Other account | Extent of the overlap |
+| --- | --- | --- |
+| [10:2–4](/passages/lk-10-01-12/) | [Matthew 9:35–38](/passages/mt-09-35-38/) and [10:16](/passages/mt-10-16-25/) | The harvest prayer and the image of vulnerable animals recur in separate parts of Matthew. Luke joins them in the commission of the larger group. |
+| 10:4–12 | [Mark 6:7–13](/passages/mk-06-07-13/) and [Matthew 10:5–15](/passages/mt-10-05-15/) | All three describe reliance on a household. Mark allows a staff and says to wear sandals. Luke speaks of what the envoys carry. Whether a pair already worn counts as something carried affects any claim of contradiction. |
+| [10:13–15](/passages/lk-10-13-16/) | [Matthew 11:20–24](/passages/mt-11-20-24/) | Both name towns accountable for what they witnessed. Matthew explicitly compares Capernaum with Sodom. Luke compares Sodom with a rejecting town in the preceding instruction. |
+| 10:16 | [Matthew 10:40](/passages/mt-10-34-42/) and [Luke 9:48](/passages/lk-09-46-48/) | Reception can extend from a representative to the sender. Luke 10 expressly includes rejection. In Luke 9 the person first received is a child presented during a dispute over status. |
+| [10:21–24](/passages/lk-10-21-24/) | [Matthew 11:25–30](/passages/mt-11-25-30/) and [13:16–17](/passages/mt-13-10-23/) | The thanksgiving and Father–Son saying occur together in Matthew 11. The blessing of those who see and hear occurs in Matthew 13 during the discussion of parables. |
 
-These are candidate parallels, not assertions of verbatim equivalence, common chronology, or literary dependence.
+These passage pairs support navigation between particular sayings. Equating the entire missions would require accounting for different recipients, equipment and literary settings.
 
 ## Interpretive cautions
 
@@ -35,16 +36,15 @@ These are candidate parallels, not assertions of verbatim equivalence, common ch
 4. **Revelation language:** Matthew 11:25–27 and Luke 10:21–22 show striking similarity, but their literary contexts differ; do not turn that into an unsupported reconstruction of a common source.
 5. **Jesus–Paul comparisons:** Compare thematic content with Paul's mission practice only after differentiating narrative instructions for a specific mission from universal ethical requirements.
 
-## Remaining verification work
+## Textual evidence and its limits
 
-- Compare WEBP wording against a critical Greek edition for each speech boundary and variant.
-- Record manuscript evidence for the seventy/seventy-two reading, with apparatus references.
-- Check each candidate parallel line-by-line and link stable IDs in the passage index.
-- Consult contrasting scholarly treatments of the mission discourse and Matthew/Luke relationship.
-- Confirm that the site presents narrator actions and disciples' replies separately from direct Jesus speech.
-- Add reviewer, date, exact citations and evidence dispositions before any status promotion.
+WEBP gives seventy at the sending and return. The NET editors favor seventy-two. Their note at verse 1 reports B and D among the witnesses to seventy-two and A and W among those to seventy. The editors consider whether familiar scriptural groups of seventy influenced copying, and whether the tradition of seventy-two translators could have influenced copying in the other direction. These are explanations proposed for the difference. The witness reports come from the note, and the number occurs in the narrator's framing. Neither reading changes the messengers' speech in verse 17 into a saying by Jesus. [NET note and access record](/sources/#source-net-luke10-textual-notes)
 
-**Disposition:** preliminary mapping; no research records promoted beyond `draft`.
+At 22 WEBP describes Jesus turning to the disciples. The SBLGNT main text proceeds directly to his claim about what the Father entrusted to him. Its edition note gives the longer introduction in Robinson–Pierpont. In both presentations verse 23 marks a private address. The difference matters to identifying the audience of 22 even though both editions give the saying to Jesus. [Greek edition and access record](/sources/#source-sblgnt-mission-luke10)
+
+## Martha's request and Jesus' reply
+
+Martha asks for help with the work in verse 40. Luke attributes no words to Mary. Jesus addresses Martha's worry and defends the choice Mary made. The NET note at 42 reports a longer reading allowing a few things or one, alongside the shorter reference to one necessity printed in WEBP and NET. The longer form leaves more room for hearing advice about the scale of the preparations. Both forms retain Mary's freedom to listen. Turning the episode into a universal ranking of household labor and learning requires further argument. Manuscript images and a full critical apparatus remain unexamined. [Luke 10:38–42](/passages/lk-10-38-42/) · [Reply to Martha](/teachings/lk-s-10-41-42/) · [NET note](/sources/#source-net-luke10-textual-notes)
 
 ## Primary-text navigation
 

@@ -1261,15 +1261,19 @@
     "kind": "textual-observation",
     "assessment": "agreement",
     "title": "Jesus permits hospitality for mission workers",
-    "observation": "Jesus permits hospitality for mission workers; Paul defends material support for proclaimers.",
-    "alternateReading": "Paul voluntarily forgoes a right he recognizes, rather than rejecting the right itself.",
-    "limitation": "Mission support must be distinguished from general household economic obligations.",
+    "observation": "Matthew speaks of food for the worker and Luke of pay in the context of meals. Paul attributes to the Lord a ruling that proclaimers can derive their livelihood from the gospel.",
+    "alternateReading": "If receiving support were compulsory, preaching without charge would create tension. Paul explicitly describes support as a right he can forgo.",
+    "limitation": "The Greek wording in 1 Corinthians 9:14 differs from both Gospel formulations. These passages cannot establish which form of an earlier saying Paul knew.",
     "passageIds": [
+      "mt-10-05-15",
       "lk-10-01-12",
       "1co-09-01-18"
     ],
     "sourceIds": [
-      "web-protestant-66"
+      "web-protestant-66",
+      "sblgnt-mission-luke10",
+      "sblgnt-mission-matt10",
+      "sblgnt-mission-1cor9"
     ]
   },
   {
