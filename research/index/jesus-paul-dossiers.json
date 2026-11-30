@@ -150,18 +150,29 @@
     "id": "divorce-the-lord-and-pauls-guidance",
     "title": "Divorce: Gospel sayings and Paul's distinction of authority",
     "topicId": "marriage-divorce",
-    "classification": "different-emphasis",
+    "classification": "apparent-tension",
     "researchQuestion": "How does Paul's stated distinction between a command attributed to the Lord and his own guidance relate to the Gospel divorce sayings?",
-    "assessment": "Paul explicitly appeals to an instruction of the Lord concerning marital separation while supplying his own judgment about cases involving an unbelieving spouse.",
-    "commonGround": "Gospel accounts and 1 Corinthians address marital stability and treat divorce as a serious ethical matter.",
+    "assessment": "Paul invokes the instruction of the Lord against believer-initiated dissolution and extends the guidance to an unbeliever’s departure. Apparent tension concerns whether the release in 7:15 implies freedom to remarry.",
+    "commonGround": "Mark and Matthew forbid separating what God joined. Paul invokes the Lord’s instruction against separation and directs believers to stay with willing spouses.",
     "differences": [
-      "Mark narrates a controversy and later private instruction; Matthew includes qualification language in its marriage teaching.",
-      "1 Corinthians 7:10–16 explicitly distinguishes a command attributed to the Lord from Paul speaking to believers in mixed-belief marriages, which the selected Gospel episodes do not address in the same way."
+      "Matthew 5:32 and 19:9 qualify different statements. Mark and Luke give no express qualification, and the final clause of Matthew 19:9 varies across witnesses.",
+      "Paul addresses mixed-belief marriages and tells believers to accept an unbelieving spouse’s departure. The Gospel sayings give no explicit ruling on that case.",
+      "First Corinthians 7:15 uses enslavement language, and 7:27 and 39 use binding language. Verse 39 expressly permits remarriage after widowhood. The implications of verse 15 for remarriage are inferred."
     ],
-    "counterReading": "Paul's guidance can be interpreted as an application to a new situation, or as a modification of a strict prohibition. The textual evidence does not decide all contemporary divorce and remarriage cases.",
-    "limitations": "The reference to 'not I but the Lord' is a reported authority distinction in Paul's letter, not an independently recoverable audio transcript of Jesus' utterance.",
+    "counterReading": "Instone-Brewer reads Paul’s release as including remarriage in light of ancient divorce practices. Laney reads it as accepting the departure under a continuing restriction on remarriage.",
+    "limitations": "Paul identifies the authority invoked in 7:10 without indicating the exact form of the instruction he received. The documentary parallels come from other communities, and the distinct verbs alone cannot settle remarriage after abandonment.",
     "sourceIds": [
-      "web-protestant-66"
+      "web-protestant-66",
+      "sblgnt-divorce-collation",
+      "thgnt-matthew-19-9",
+      "guenther-2002-divorce",
+      "loader-2015-divorce",
+      "instone-brewer-2001-graeco-roman-divorce",
+      "instone-brewer-2001-jewish-divorce",
+      "laney-1982-corinthian-divorce",
+      "das-2026-not-enslaved",
+      "p-oxy-2-266-divorce",
+      "p-mur-19-divorce"
     ],
     "jesus": [
       {
@@ -178,15 +189,24 @@
         "passageId": "lk-16-18-18",
         "note": "Luke has a short statement in a different literary context.",
         "sayingId": "lk-s-16-18-18"
+      },
+      {
+        "passageId": "mt-05-21-48",
+        "note": "Matthew 5:31–32 qualifies the statement about a man causing his dismissed wife to commit adultery.",
+        "sayingId": "mt-s-05-31-32"
       }
     ],
     "paul": [
       {
         "passageId": "1co-07-10-16",
         "note": "Paul draws a boundary between a Lord-attributed prohibition and his own advice concerning a nonbelieving spouse."
+      },
+      {
+        "passageId": "1co-07-25-40",
+        "note": "Verses 27 and 39 use binding language. Verse 39 expressly allows remarriage after widowhood."
       }
     ],
-    "relatedComparison": null
+    "relatedComparison": "marriage-and-divorce"
   },
   {
     "status": "draft",

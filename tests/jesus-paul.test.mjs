@@ -58,8 +58,8 @@ test("all seven generally undisputed letters appear as direct Pauline witnesses"
     }
   }
   assert.deepEqual([...seen].sort(),[...paulineLetters].sort());
-  assert.equal(paulLinks,26);
-  assert.equal(gospelLinks,24);
+  assert.equal(paulLinks,27);
+  assert.equal(gospelLinks,25);
 });
 
 test("nine new Pauline passages have correct edition, provenance and reciprocal topics",()=>{
@@ -136,6 +136,8 @@ test("high-risk Jesus-Paul comparisons preserve narrative and legal distinctions
   const marriage=byId.get("divorce-the-lord-and-pauls-guidance");
   assert.match(marriage.assessment,/instruction of the Lord/i);
   assert.ok(marriage.paul.some(w=>w.passageId==="1co-07-10-16"));
+  assert.ok(marriage.paul.some(w=>w.passageId==="1co-07-25-40"));
+  assert.ok(marriage.jesus.some(w=>w.sayingId==="mt-s-05-31-32"));
   const state=byId.get("political-authority-and-taxation");
   assert.equal(state.classification,"apparent-tension");
   assert.ok(state.paul.some(w=>w.passageId==="ro-13-01-07"));

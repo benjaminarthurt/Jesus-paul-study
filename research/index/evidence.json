@@ -677,33 +677,86 @@
     "status": "draft",
     "passageIds": [
       "mk-10-02-12",
+      "mt-19-01-12",
       "1co-07-10-16"
     ],
     "sourceIds": [
-      "web-protestant-66"
+      "web-protestant-66",
+      "sblgnt-divorce-collation"
     ],
-    "observation": "Paul attributes a prohibition of marital separation to the Lord, consistent with the restrictive Markan tradition.",
-    "alternateReading": "The precise transmitted saying known to Paul need not match Mark verbatim.",
-    "limitation": "The written Gospel and Pauline letter are distinct historical witnesses."
+    "observation": "Paul attributes a restriction on separation to the Lord. The verb for separation also appears in the creation appeal in Mark 10:9 and Matthew 19:6.",
+    "alternateReading": "The shared vocabulary supports continuity while leaving the form and transmission of the earlier instruction open.",
+    "limitation": "Paul does not name a written Gospel or quote a complete Gospel formulation."
   },
   {
     "id": "marriage-and-divorce-abandonment",
     "comparisonId": "marriage-and-divorce",
     "title": "Abandonment and exceptions",
     "kind": "textual-observation",
-    "assessment": "tension",
+    "assessment": "interpretation-dependent",
     "status": "draft",
     "passageIds": [
       "lk-16-18-18",
       "mt-19-01-12",
-      "1co-07-10-16"
+      "1co-07-10-16",
+      "1co-07-25-40"
     ],
     "sourceIds": [
-      "web-protestant-66"
+      "web-protestant-66",
+      "sblgnt-divorce-collation",
+      "instone-brewer-2001-jewish-divorce",
+      "laney-1982-corinthian-divorce",
+      "das-2026-not-enslaved"
     ],
-    "observation": "Paul permits departure by an unbelieving spouse and describes the believer as not enslaved.",
-    "alternateReading": "Permission to accept separation may not entail permission to remarry.",
-    "limitation": "The meaning of bondage and Matthew's exception require linguistic review."
+    "observation": "Verse 15 permits accepting the departure and describes the believer as not enslaved. Verses 27 and 39 use a different verb for marital binding, and verse 39 expressly authorizes marriage after widowhood.",
+    "alternateReading": "The scope of the release is disputed. Instone-Brewer includes remarriage, whereas Laney understands the restriction on remarriage to continue.",
+    "limitation": "Verse 15 contains no express ruling on remarriage. The distinct verbs alone do not settle whether Paul expected the believer to be free to marry."
+  },
+  {
+    "id": "marriage-and-divorce-matthew-qualification",
+    "comparisonId": "marriage-and-divorce",
+    "title": "Matthew’s two qualifications and the variant in 19:9",
+    "kind": "text-critical",
+    "assessment": "interpretation-dependent",
+    "status": "draft",
+    "passageIds": [
+      "mt-05-21-48",
+      "mt-19-01-12",
+      "lk-16-18-18"
+    ],
+    "sourceIds": [
+      "web-protestant-66",
+      "sblgnt-divorce-collation",
+      "thgnt-matthew-19-9",
+      "guenther-2002-divorce",
+      "loader-2015-divorce"
+    ],
+    "observation": "The qualifications modify distinct statements in Matthew 5:32 and 19:9. The final clause about marrying a divorced woman appears in the SBL and Tyndale House editions of 19:9 and is absent in NA28.",
+    "alternateReading": "Guenther proposes an exclusion from the scope of the discussion in Matthew 19 and an unlawful-union referent. Loader proposes an implicit adultery rule behind the divorce sayings.",
+    "limitation": "The manuscript readings are reported through an edition apparatus. Loader’s proposal concerns an inferred presupposition of the sayings."
+  },
+  {
+    "id": "marriage-and-divorce-documentary-controls",
+    "comparisonId": "marriage-and-divorce",
+    "title": "Ancient deeds and the inference about remarriage",
+    "kind": "historical-interpretation",
+    "assessment": "interpretation-dependent",
+    "status": "draft",
+    "passageIds": [
+      "1co-07-10-16",
+      "1co-07-25-40"
+    ],
+    "sourceIds": [
+      "web-protestant-66",
+      "instone-brewer-2001-graeco-roman-divorce",
+      "instone-brewer-2001-jewish-divorce",
+      "laney-1982-corinthian-divorce",
+      "p-oxy-2-266-divorce",
+      "p-mur-19-divorce"
+    ],
+    "observation": "P.Oxy. 2.266 documents settlement and dissolution. P.Mur. 19 records a settlement and explicitly frees the recipient to marry a Jewish man.",
+    "alternateReading": "The papyri can illuminate why release could imply permission to remarry in some settings. Verse 15 can also be read as releasing the believer from the duty to prevent departure.",
+    "limitation": "The deeds come from separate communities. They cannot independently establish first-century Corinthian practice or Paul’s intended meaning."
   },
   {
     "id": "forgiveness-and-restoration-discipline",
