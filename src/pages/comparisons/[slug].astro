@@ -1,5 +1,6 @@
 ---
 import ComparisonUnits from "../../components/ComparisonUnits.astro";
+import { sourceAccessLabels } from "../../lib/source-access.mjs";
 import Base from "../../layouts/Base.astro";
 import { getCollection, render } from "astro:content";
 import passages from "../../../research/index/passages.json";
@@ -107,7 +108,7 @@ const evaluationLabels: Record<string,string> = {
       {citedSources.map(source => source && <li id={`source-${source.id}`}>
         <a href={source.url} target="_blank" rel="noopener noreferrer"><strong>{source.author}. {source.title}.</strong></a>
         <span>{source.publisher}{source.year ? ` (${source.year})` : ""}. {source.location}.</span>
-        <small><strong>Inspected material:</strong> {source.accessScope.replaceAll("-"," ")}. {source.note}</small>
+        <small><strong>Access:</strong> {sourceAccessLabels[source.accessScope]}. {source.note}</small>
       </li>)}
     </ol>
   </section>}

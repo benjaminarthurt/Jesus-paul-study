@@ -22,7 +22,7 @@ James 5:12 supplies a relevant non-Pauline comparison for eventual review. Matth
 
 - Matthew V. Novenson, “God Is Witness”: A Classical Rhetorical Idiom in Its Pauline Usage (2010). [Repository PDF](https://www.research.ed.ac.uk/files/9902533/NOVENSON_2010_God_Is_Witness.pdf). Abstract and example list inspected; full argument not reviewed.
 - Hardin, Galatians 1–2 Without a Mirror: Reflections on Paul's Conflict with the Agitators, Tyndale Bulletin 65.2 (2014), 275–303. [Article PDF](https://www.tyndalebulletin.org/article/29379.pdf). Selected discussion around p. 289 inspected.
-- J. Paul Sampley, “Before God, I Do Not Lie” (Gal. 1:20): Paul's Self-Defence in the Light of Roman Legal Praxis, NTS 23 (1977), 477–482. Bibliographic reference and interpretation encountered through Hardin, not independently read.
+- J. Paul Sampley, “Before God, I Do Not Lie” (Gal. 1:20): Paul's Self-Defence in the Light of Roman Legal Praxis, NTS 23 (1977), 477–482. Bibliographic reference and interpretation encountered through Hardin, not independently read. [Catalog record and indirect source](/sources/#source-sampley-galatians-roman-oath)
 - Authenticity of the Ban on Swearing (Matt. 5:34–37), JSNT 43 (1991). [Accessible excerpt](https://www.academia.edu/2093481/Authenticity_of_the_Ban_on_Swearing_Matt_5_34_37_). Selected discussion of possible exceptions inspected; full bibliographic details and argument remain to be verified.
 
 ## Remaining verification

@@ -15,7 +15,7 @@ Luke 10:7 and 1 Corinthians 9:14 recognize support for mission workers. Paul att
 
 - Ryan S. Schellenberg, Did Paul Refuse an Offer of Support from the Corinthians?, JSNT 40 (2018), 312–336. https://doi.org/10.1177/0142064X17753331 — publisher abstract and opening argument in author-uploaded extract consulted.
 - Joel N. Lohr, He Identified with the Lowly and Became a Slave to All: Paul's Tentmaking as a Strategy for Mission, Currents in Theology and Mission 34 (2007), 179–187. https://scholarlycommons.pacific.edu/ed-facarticles/24/ — repository abstract consulted.
-- Todd D. Still, Did Paul Loathe Manual Labor? Revisiting the Work of Ronald F. Hock on the Apostle's Tentmaking and Social Class, JBL 125 (2006), 781–795 — identified through secondary discussion; original article not consulted. https://doi.org/10.1177/01461079251317536 is the later discussion, not Still's article.
+- Todd D. Still, Did Paul Loathe Manual Labor? Revisiting the Work of Ronald F. Hock on the Apostle's Tentmaking and Social Class, JBL 125 (2006), 781–795 — identified from the author’s publication list. [Catalog record and access scope](/sources/#source-still-paul-manual-labor)
 
 ## Limitations and next checks
 

@@ -1,21 +1,19 @@
 ---
 import { getCollection } from "astro:content";
+import { sourceAccessLabels } from "../lib/source-access.mjs";
 import Base from "../layouts/Base.astro";
 import sources from "../../research/index/sources.json";
 import evidence from "../../research/index/evidence.json";
 const issues = await getCollection("issues");
 const sorted = [...sources].sort((a,b)=>a.title.localeCompare(b.title));
-const accessLabels: Record<string,string> = {
-  "full-text": "Full text or online article inspected",
-  "publisher-abstract-only": "Publisher abstract only",
-  "selected-excerpt": "Selected excerpt only"
-};
+const byId = new Map(sorted.map(source => [source.id, source]));
+const comparisons = await getCollection("comparisons");
 const counts = new Map(sorted.map(s=>[s.id,evidence.filter(e=>e.sourceIds.includes(s.id)).length]));
 ---
 <Base title="Sources and review">
   <p class="eyebrow">Research transparency</p>
   <h1>Sources &amp; bibliography</h1>
-  <p class="lead">A traceable record of the primary Bible edition and outside scholarship used in each research pilot. Every entry specifies exactly how much source material was inspected.</p>
+  <p class="lead">A traceable record of the primary Bible edition and outside scholarship used in each research pilot. Each entry identifies the material inspected or how the citation was found.</p>
   <p class="warning">Having a source link does <strong>not</strong> mean a study has passed independent scholarly review. All current comparisons remain marked <strong>draft</strong>. An abstract is not the same as examining a complete monograph.</p>
   <section aria-labelledby="bibliography-heading">
     <h2 id="bibliography-heading">Cataloged sources ({sorted.length})</h2>
@@ -25,10 +23,14 @@ const counts = new Map(sorted.map(s=>[s.id,evidence.filter(e=>e.sourceIds.includ
         <h3><a href={s.url} target="_blank" rel="noopener noreferrer">{s.title}</a></h3>
         <p><strong>{s.author}</strong> · {s.publisher}{s.year ? ` · ${s.year}` : ""}</p>
         <p><strong>Specific material:</strong> {s.location}</p>
-        <p><strong>Access:</strong> {accessLabels[s.accessScope] ?? s.accessScope}</p>
+        <p><strong>Access:</strong> {sourceAccessLabels[s.accessScope]}</p>
         <p>{s.note}</p>
+        {"viaSourceId" in s && <p><a href={"#source-" + s.viaSourceId}>Discussed by {byId.get(s.viaSourceId)?.author}</a></p>}
         <div class="meta">Cited by {counts.get(s.id)} preliminary evidence claim(s)</div>
-        {issues.some(i => i.data.sourceIds?.includes(s.id)) && <ul>{issues.filter(i => i.data.sourceIds?.includes(s.id)).map(i => <li><a href={`/modern-issues/${i.id}/`}>{i.data.title}</a></li>)}</ul>}
+        {[...comparisons.map(entry => ({ entry, section: "comparisons" })),
+          ...issues.map(entry => ({ entry, section: "modern-issues" }))]
+          .filter(({entry}) => entry.data.sourceIds?.includes(s.id))
+          .map(({entry, section}) => <p><a href={`/${section}/${entry.id}/`}>{entry.data.title}</a></p>)}
       </article>)}
     </div>
   </section>

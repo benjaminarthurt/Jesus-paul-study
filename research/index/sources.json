@@ -6,9 +6,9 @@
     "title": "World English Bible, Protestant 66-book edition (engwebp)",
     "publisher": "eBible.org",
     "year": null,
-    "location": "Matthew 5; Mark 7; Galatians 2–5; Romans 3, 7, 8, 10, 13; Acts 15; Luke 6, 12, 16, 18, 19; Mark 10, 12, 14; Matthew 6, 19, 25; 1 Corinthians 16; 2 Corinthians 8–9; Romans 12, 15; Acts 4; 1 Timothy 6; Luke 8, 10, 24; John 4, 20; Matthew 28; Romans 16; 1 Corinthians 11, 14, 16; Galatians 3; Philippians 4; Acts 18; 1 Timothy 2–3; Titus 2",
+    "location": "Selected passages and chapter contexts recorded in the passage audits and research studies.",
     "url": "https://ebible.org/engwebp/",
-    "accessScope": "full-text",
+    "accessScope": "selected-excerpt",
     "note": "Chapter links in passage records point to this edition. Biblical text is linked, not republished in this repository."
   },
   {
@@ -20,7 +20,7 @@
     "year": 2023,
     "location": "Sections 2 ('Christ the end of the law') and 5 ('I have not come to abolish the law')",
     "url": "https://www.saet.ac.uk/Christianity/LawintheNewTestament",
-    "accessScope": "full-text",
+    "accessScope": "selected-excerpt",
     "note": "Discusses diversity within Paul and Matthew, including the possibility and limits of interpreting Matthew as a response to Pauline ideas."
   },
   {
@@ -32,7 +32,7 @@
     "year": 2015,
     "location": "Abstract; discussion of fulfilment and kingdom; Conclusion",
     "url": "https://doi.org/10.4102/ids.v49i1.1910",
-    "accessScope": "full-text",
+    "accessScope": "selected-excerpt",
     "note": "Proposes a salvation-historical/kingdom interpretation of Matthew's fulfilment language. Interpretive proposal, not consensus."
   },
   {
@@ -44,7 +44,7 @@
     "year": 2024,
     "location": "Abstract; sections on Mark 7.18–19 and alternative parsing",
     "url": "https://doi.org/10.1017/S0028688523000516",
-    "accessScope": "full-text",
+    "accessScope": "selected-excerpt",
     "note": "Argues against the conventional narrator-gloss reading of Mark 7:19c. One recent scholarly case, not a settled correction of all translations."
   },
   {
@@ -212,7 +212,7 @@
     "year": 2010,
     "location": "Publisher introduction/extract only: history of authenticity debate and critical authorship consensus",
     "url": "https://doi.org/10.1093/obo/9780195393361-0089",
-    "accessScope": "publisher-abstract-only",
+    "accessScope": "selected-excerpt",
     "note": "Only the accessible Oxford introduction inspected. It documents dispute and critical skepticism about Pastoral authorship; the full bibliography was not accessed."
   },
   {
@@ -306,9 +306,9 @@
     "title": "NET Bible textual note on John 5:3b–4",
     "publisher": "Bible.org / NET Bible",
     "year": null,
-    "location": "John 5:4 textual criticism annotation",
+    "location": "John 5:4 textual criticism annotation The inspection covers the cited note, not the complete edition.",
     "url": "https://classic.net.bible.org/passage.php?passage=Joh+5%3A4",
-    "accessScope": "full-text",
+    "accessScope": "selected-excerpt",
     "note": "Textual note inspected for early witness omissions and later expansions around the angel and pool; this is an edition-level translator note, not a peer-reviewed standalone paper."
   },
   {
@@ -318,9 +318,9 @@
     "title": "NET Bible textual note on John 7:53–8:11",
     "publisher": "Bible.org / NET Bible",
     "year": null,
-    "location": "John 7:53–8:11 textual criticism annotation",
+    "location": "John 7:53–8:11 textual criticism annotation The inspection covers the cited note, not the complete edition.",
     "url": "https://classic.net.bible.org/passage.php?passage=Joh+7%3A53--8%3A11",
-    "accessScope": "full-text",
+    "accessScope": "selected-excerpt",
     "note": "Editorial note inspected for early omission and differing manuscript locations of the adulterous-woman story. Majority early textual evidence weighs against Johannine originality; this does not by itself determine whether the story preserves an early historical tradition."
   },
   {
@@ -846,5 +846,30 @@
     "location": "Article II on the ban and its relation to breaking bread, with the transition to Article III.",
     "note": "The English translation was consulted for the order of admonition and the explicit citation of Matthew 18. Local enforcement was not surveyed.",
     "accessScope": "selected-excerpt"
+  },
+  {
+    "id": "sampley-galatians-roman-oath",
+    "type": "peer-reviewed-article",
+    "author": "J. Paul Sampley",
+    "title": "Before God, I Do Not Lie (Gal. 1:20): Paul’s Self-Defence in the Light of Roman Legal Praxis",
+    "publisher": "New Testament Studies",
+    "year": 1977,
+    "url": "https://doi.org/10.1017/S0028688500012443",
+    "accessScope": "secondary-citation",
+    "viaSourceId": "hardin-galatians-without-mirror",
+    "location": "Volume 23, pages 477–482. Cambridge bibliographic metadata and Hardin’s discussion on p. 289.",
+    "note": "The original argument was not inspected. The account of the oath’s function comes from Hardin’s discussion."
+  },
+  {
+    "id": "still-paul-manual-labor",
+    "type": "peer-reviewed-article",
+    "author": "Todd D. Still",
+    "title": "Did Paul Loathe Manual Labor? Revisiting the Work of Ronald F. Hock on the Apostle’s Tentmaking and Social Class",
+    "publisher": "Journal of Biblical Literature",
+    "year": 2006,
+    "url": "https://truettseminary.baylor.edu/sites/g/files/ecbvkj631/files/2023-03/Curriculum%20Vitae%20of%20Todd%20D.%20Still.pdf",
+    "accessScope": "bibliographic-only",
+    "location": "Volume 125, pages 781–795, as listed in the author’s Baylor CV.",
+    "note": "The link leads to the publication listing. No argument from the article has been verified or used as evidence."
   }
 ]

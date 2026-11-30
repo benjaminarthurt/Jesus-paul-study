@@ -1,4 +1,5 @@
 ---
+import { sourceAccessLabels } from "../../lib/source-access.mjs";
 import Base from "../../layouts/Base.astro";
 import dossiers from "../../../research/index/jesus-paul-dossiers.json";
 import passages from "../../../research/index/passages.json";
@@ -95,7 +96,7 @@ const categories:Record<string,string>={
     <ol class="source-list">
       {cited.map(source=>source && <li>
         <a href={source.url} target="_blank" rel="noopener noreferrer"><strong>{source.author} — {source.title}</strong></a>
-        <span>{source.publisher} · Access: {source.accessScope.replaceAll("-"," ")}</span>
+        <span>{source.publisher} · Access: {sourceAccessLabels[source.accessScope]}</span>
         <small>{source.note}</small>
       </li>)}
     </ol>
