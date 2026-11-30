@@ -8,16 +8,19 @@
     "status": "draft",
     "passageIds": [
       "mt-05-17-20",
-      "mt-05-21-48"
+      "mt-05-21-48",
+      "mt-28-16-20"
     ],
     "sourceIds": [
       "web-protestant-66",
       "novenson-2023-law",
-      "trout-2015-fulfilment"
+      "trout-2015-fulfilment",
+      "sblgnt-mosaic-law",
+      "sim-2002-matthew-paul"
     ],
     "observation": "Matthew's Jesus denies abolishing the Law and associates doing and teaching commandments with standing in the kingdom.",
-    "alternateReading": "Matthew's fulfilment language can refer to the arrival of the kingdom and a new authoritative interpretation rather than an unqualified requirement that every Torah rule binds all later Gentile followers.",
-    "limitation": "This is Matthew's literary presentation of Jesus; the historical occasion and relation to later Gentile communities are reconstructed, not independently observed."
+    "alternateReading": "Sim links Matthew 5:19 to the commission to teach all nations and reads full Torah observance. Trout reads fulfillment in light of the kingdom and Matthew’s use of fulfillment language elsewhere.",
+    "limitation": "Matthew 28:19–20 supports broadly applying Jesus’ commands to Gentile disciples. The Gospel does not specify whether this requires Gentile circumcision."
   },
   {
     "id": "law-02-paul-pedagogue",
@@ -28,17 +31,21 @@
     "status": "draft",
     "passageIds": [
       "ga-03-10-14",
+      "ga-02-11-21",
+      "ga-03-15-22",
       "ga-03-23-25",
       "ga-05-02-06"
     ],
     "sourceIds": [
       "web-protestant-66",
       "novenson-2023-law",
-      "thiessen-2016-gentiles"
+      "thiessen-2016-gentiles",
+      "sblgnt-mosaic-law",
+      "fredriksen-2010-nations"
     ],
     "observation": "Paul describes the Law's custodial role as bounded by the coming of faith and strongly resists circumcision being imposed on Gentile Christ-followers.",
     "alternateReading": "The target may be Gentile entry into Abraham's promise rather than a universal declaration that Jews must abandon Torah observance.",
-    "limitation": "The precise applicability of Paul's argument to Jewish observance remains debated; the Thiessen source was checked at abstract level only."
+    "limitation": "The circumcision dispute concerns Gentile inclusion. Galatians 2:15–16 includes Jews in the justification argument. Fredriksen offers a historical reconstruction; Thiessen’s entry is abstract-only."
   },
   {
     "id": "law-03-paul-upholds",
@@ -55,7 +62,8 @@
     ],
     "sourceIds": [
       "web-protestant-66",
-      "novenson-2023-law"
+      "novenson-2023-law",
+      "sblgnt-mosaic-law"
     ],
     "observation": "Romans 3:31 rejects nullifying the Law; Romans 7:12 calls the commandment holy; Romans 13 and Galatians 5 connect love with the Law's fulfillment.",
     "alternateReading": "These affirmations need not imply that Paul requires all Gentiles to observe every Mosaic regulation; 'fulfill' and 'establish' require argument-specific interpretation.",
@@ -71,16 +79,18 @@
     "passageIds": [
       "mk-07-01-13",
       "mk-07-14-23",
-      "mt-15-01-20"
+      "mt-15-01-20",
+      "ro-14-13-23"
     ],
     "sourceIds": [
       "web-protestant-66",
       "williams-2024-mark7",
-      "novenson-2023-law"
+      "novenson-2023-law",
+      "sblgnt-mosaic-law"
     ],
     "observation": "Mark 7 reports a dispute about handwashing, tradition, and defilement. The Greek phrase in 7:19c has been taken as an explanatory gloss that Jesus declared all foods clean.",
     "alternateReading": "Logan Williams argues that the phrase belongs to Jesus' digestive explanation, relating the debate to ritual impurity rather than a repeal of prohibited animals.",
-    "limitation": "Competing grammatical analyses and translation punctuation must be stated; Mark 7 cannot simply be equated with abolition of all food laws."
+    "limitation": "The masculine and neuter forms are a textual variant. The narrator and digestive readings are alternative parses of the masculine form. Matthew 15:20 narrows its conclusion to unwashed hands."
   },
   {
     "id": "law-05-two-jerusalem-accounts",
@@ -92,15 +102,20 @@
     "passageIds": [
       "ac-15-01-29",
       "ga-02-01-10",
-      "ga-02-11-21"
+      "ga-02-11-21",
+      "ac-11-27-30"
     ],
     "sourceIds": [
       "web-protestant-66",
-      "abs-jerusalem-2010"
+      "abs-jerusalem-2010",
+      "sblgnt-mosaic-law",
+      "morgado-1994-jerusalem",
+      "taylor-2001-jerusalem",
+      "net-acts-15-decree"
     ],
     "observation": "Acts presents communal deliberation and a formal decision concerning Gentiles, while Paul describes a meeting focused on his Gentile gospel and a later public disagreement with Peter.",
-    "alternateReading": "Some interpreters harmonize the meetings as different perspectives on the same event; others consider separate meetings or editorial shaping.",
-    "limitation": "Acts is a later narrative; it should not be quoted as Paul's unmediated report. Historical identity and sequencing of the meetings are debated."
+    "alternateReading": "The private meeting could fit within the public council, or Paul could be describing the famine-relief visit. The overlap in people and themes supports the first option; the relief context and unmentioned decree support considering the second.",
+    "limitation": "Acts is a later narrative. Galatians does not say that James ordered Cephas to withdraw, and the account does not settle the calendar date of the Antioch dispute."
   },
   {
     "id": "law-06-fulfilment-and-boundaries",
@@ -120,11 +135,58 @@
       "web-protestant-66",
       "novenson-2023-law",
       "trout-2015-fulfilment",
-      "thiessen-2016-gentiles"
+      "thiessen-2016-gentiles",
+      "sblgnt-mosaic-law",
+      "sim-2002-matthew-paul"
     ],
     "observation": "The texts speak about continuity of scripture, how God's promises reach fulfillment, inclusion of Gentiles, and moral transformation; these are not necessarily identical questions.",
     "alternateReading": "Matthew's insistence on even minor commandments can still represent a genuine disagreement with claims that all followers are released from specific Torah obligations.",
-    "limitation": "Romans 10:4 uses telos, whose interpretation as end, goal or culmination varies. A reconciled reading is a hypothesis, not proof that there is no theological tension."
+    "limitation": "A shared appeal to Torah’s authority or fulfillment does not resolve which obligations apply to Gentile followers. Matthew names no circumcision rule in these sayings."
+  },
+  {
+    "id": "law-07-telos-and-righteousness",
+    "comparisonId": "law-and-faith",
+    "title": "Romans 10:4 qualifies the Law’s telos by righteousness and belief",
+    "kind": "textual-observation",
+    "assessment": "interpretation-dependent",
+    "status": "draft",
+    "passageIds": [
+      "ro-09-30-10-03",
+      "ro-10-04-04",
+      "ro-10-05-21",
+      "ro-03-28-31"
+    ],
+    "sourceIds": [
+      "web-protestant-66",
+      "sblgnt-mosaic-law",
+      "badenas-1983-telos",
+      "schreiner-1993-romans-telos"
+    ],
+    "observation": "The Greek links the telos of the Law to righteousness for everyone who believes. Paul uses Leviticus and Deuteronomy in the argument that follows.",
+    "alternateReading": "Badenas argues for goal or culmination. Schreiner argues for the endpoint of using the Law to establish righteousness. The precise force of the prepositional phrase matters to both readings.",
+    "limitation": "The verse does not explicitly address every covenantal or ethical obligation. Badenas’s supporting lexical examples were unavailable for this pass."
+  },
+  {
+    "id": "law-08-gentile-ritual-boundaries",
+    "comparisonId": "law-and-faith",
+    "title": "Gentile inclusion and ritual obligation were distinct questions",
+    "kind": "historical-interpretation",
+    "assessment": "interpretation-dependent",
+    "status": "draft",
+    "passageIds": [
+      "ga-02-01-10",
+      "ga-05-02-06",
+      "ac-15-01-29"
+    ],
+    "sourceIds": [
+      "web-protestant-66",
+      "fredriksen-2010-nations",
+      "josephus-izates",
+      "taylor-2001-jerusalem"
+    ],
+    "observation": "Paul resists circumcision for Gentile believers. Acts presents some obligations for Gentile inclusion, while Josephus depicts Jewish advisers disagreeing about circumcision for a royal convert.",
+    "alternateReading": "Fredriksen interprets Paul’s rejection of Gentile circumcision and demand of exclusive worship as preserving a distinction between Jews and Gentiles. Other readings emphasize a broader covenantal transition.",
+    "limitation": "Josephus describes a different setting and does not corroborate Paul or Acts. Taylor’s decree parallels are used only as summarized in the publisher abstract."
   },
   {
     "id": "wealth-01-rich-ruler",

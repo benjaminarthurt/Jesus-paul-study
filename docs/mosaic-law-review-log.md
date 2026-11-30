@@ -26,3 +26,9 @@ Matthew's Gospel presents Jesus as upholding the Law while using fulfillment lan
 - [ ] Keep status as `draft` until the above work is complete.
 
 Git commit history provides a public revision trail if and when the repository is published.
+
+## 2026-11-30 critical collation
+
+Recorded SBL Greek text and apparatus checks for Matthew’s fulfillment claim, Paul’s custodian metaphor and use of *telos*, Mark’s participle, and the Acts/Galatians chronology. Added a stable Acts 11 relief passage, two evidence records, and claim-level citations to Sim, Fredriksen, Schreiner, Morgado, and contextual primary evidence in Josephus. The [critical collation](../research/reviews/mosaic-law-critical-collation.md) documents the detailed observations and access limits. The original evidence and reviews remain available.
+
+The comparison continues to give weight to Matthew 28’s instruction to all nations and Paul’s opposition to imposing circumcision on Gentiles. The cited Gospel texts leave the specific circumcision obligation implicit under the strongest continuity interpretation. Manuscript information beyond the SBL edition apparatus comes from published textual notes. The full Badenas and Taylor treatments were unavailable in this pass. A separate reviewer still needs to assess the claim-to-source links, counterreadings, and editorial status.

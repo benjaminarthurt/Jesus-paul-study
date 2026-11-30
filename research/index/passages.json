@@ -1244,6 +1244,18 @@
     "sourceUrl": "https://ebible.org/engwebp/ACT04.htm"
   },
   {
+    "id": "ac-11-27-30",
+    "bookId": "ac",
+    "reference": "Acts 11:27–30",
+    "sourceLayer": "acts",
+    "summary": "Antioch sends famine relief to the Judean elders through Barnabas and Saul. Some chronological reconstructions identify this visit with Paul’s account in Galatians 2:1–10.",
+    "topics": [
+      "mosaic-law"
+    ],
+    "status": "draft",
+    "sourceUrl": "https://ebible.org/engwebp/ACT11.htm"
+  },
+  {
     "id": "ac-15-01-29",
     "bookId": "ac",
     "reference": "Acts 15:1–29",
