@@ -1,5 +1,8 @@
 ---
 import Base from "../../layouts/Base.astro";
+import WebpVerses from "../../components/WebpVerses.astro";
+import chapters from "../../../research/text/webp-nt.json";
+import { webpExcerpt } from "../../lib/webp-reader.mjs";
 import passages from "../../../research/index/passages.json";
 import books from "../../../research/index/books.json";
 import evidence from "../../../research/index/evidence.json";
@@ -16,11 +19,11 @@ const leftDefault = passages.find(p=>p.id===defaultPair.left)!;
 const rightDefault = passages.find(p=>p.id===defaultPair.right)!;
 const related = (id: string) => evidence.filter(e=>e.passageIds.includes(id));
 ---
-<Base title="Side-by-side Bible passage comparison" description="Compare original passage summaries and source citations side by side, with authorship and textual-variant notices.">
+<Base title="Side-by-side Bible passage comparison" description="Compare verses from the World English Bible alongside editorial summaries, authorship and textual-variant notices.">
   <p class="eyebrow">Parallel reference workspace</p>
   <h1>Compare two passages</h1>
-  <p class="lead">Choose any two indexed passages, read the research summaries side by side, inspect textual cautions, and open each complete Bible chapter at the source.</p>
-  <p class="warning"><strong>These panels are not verse-by-verse Bible text.</strong> They contain original paraphrases and citation metadata. A pairing is a reading aid—not evidence that the passages are direct parallels, independently authored or contradictory. Check the linked primary text and the original context before interpreting.</p>
+  <p class="lead">Choose two indexed passages to read the WEBP verses, research summaries and textual cautions side by side.</p>
+  <p class="warning">The verse panels use the WEBP main text. Follow the eBible.org links for chapter context and the publisher’s footnotes. Research summaries and textual cautions accompany each passage.</p>
   <form id="compare-form" action="/compare/" method="get" class="panel compare-form" hidden>
     <label>First passage
       <select id="compare-left-select" name="left">
@@ -41,13 +44,14 @@ const related = (id: string) => evidence.filter(e=>e.passageIds.includes(id));
       <button class="button secondary" id="swap-pair" type="button">Swap passages</button>
     </div>
   </form>
-  <p id="compare-notice" class="muted" role="status" aria-live="polite" hidden></p>
+  <p id="compare-notice" class="muted" role="status"></p>
   <p class="meta"><a id="compare-permalink" href={compareHref(defaultPair.left,defaultPair.right)}>Permanent link to this pair</a> · <a href="/search/">Search all passages</a></p>
   <div class="split comparison-reader">
     <article class="panel compare-pane" id="compare-left" aria-label="First passage">
       <p class="eyebrow">First passage</p><h2>{leftDefault.reference}</h2>
       <p class="meta">{corpusLabels[leftDefault.sourceLayer]} · {leftDefault.status}</p>
       <p>{leftDefault.summary}</p>
+      <div data-default-passage={leftDefault.id}><WebpVerses verses={webpExcerpt(leftDefault, chapters)} sourceUrl={leftDefault.sourceUrl} open /></div>
       <p><a href={`/passages/${leftDefault.id}/`}>Research and citations</a> · <a href={leftDefault.sourceUrl} target="_blank" rel="noopener noreferrer">Read WEBP chapter</a></p>
       <p class="muted">{related(leftDefault.id).length} preliminary research claims linked</p>
     </article>
@@ -55,6 +59,7 @@ const related = (id: string) => evidence.filter(e=>e.passageIds.includes(id));
       <p class="eyebrow">Second passage</p><h2>{rightDefault.reference}</h2>
       <p class="meta">{corpusLabels[rightDefault.sourceLayer]} · {rightDefault.status}</p>
       <p>{rightDefault.summary}</p>
+      <div data-default-passage={rightDefault.id}><WebpVerses verses={webpExcerpt(rightDefault, chapters)} sourceUrl={rightDefault.sourceUrl} open /></div>
       <p><a href={`/passages/${rightDefault.id}/`}>Research and citations</a> · <a href={rightDefault.sourceUrl} target="_blank" rel="noopener noreferrer">Read WEBP chapter</a></p>
       <p class="muted">{related(rightDefault.id).length} preliminary research claims linked</p>
     </article>
@@ -76,12 +81,16 @@ const related = (id: string) => evidence.filter(e=>e.passageIds.includes(id));
     </div>
   </section>
   <script>
+    import { webpEdition, webpChapterLinks } from "../../lib/webp-reader.mjs";
     import { sitePath } from "../../lib/site-path.mjs";
     import passages from "../../../research/index/passages.json";
     import evidence from "../../../research/index/evidence.json";
     import { choosePair, compareHref, corpusLabels, defaultPair, primaryUrlIsTrusted } from "../../lib/passage-search.mjs";
 
+    type Verse = { chapter: number; verse: number; text: string | null };
     const byId = new Map(passages.map(p=>[p.id,p]));
+    const defaults = new Map([...document.querySelectorAll<HTMLElement>("[data-default-passage]")]
+      .map(node => [node.dataset.defaultPassage, node]));
     const form = document.querySelector<HTMLFormElement>("#compare-form")!;
     const first = document.querySelector<HTMLSelectElement>("#compare-left-select")!;
     const second = document.querySelector<HTMLSelectElement>("#compare-right-select")!;
@@ -105,8 +114,50 @@ const related = (id: string) => evidence.filter(e=>e.passageIds.includes(id));
       if(external){a.target="_blank";a.rel="noopener noreferrer";}
       parent.append(a);
     };
+    async function renderVerses(container: HTMLElement, passage: typeof passages[number]) {
+      const initial = defaults.get(passage.id);
+      if (initial) {
+        container.append(...[...initial.children].map(node => node.cloneNode(true)));
+        return;
+      }
+
+      container.textContent = "Loading WEBP verses…";
+      try {
+        const url = sitePath(`/reader-text/${passage.id}.json`, import.meta.env.BASE_URL);
+        const response = await fetch(url, { signal: AbortSignal.timeout(10000) });
+        if (!response.ok) throw new Error("WEBP text request failed");
+        const verses: Verse[] = await response.json();
+        if (!verses.length) throw new Error("WEBP excerpt is unavailable");
+        if (!container.isConnected) return;
+
+        const details = document.createElement("details");
+        details.className = "webp-verses";
+        details.open = true;
+        details.append(element("summary", webpEdition));
+        const list = element("ol", undefined, "verse-list");
+        list.setAttribute("role", "list");
+        for (const { chapter, verse, text } of verses) {
+          const item = element("li");
+          item.append(element("strong", `${chapter}:${verse}`), " ");
+          item.append(text ?? element("em", "The WEBP main text omits this verse number."));
+          list.append(item);
+        }
+        details.append(list);
+        const source = element("p");
+        for (const { chapter, href } of webpChapterLinks(passage.sourceUrl, verses)) {
+          if (source.childNodes.length) source.append(" · ");
+          appendLink(source, href, `Chapter ${chapter} on eBible.org`, true);
+        }
+        details.append(source);
+        container.replaceChildren(details);
+      } catch {
+        if (container.isConnected) container.textContent = "WEBP text could not load here. Use the chapter link below.";
+      }
+    }
     function renderPassage(side:"left"|"right", id:string) {
       const root=document.querySelector<HTMLElement>(`#compare-${side}`)!;
+      if (root.dataset.passage === id) return;
+      root.dataset.passage = id;
       const p=byId.get(id)!;
       root.replaceChildren();
       root.append(element("p",side==="left"?"First passage":"Second passage","eyebrow"));
@@ -119,6 +170,9 @@ const related = (id: string) => evidence.filter(e=>e.passageIds.includes(id));
         warn.append(document.createTextNode(p.textualNote));
         root.append(warn);
       }
+      const verseContainer = element("div", undefined, "compare-verses");
+      root.append(verseContainer);
+      void renderVerses(verseContainer, p);
       const links=element("p",undefined,"compare-links");
       appendLink(links,`/passages/${p.id}/`,"Research and citation details");
       if(primaryUrlIsTrusted(p.sourceUrl)){
@@ -145,7 +199,10 @@ const related = (id: string) => evidence.filter(e=>e.passageIds.includes(id));
       renderPassage("right",pair.right);
       const url=sitePath(compareHref(pair.left,pair.right), import.meta.env.BASE_URL);
       permalink.href=url;
-      if(writeHistory) history.pushState(null,"",url);
+      if (writeHistory) {
+        if (location.pathname + location.search !== url) history.pushState(null, "", url);
+        notice.textContent = `Comparing ${byId.get(pair.left)!.reference} and ${byId.get(pair.right)!.reference}.`;
+      }
     }
     function restore() {
       const params=new URLSearchParams(location.search);
@@ -153,17 +210,16 @@ const related = (id: string) => evidence.filter(e=>e.passageIds.includes(id));
       const chosen=choosePair(byId.keys(),raw,defaultPair);
       first.value=chosen.left; second.value=chosen.right;
       const invalid=(raw.left && raw.left!==chosen.left)||(raw.right && raw.right!==chosen.right);
-      notice.hidden=!invalid;
       notice.textContent=invalid?"One or more passage IDs in the link were unknown; default references were used.":"";
       applySelection(false);
     }
     form.hidden=false;
-    form.addEventListener("submit",e=>{e.preventDefault();notice.hidden=true;applySelection(true);});
-    first.addEventListener("change",()=>{notice.hidden=true;applySelection(true);});
-    second.addEventListener("change",()=>{notice.hidden=true;applySelection(true);});
+    form.addEventListener("submit",e=>{e.preventDefault();applySelection(true);});
+    first.addEventListener("change",()=>{applySelection(true);});
+    second.addEventListener("change",()=>{applySelection(true);});
     document.querySelector("#swap-pair")?.addEventListener("click",()=>{
       const previous=first.value;first.value=second.value;second.value=previous;
-      notice.hidden=true;applySelection(true);
+      applySelection(true);
     });
     window.addEventListener("popstate",restore);
     restore();

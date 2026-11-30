@@ -1,8 +1,6 @@
 # Biblical text, licensing, and reuse policy
 
-Until translation and rights review is complete, the website displays **references and original paraphrases only**.
-
-Potential future primary display text: a public-domain English Bible such as the World English Bible, subject to checking the publisher's copyright/trademark notice and exact edition. Modern copyrighted translations require their own rights assessment and quotation limits.
+The reader may display the public-domain World English Bible Protestant edition (WEBP). Modern copyrighted translations require their own rights assessment and quotation limits.
 
 Greek/Hebrew text editions, critical apparatus, modern commentaries, and scholarly articles may have separate copyrights. Do not assume scholarly use permits unrestricted republication.
 
@@ -12,8 +10,6 @@ Greek/Hebrew text editions, critical apparatus, modern commentaries, and scholar
 
 The `engwebp` URL used by the project denotes the **World English Bible (Protestant edition)**, according to [eBible.org's edition description](https://ebible.org/details.php?id=engwebp). Its text is described there as otherwise identical to the Updated translation, but the edition's displayed name should be precise. The earlier `WEB Updated (66-book edition)` metadata on Mark saying records has been corrected. The Bible translation is described by its publisher as public domain, while the name "World English Bible" is a trademark. When republishing or changing actual translation text, honor the publisher's distinction.
 
-## Search and reference reader (November 2026)
+## WEBP edition used by the reader
 
-The new `/search/`, `/passages/<id>/` and `/compare/` pages display original summaries and source metadata with **chapter-level eBible links**; they do not copy the translated verse text. The [edition's publisher page](https://ebible.org/details.php?id=engwebp) states that the World English Bible Protestant edition is public domain but the World English Bible name is trademarked. Do not claim that edited or amalgamated text is the unchanged WEBP translation.
-
-Precise external verse deep links are not assumed: the display citation contains the verse range, while eBible links target checked chapter pages. Adding in-page verse anchors, full text, a different edition or a translated Greek apparatus requires separate verification and license analysis.
+The [publisher’s edition notice](https://ebible.org/details.php?id=engwebp) identifies WEBP as public domain and “World English Bible” as a trademark. The reader displays verse wording from the publisher’s verse-per-line export. Number labels and the research summaries are site content. The publisher’s chapter pages supply footnotes and original presentation. See the [edition snapshot and reproduction instructions](search-and-reader.md#webp-snapshot).
