@@ -56,3 +56,7 @@ Raymond F. Collins, [Pastoral Epistles overview](https://doi.org/10.1093/obo/978
 Before promotion: review critical Greek text and full semantic studies of `authentein`, consult competing full-text authorship arguments, separate linguistic from theological claims, record translation variants and exact citations, and secure independent review.
 
 **Disposition:** real restrictive wording, with contested semantic scope and disputed Pauline authorship; no direct historical-Jesus attribution.
+
+## November 30 critical collation
+
+The [critical collation](/research-reviews/women-authority-critical-collation/) adds Greek syntax, a comparison of Wolters and Westfall on *authentein*, and Porter’s discussion of authorship options. The work remains draft pending independent evaluation.

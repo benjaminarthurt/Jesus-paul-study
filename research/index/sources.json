@@ -234,10 +234,10 @@
     "title": "Paul's Conflicting Statements on Female Public Speaking (1 Cor. 11:5) and Silence (1 Cor. 14:34-35): A New Suggestion",
     "publisher": "Tyndale Bulletin 65(2), 247–274",
     "year": 2014,
-    "location": "Publisher summary and bibliographic record only",
+    "location": "Pages 247–252 and 268–274, competing accounts and cultural reconciliation.",
     "url": "https://doi.org/10.53751/001c.29377",
-    "accessScope": "publisher-abstract-only",
-    "note": "A contextual reconciliation proposal; full argument not independently inspected, and this source should not be cited for claims about unseen pages."
+    "accessScope": "selected-excerpt",
+    "note": "Proposes a distinction between female public speech with and without male consent. The argument depends partly on a historical reconstruction of gendered expectations."
   },
   {
     "id": "just-matthew-discourses",
@@ -377,11 +377,11 @@
     "author": "Victoria Bird",
     "title": "1 Corinthians 14:34–35: The Words of Paul or a Later Addition?",
     "publisher": "University of Nottingham MRes thesis",
-    "year": null,
-    "location": "Institutional repository abstract only; thesis text not inspected",
-    "url": "https://repository.nottingham.ac.uk/entities/publication/862c087e-56c4-468d-948a-bc300d94758f",
-    "accessScope": "publisher-abstract-only",
-    "note": "The repository abstract argues for later interpolation. This is a research thesis, not a peer-reviewed article or settled textual-critical consensus; full thesis and manuscript sigla not inspected."
+    "year": 2023,
+    "location": "Thesis pp. 6–24, 42–45, 47–51, and 57–58 in the repository PDF.",
+    "url": "https://repository.nottingham.ac.uk/server/api/core/bitstreams/2d95a179-c0c1-44e4-bc80-1a61879f5932/content",
+    "accessScope": "selected-excerpt",
+    "note": "Argues for a non-Pauline marginal addition. Discusses early attestations and competing readings of manuscript signs, and does not treat the external evidence alone as decisive."
   },
   {
     "id": "ellis-corinthian-traditions",
@@ -1049,5 +1049,149 @@
     "url": "https://www.sigurdgrindheim.com/Luke%20Paul%20Law.pdf",
     "accessScope": "selected-excerpt",
     "note": "Defends a prospective reading and gives evidence for the habitual counterreading, including the form of both Greek verbs."
+  },
+  {
+    "id": "sblgnt-women-authority",
+    "type": "primary-edition",
+    "author": "Michael W. Holmes, editor",
+    "title": "The Greek New Testament: SBL Edition and apparatus",
+    "publisher": "Society of Biblical Literature and Logos Bible Software",
+    "year": 2010,
+    "location": "Selected verses in Luke 8, 10 and 24, Matthew 28, John 4 and 20, Romans 16, 1 Corinthians 11, 14 and 16, 1 Timothy 2–3, and Titus 2.",
+    "url": "https://github.com/LogosBible/SBLGNT/tree/d7f35adca9ec410e1d1499c63b4dd989d76c8d4d/data",
+    "accessScope": "selected-excerpt",
+    "note": "Compared Greek text and edition-level apparatus. The larger relocation in 1 Corinthians 14 is documented from witness transcriptions separately."
+  },
+  {
+    "id": "igntp-cor14-witnesses",
+    "type": "primary-edition",
+    "author": "International Greek New Testament Project",
+    "title": "Greek witness transcriptions for 1 Corinthians",
+    "publisher": "University of Birmingham, Electronic Resources for the Textual Tradition of the Epistles",
+    "year": 2026,
+    "location": "Witness list for the preliminary collation and the linked 14:33–15:1 sequences in 𝔓46, 03, 06, 012, 88 and 915.",
+    "url": "https://itseeweb.cal.bham.ac.uk/epistulae/apparatus/1cor/mssummary.html",
+    "accessScope": "selected-excerpt",
+    "note": "Verse placement was verified in the six transcriptions. Supplied letters at lacunae in 𝔓46 are distinguished from surviving letters."
+  },
+  {
+    "id": "vaticanus-cor14-1474",
+    "type": "primary-edition",
+    "author": "Biblioteca Apostolica Vaticana",
+    "title": "Codex Vaticanus, Vat.gr.1209, page 1474",
+    "publisher": "DigiVatLib digital facsimile",
+    "year": null,
+    "location": "Page 1474, image 1478, columns 1–2, spanning the end of 1 Corinthians 14 and the start of chapter 15.",
+    "url": "https://digi.vatlib.it/view/MSS_Vat.gr.1209/1478",
+    "accessScope": "selected-excerpt",
+    "note": "The digitized image directly attests 34–35 in the ordinary position. It does not settle the date or function of adjacent marks."
+  },
+  {
+    "id": "fellows-2024-cor14-placement",
+    "type": "peer-reviewed-article",
+    "author": "Richard G. Fellows",
+    "title": "The Interpolation of 1 Cor. 14.34–35 and the Reversal of the Name Order of Prisca and Aquila at 1 Cor. 16.19",
+    "publisher": "Journal for the Study of the New Testament 47(2), 179–217",
+    "year": 2024,
+    "location": "Introduction and the table of transpositions in the Western text.",
+    "url": "https://doi.org/10.1177/0142064X231226165",
+    "accessScope": "selected-excerpt",
+    "note": "Reports the post-40 placements, including F/010 and Latin evidence, and argues from transpositions for interpolation."
+  },
+  {
+    "id": "payne-2017-cor14-vaticanus",
+    "type": "peer-reviewed-article",
+    "author": "Philip B. Payne",
+    "title": "Vaticanus Distigme-obelos Symbols Marking Added Text, Including 1 Corinthians 14.34–5",
+    "publisher": "New Testament Studies 63(4), 604–625",
+    "year": 2017,
+    "location": "Discussion around Figure 12, on page 1474 column A.",
+    "url": "https://doi.org/10.1017/S0028688517000121",
+    "accessScope": "selected-excerpt",
+    "note": "Interprets the combination of marks as evidence that the verses were added. The interpretation is contested."
+  },
+  {
+    "id": "fellows-2019-cor14-vaticanus",
+    "type": "peer-reviewed-article",
+    "author": "Richard G. Fellows",
+    "title": "Are There Distigme-Obelos Symbols in Vaticanus?",
+    "publisher": "New Testament Studies 65(2), 246–251",
+    "year": 2019,
+    "location": "Abstract and full-text discussion of bar measurements and whether the mark is a paragraph marker.",
+    "url": "https://www.cambridge.org/core/journals/new-testament-studies/article/are-there-distigmeobelos-symbols-in-vaticanus/F2507362D31D370A04A20583EE0E1575/share/837346b6a807c7522a44150fa4400204ff29c9d6",
+    "accessScope": "selected-excerpt",
+    "note": "Challenges Payne’s identification of the bar as an obelos. Fellows’s judgment of the mark is distinct from his own 2024 defense of interpolation."
+  },
+  {
+    "id": "burer-2015-junia",
+    "type": "peer-reviewed-article",
+    "author": "Michael H. Burer",
+    "title": "Episēmoi en tois apostolois in Rom 16:7 as “Well Known to the Apostles”: Further Defense and New Evidence",
+    "publisher": "Journal of the Evangelical Theological Society 58(4), 731–755",
+    "year": 2015,
+    "location": "Sections II and V, including responses to critiques and the conclusion.",
+    "url": "https://etsjets.org/wp-content/uploads/2015/12/files_JETS-PDFs_58_58-4_JETS_58-4_731-755_Burer.pdf",
+    "accessScope": "selected-excerpt",
+    "note": "Defends the exclusive construction with additional Greek examples. What counts as an exact parallel remains disputed."
+  },
+  {
+    "id": "belleville-2005-junia",
+    "type": "peer-reviewed-article",
+    "author": "Linda Belleville",
+    "title": "A Re-examination of Romans 16.7 in Light of Primary Source Materials",
+    "publisher": "New Testament Studies 51(2), 231–249",
+    "year": 2005,
+    "location": "Cambridge publisher abstract.",
+    "url": "https://doi.org/10.1017/S0028688505000135",
+    "accessScope": "publisher-abstract-only",
+    "note": "The abstract supports the feminine name and inclusion among the apostles. The full corpus and argument were unavailable for this check."
+  },
+  {
+    "id": "chrysostom-romans-junia",
+    "type": "primary-edition",
+    "author": "John Chrysostom",
+    "title": "Homily 31 on Romans",
+    "publisher": "Nicene and Post-Nicene Fathers translation, hosted by New Advent",
+    "year": null,
+    "location": "Comments on Romans 16:7 and Junia.",
+    "url": "https://www.newadvent.org/fathers/210231.htm",
+    "accessScope": "selected-excerpt",
+    "note": "Direct inspection of a translated ancient reception witness. Chrysostom explicitly considers Junia a woman and an apostle."
+  },
+  {
+    "id": "wolters-authenteo",
+    "type": "peer-reviewed-article",
+    "author": "Albert Wolters",
+    "title": "A Semantic Study of Authentēs and Its Derivatives",
+    "publisher": "Journal of Greco-Roman Christianity and Judaism 1 (2000), 145–175; reprinted in JBMW 11(1), 44–65",
+    "year": 2000,
+    "location": "Reprint pp. 47–52, early verb evidence and semantic discussion.",
+    "url": "https://theriveroflife.com/wp-content/plugins/Wolters-semantic-study-of-authentes-and-its-derivatives.pdf",
+    "accessScope": "selected-excerpt",
+    "note": "Connects the verb to the authority and mastery sense and considers early evidence including BGU 1208 and Ptolemy."
+  },
+  {
+    "id": "westfall-2014-authenteo",
+    "type": "peer-reviewed-article",
+    "author": "Cynthia Long Westfall",
+    "title": "The Meaning of Authenteō in 1 Timothy 2.12",
+    "publisher": "Journal of Greco-Roman Christianity and Judaism 10, 138–173",
+    "year": 2014,
+    "location": "Pages 160–173, corpus classifications and application to 1 Timothy.",
+    "url": "https://jgrchj.net/volume10/JGRChJ10-7_Westfall.pdf",
+    "accessScope": "selected-excerpt",
+    "note": "Argues from semantic patterns and discourse context for negative controlling force in human-to-human uses; the choice of register matters to application."
+  },
+  {
+    "id": "porter-1995-pastorals",
+    "type": "peer-reviewed-article",
+    "author": "Stanley E. Porter",
+    "title": "Pauline Authorship and the Pastoral Epistles: Implications for Canon",
+    "publisher": "Bulletin for Biblical Research 5, 105–123",
+    "year": 1995,
+    "location": "Pages 105–111, the authorship dispute, scribal proposals and chronologies.",
+    "url": "https://gospelstudies.org.uk/biblicalstudies/pdf/bbr/pastoral-epistles_porter.pdf",
+    "accessScope": "selected-excerpt",
+    "note": "Examines historical arguments and intermediate authorship models. Historical attribution and canonicity are distinct."
   }
 ]

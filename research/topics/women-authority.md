@@ -19,4 +19,4 @@ Luke records women supporting Jesus' ministry. Romans 16 names multiple women in
 - What difference does classifying the Pastoral Epistles separately make?
 - How do modern churches distinguish teaching, preaching, and governing?
 
-**Research state:** a source-linked draft comparison with a claim-level evidence audit is available at [Women, Equality, and Religious Authority](/comparisons/women-and-assembly/). The textual variant and authorship questions remain unresolved pending a critical apparatus and independent review.
+**Research state:** a source-linked draft comparison with a claim-level evidence audit is available at [Women, Equality, and Religious Authority](/comparisons/women-and-assembly/). The [critical collation](/research-reviews/women-authority-critical-collation/) documents two transmitted verse orders in 1 Corinthians 14, the debate over Junia’s apostleship, and the Greek and historical questions in 1 Timothy 2. Independent review remains pending.

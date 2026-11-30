@@ -5,7 +5,7 @@ status: draft
 jesus: [lk-08-01-03, lk-10-38-42, lk-24-01-11, jn-04-07-42, jn-20-11-18, mt-28-01-10, mk-15-40-47]
 paul: [ro-16-01-16, ro-16-01-02, ro-16-03-07, 1co-11-02-16, 1co-14-26-40, 1co-14-34-35, ga-03-26-29, php-04-02-03, 1co-16-19-19]
 context: [ac-18-24-26, 1ti-02-08-15, 1ti-03-01-13, tit-02-03-05]
-sourceIds: [web-protestant-66, sybrandi-2024-romans16, burer-wallace-2001-junia, niccum-1997-cor14, wilson-2022-cor14, tolmie-2014-gal328, collins-2010-pastorals, bfc-2023-1tim2, baum-2014-cor14, bird-cor14-nottingham]
+sourceIds: [web-protestant-66, sybrandi-2024-romans16, burer-wallace-2001-junia, niccum-1997-cor14, wilson-2022-cor14, tolmie-2014-gal328, collins-2010-pastorals, bfc-2023-1tim2, baum-2014-cor14, bird-cor14-nottingham, sblgnt-women-authority, igntp-cor14-witnesses, vaticanus-cor14-1474, fellows-2024-cor14-placement, payne-2017-cor14-vaticanus, fellows-2019-cor14-vaticanus, burer-2015-junia, belleville-2005-junia, chrysostom-romans-junia, wolters-authenteo, westfall-2014-authenteo, porter-1995-pastorals]
 classification: apparent-tension
 reviewIds:
   - pauline-lord-attributions
@@ -15,6 +15,7 @@ reviewIds:
   - galatians-3-28-equality
   - 1-corinthians-14-34-35-transposition
   - 1-timothy-2-authorship-authority
+  - women-authority-critical-collation
 ---
 ## Question and framing
 
@@ -40,7 +41,7 @@ The death and resurrection accounts require **Gospel-specific** reading. [Mark 1
 
 [Marieke Sybrandi's 2024 open-access article](https://doi.org/10.1177/00145246241287148) argues that translations and reception have sometimes obscured these roles, including the significance of service, work and leadership terms. Her paper is a substantive scholarly interpretation, not proof that a modern clerical title maps unproblematically onto a first-century Greek expression.
 
-**Junia in Romans 16:7** illustrates the stakes of translation and social reconstruction. Some translations read the relevant phrase as marking Junia and Andronicus as notable *among* the apostles; others take the phrase to mean *well known to* the apostles. Sybrandi presents the stronger inclusionary reading. The [publisher abstract of Burer and Wallace (2001)](https://doi.org/10.1017/S0028688501000066) argues for the latter construal. Only their abstract was accessed for this pilot, so detailed claims about its unseen linguistic analysis are not warranted.
+**Junia in Romans 16:7** illustrates two distinct questions. The SBL text reads the name as feminine. Sybrandi favors translating the description of Junia and Andronicus as notable among the apostles. [Burer’s 2015 article](https://etsjets.org/wp-content/uploads/2015/12/files_JETS-PDFs_58_58-4_JETS_58-4_731-755_Burer.pdf) defends the alternative that the pair were well known to the apostles. [Chrysostom’s commentary](https://www.newadvent.org/fathers/210231.htm) confirms that a Greek-speaking ancient interpreter understood Junia as a woman included among the apostles. This is evidence of ancient reception. The syntactic argument and the scope of the role in Paul’s time remain open.
 
 Even where significant apostolic participation is accepted, the word *apostle* and early references to coworkers should be investigated within their ancient meanings before they are equated with later priesthoods, pastorates or episcopal offices.
 
@@ -52,13 +53,11 @@ In [1 Corinthians 11:2–16](https://ebible.org/engwebp/1CO11.htm), Paul regulat
 
 Interpretive proposals include limits on interruptions and questions, limits on judging prophetic claims, different contexts for the two chapters, a quotation of a Corinthian position refuted by verse 36, and a later textual insertion. Others argue the instructions should be read together as authentic, compatible regulations of different speech acts. These interpretations need argument; none should be presented as simply self-evident.
 
-## 4. Textual history of 1 Corinthians 14:34–35: position is not omission
+## 4. Textual history of 1 Corinthians 14:34–35
 
-The two verses occur **after verse 33 in the ordinary text order**, but in several Western manuscript witnesses **after verse 40**. This is a location variant, not the same evidentiary claim as a surviving complete omission from all manuscripts. The relevant published external-evidence discussion includes [Curt Niccum (1997)](https://doi.org/10.1017/S0028688500023249); the accessible publisher extract questions the sufficiency of the interpolation case and notes that manuscript witnesses do not straightforwardly omit the passage.
+The [critical collation](/research-reviews/women-authority-critical-collation/) checks both verse orders. Vaticanus’s facsimile shows verses 34–35 after verse 33, and the 𝔓46 transcription attests that order with parts of verse 34 supplied because of damage. The transcriptions of Claromontanus, Boernerianus, 88, and 915 place both verses after verse 40. Payne’s proposed reading of marginal marks and Bird’s argument for early interpolation are distinct from the observed verse orders.
 
-[Joseph A. P. Wilson (2022)](https://doi.org/10.3390/rel13050432), whose full open article was inspected, favors a **quotation/refutation** reading and offers an account of the Western transposition. That position is disputed. Other text critics argue for interpolation and cite internal and external evidence; Niccum's article resists that conclusion. These are competing scholarly readings, **not** two independently verified manuscript reconstructions adopted by this site.
-
-The distinctive Greek details, sigla, relative dating of the textual witnesses, and patristic evidence still need confirmation against a critical apparatus. It would be inaccurate to claim that this draft has settled the question of which wording or original speaker belongs to Paul.
+In 14:28 and 14:30, speakers are asked to be silent in specified situations. The same verb appears in 14:34. Verse 35 mentions questions for husbands at home, alongside broader wording about speaking. Baum’s contextual account proposes that whether male consent was given affected women’s participation. Wilson reads 14:36 as a response to a Corinthian position, while Bird argues the verses were added early. These readings must account for the same tension with the praying and prophesying of 11:5. Their strengths and limits are recorded in the collation.
 
 ## 5. The Pastorals: 1 Timothy 2 and church organization
 
@@ -69,7 +68,7 @@ Those texts raise two separable questions:
 1. **What do the transmitted passages instruct?** The wording, social setting, rare Greek verb *authentein*, relationship between teaching and authority, reference to creation, and intended audience each matter.
 2. **Whose voice do they represent historically?** The Pastoral Epistles are attributed to Paul in the canon but many critical scholars judge them non-Pauline; some scholars defend their authenticity. [Raymond F. Collins's Oxford overview (2010)](https://doi.org/10.1093/obo/9780195393361-0089) describes the history and scholarly dispute. Only its publicly accessible introduction has been read.
 
-A restriction-oriented example is the [Bible Fellowship Church's 2023 majority report](https://bfchistory.org/conference/study-committee-papers/role-of-women-in-the-church-1-timothy-212-majority-2023/), which interprets the restriction as applying to elder-specific teaching and oversight with creation-order reasoning. This is a **denominational argument**, not neutral peer-reviewed adjudication. Alternative readings focus on local teaching errors, abusive authority, or different nuances of *authentein*; they must also address the broader creation language rather than simply removing inconvenient verses.
+A restriction-oriented example is the [Bible Fellowship Church's 2023 majority report](https://bfchistory.org/conference/study-committee-papers/role-of-women-in-the-church-1-timothy-212-majority-2023/), which interprets the restriction as applying to elder-specific teaching and oversight with creation-order reasoning. This is a **denominational argument**, not neutral peer-reviewed adjudication. The Greek coordinates teaching and *authentein*. Wolters links the latter to mastery and authority. Westfall emphasizes the controlling force of the verb in contexts where it is applied to another person. The creation appeal and the discussion of false teaching elsewhere in 1 Timothy are both relevant. Whether the rule is about a specific office or local disorder takes further argument.
 
 **Source-integrity rule:** A conclusion about historical Paul's practice based on Romans 16 or 1 Corinthians 11 cannot be disproved merely by treating disputed 1 Timothy as certainly Paul's own later statement. Conversely, disputed authorship does not remove 1 Timothy from canonical Christian interpretation.
 
@@ -115,7 +114,7 @@ Different writings and communities may preserve partially competing social arran
 
 The ancient texts do not themselves define modern ordination, denominational bylaws, nonprofit board rights, employment law or civil gender equality. Application requires identifying which historical claims are textual, which are interpretive, and which are additional normative choices. A future issue dossier can document official denominational positions; it must avoid inventing unanimity or generalizing from single congregations.
 
-**Editorial status: draft.** This pilot has linked primary text, scholarly sources, opposing interpretations and access disclosures, but it is not an independent critical-text investigation or a reviewed conclusion. See the [bibliography](/sources/) and the repository's `docs/women-authority-review-log.md` for the outstanding scholarly checks.
+**Editorial status: draft.** The [critical collation](/research-reviews/women-authority-critical-collation/) documents the first Greek-text and manuscript checks. A separate editorial review still needs to evaluate the sources and proposed interpretations.
 
 
 ## Targeted manuscript/source distinction (November 2026)
@@ -129,7 +128,7 @@ Four separate questions must not be collapsed:
 | Is 14:34–35 Paul's own assertion, quotation being rebutted, or interpolation? | Compare 1 Corinthians 11 and 14 in the same broadly undisputed Pauline letter. | The manuscript location alone cannot choose among all these hypotheses; argument requires syntax, rhetoric and a Greek apparatus. |
 | Is 1 Timothy 2 direct evidence of Paul's own teaching? | [1 Timothy 2:8–15](https://ebible.org/engwebp/1TI02.htm) | Authorship of the Pastoral Epistles is debated. It belongs in a separate `paul-disputed` layer regardless of whether its ethical teaching is accepted by a tradition. |
 
-Joseph A. P. Wilson, [“Recasting Paul as a Chauvinist”](https://www.mdpi.com/2077-1444/13/5/432), *Religions* **13(5) (2022)**, **§6–7**, defends a quotation/refutation explanation and discusses the Western placement after v.40. This is **one scholarly proposal**, not consensus. A materially opposed explanation, that the verses were a later addition, appears in Victoria Bird's [University of Nottingham research thesis](https://repository.nottingham.ac.uk/entities/publication/862c087e-56c4-468d-948a-bc300d94758f), *1 Corinthians 14:34–35: The Words of Paul or a Later Addition?*, **repository abstract consulted only**. It is an academic thesis, **not a peer-reviewed journal article or an independently verified manuscript apparatus**. The evidence must not be summarized as “all surviving manuscripts omit the verses”; surviving evidence prominently includes them in more than one position.
+The [critical collation](/research-reviews/women-authority-critical-collation/) records the exact sections inspected in Wilson, Bird, and Baum, alongside the witness transcriptions and Vaticanus facsimile. The sampled witness evidence supports both transmitted placements. The original speaker and scope of the restriction remain open.
 
-**Outstanding before source-checked:** examine published critical Greek apparatus and manuscript sigla for 14:33–40; assess Wilson's rhetorical reading alongside substantive interpolation and traditional direct-command arguments; independently verify Greek roles in Romans 16, the history of Junia interpretation, and Pastorals authorship. Keep civil equality, congregational prophecy, and ordained offices analytically separate.
+Further verification should examine the Latin witnesses to 14:33–40, check the marginal signs across the relevant facsimiles, and independently review the competing Greek and social-historical readings. Civil equality, congregational prophecy, and ordained office remain distinct questions.
 

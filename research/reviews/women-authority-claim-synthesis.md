@@ -29,3 +29,7 @@ This synthesis links the topic's focused reviews. It is not a substitute for ful
 First: Greek text and manuscript placement of 1 Corinthians 14:34–35. Second: full-text competing analyses of Junia and Phoebe. Third: `authentein` and authorship in 1 Timothy 2. Fourth: independent synthesis review, followed by topic-specific modern application.
 
 **Disposition:** multiple strong observations but no proven simple Jesus-versus-Paul contradiction across all texts.
+
+## November 30 critical collation
+
+The [critical collation](/research-reviews/women-authority-critical-collation/) records the completed first source check for the manuscript placement, the Phoebe and Junia terminology, and *authentein*. Independent review of the proposed interpretations remains pending.
