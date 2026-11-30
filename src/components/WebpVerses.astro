@@ -1,0 +1,24 @@
+---
+import { webpEdition, webpChapterLinks } from "../lib/webp-reader.mjs";
+
+interface Props {
+  verses: { chapter: number; verse: number; text: string | null }[];
+  sourceUrl: string;
+  open?: boolean;
+}
+
+const { verses, sourceUrl, open = false } = Astro.props;
+const links = webpChapterLinks(sourceUrl, verses);
+---
+{verses.length > 0 && <details class="webp-verses" open={open}>
+  <summary>{webpEdition}</summary>
+  <ol class="verse-list" role="list">
+    {verses.map(({ chapter, verse, text }) => <li>
+      <strong>{chapter}:{verse}</strong>{" "}
+      {text ?? <em>The WEBP main text omits this verse number.</em>}
+    </li>)}
+  </ol>
+  <p>{links.map(({ chapter, href }, index) => <>{index > 0 && " · "}
+    <a href={href} target="_blank" rel="noopener noreferrer">Chapter {chapter} on eBible.org</a>
+  </>)}</p>
+</details>}

@@ -6,10 +6,13 @@ import {
   compareHref, defaultPair, corpusLabels, primaryUrlIsTrusted
 } from "../src/lib/passage-search.mjs";
 
+import { webpExcerpt, webpVerseHref, webpChapterLinks } from "../src/lib/webp-reader.mjs";
+
 const text = file => readFileSync(file,"utf8");
 const read = file => JSON.parse(text(file));
 const passages = read("research/index/passages.json");
 const books = read("research/index/books.json");
+const webp = read("research/text/webp-nt.json");
 const knownIds = new Set(passages.map(p=>p.id));
 
 test("every indexed passage has a stable URL and a real WEBP chapter reference",()=>{
@@ -65,7 +68,7 @@ test("source-layer labels clearly distinguish Gospel, Pauline authorship and Act
   assert.match(corpusLabels.acts,/narrative/i);
 });
 
-test("static pages protect research cautions and cannot masquerade as full Bible text",()=>{
+test("static pages distinguish research summaries, cautions and WEBP text",()=>{
   const search=text("src/pages/search/index.astro");
   const compare=text("src/pages/compare/index.astro");
   const passage=text("src/pages/passages/[id].astro");
@@ -74,7 +77,9 @@ test("static pages protect research cautions and cannot masquerade as full Bible
   assert.ok(search.includes("not a full Bible concordance"));
   assert.ok(search.includes("aria-live"));
   assert.ok(search.includes("textualNote"));
-  assert.ok(compare.includes("not verse-by-verse Bible text"));
+  assert.ok(compare.includes("WEBP main text"));
+  assert.ok(compare.includes("WebpVerses"));
+  assert.ok(passage.includes("WebpVerses"));
   assert.ok(compare.includes("choosePair"));
   assert.ok(compare.includes("popstate"));
   assert.ok(compare.includes("textualNote"));
@@ -99,4 +104,47 @@ test("citation range searches normalize ASCII and Unicode dash characters",()=>{
   assert.ok(matchesPassage(card(matthew),{query:"Matthew 5:17–20"}));
   assert.ok(matchesPassage(card(galatians),{query:"Galatians 3:23-25"}));
   assert.ok(matchesPassage(card(galatians),{query:"Galatians 3:23–25"}));
+});
+
+test("the WEBP snapshot covers every indexed range and uses publisher verse links", () => {
+  assert.equal(Object.keys(webp).length, 260);
+  for (const passage of passages) {
+    const excerpt = webpExcerpt(passage, webp);
+    assert.ok(excerpt.length > 0, passage.id);
+    const expectedStart = Number(/:(\d+)/.exec(passage.reference)[1]);
+    const expectedEnd = Number(/[:–](\d+)$/.exec(passage.reference)[1]);
+    assert.equal(excerpt[0].verse, expectedStart, passage.id);
+    if (passage.id !== "ro-16-17-27") assert.equal(excerpt.at(-1).verse, expectedEnd, passage.id);
+    assert.equal(webpVerseHref(passage.sourceUrl, excerpt), passage.sourceUrl + "#V" + expectedStart);
+  }
+
+  const passage = passages.find(p => p.id === "ro-09-30-10-03");
+  const range = webpExcerpt(passage, webp);
+  assert.deepEqual(range.map(({ chapter, verse }) => [chapter, verse]), [
+    [9, 30], [9, 31], [9, 32], [9, 33], [10, 1], [10, 2], [10, 3]
+  ]);
+  assert.deepEqual(webpExcerpt({ ...passage, reference: "Romans 9:30–10:99" }, webp), []);
+  assert.deepEqual(webpExcerpt({ ...passage, reference: "Romans 10:1" }, webp), []);
+});
+
+test("omitted WEBP verse numbers stay blank and fall back to the chapter link", () => {
+  const sourceUrl = "https://ebible.org/engwebp/ACT08.htm";
+  const excerpt = webpExcerpt({ reference: "Acts 8:37", sourceUrl }, webp);
+  assert.deepEqual(excerpt, [{ chapter: 8, verse: 37, text: null }]);
+  assert.equal(webpVerseHref(sourceUrl, excerpt), sourceUrl);
+  assert.equal(webpVerseHref("https://example.org/engwebp/ACT08.htm", excerpt), null);
+});
+
+test("the Romans doxology uses its printed WEBP chapter and keeps the other edition's citation", () => {
+  const passage = passages.find(p => p.id === "ro-16-17-27");
+  const excerpt = webpExcerpt(passage, webp);
+  assert.equal(passage.reference, "Romans 16:17–27");
+  assert.equal(excerpt.length, 11);
+  assert.deepEqual(excerpt.slice(-3).map(({ chapter, verse }) => [chapter, verse]), [
+    [14, 24], [14, 25], [14, 26]
+  ]);
+  assert.deepEqual(webpChapterLinks(passage.sourceUrl, excerpt), [
+    { chapter: 16, href: "https://ebible.org/engwebp/ROM16.htm#V17" },
+    { chapter: 14, href: "https://ebible.org/engwebp/ROM14.htm#V24" }
+  ]);
 });

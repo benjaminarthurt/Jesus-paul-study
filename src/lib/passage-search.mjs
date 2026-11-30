@@ -1,5 +1,5 @@
 // Pure, browser-independent helpers used by search, comparison, and regression tests.
-// Summaries are editorial paraphrases; no Bible text is embedded in the application.
+// The search index uses editorial summaries and metadata.
 export const defaultPair = Object.freeze({
   left: "mt-05-17-20",
   right: "ga-03-23-25"

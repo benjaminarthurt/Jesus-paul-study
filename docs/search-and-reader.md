@@ -1,64 +1,23 @@
-# Search, individual passage pages, and two-reference reader
+# Search, passage citations, and the parallel Bible reader
 
-## Implementation (phase two pilot)
+- `/search/` filters passage references, editorial summaries, and metadata by query, book, topic, corpus, review status, and textual cautions. The complete list is available without JavaScript. Search URLs can preserve the filters.
+- `/passages/<id>/` is the permanent citation page for an indexed passage. It includes its WEBP excerpt, editorial summary, attribution, textual cautions when recorded, and related research. Verse text and citation links work without JavaScript.
+- `/compare/?left=<id>&right=<id>` reads any two indexed passages side by side. The default excerpts are present in the static HTML. JavaScript handles selection, swapping, and browser history. The reader fetches only the excerpts requested, using static JSON from the same deployment. If an excerpt fails to load, its chapter link remains available.
 
-Routes introduced for issue #6:
+The comparison displays the WEBP main text with chapter and verse labels. Editorial summaries and textual cautions are separate. The publisher's chapter pages provide footnotes and layout. For a cross-chapter selection, search opens at the first verse and the excerpt links to each chapter. The Romans 16:17–27 record keeps its existing reference and displays the closing doxology at Romans 14:24–26 with its printed WEBP verse numbers. If a range begins at a verse number omitted from the WEBP main text, the link opens the chapter.
 
-- `/search/`: browses all current passage records with a query plus book, corpus, topic, review-status, and flagged-textual-variant filters. The URL query parameters (`q`, `book`, `corpus`, `topic`, `status`, and `variant=1`) are shareable. Filter changes do **not** require a server; the static HTML has all records available without JavaScript.
-- `/passages/<id>/`: stable, permalinkable research detail page for each passage ID. Displays the book/reference, corpus attribution, status, original summary, primary chapter link, textual warning, topic links, study relationships, evidence claims and scholarly source metadata. Never treats every verse in a narrative unit as speech by Jesus.
-- `/compare/?left=<id>&right=<id>`: client-side side-by-side **reference** reader, with separate controls, an optional swap action, a permalink, and a fallback for unknown IDs. It displays original summaries, authorship labels, primary chapter links, flagged textual issues and related evidence. It does not retrieve or republish entire Bible chapters.
-- Book, topic, study and homepage routes link into these pages. The Mark 7 composite anchor remains in the underlying registry for compatibility, but its chapter-page duplicate is still intentionally hidden.
+## WEBP snapshot
 
-The independent `/teachings/` pilot continues to index a selected set of Mark speech-bearing spans. Do not conflate it with full-Bible lexical search or historical speech extraction.
+eBible.org's [WEBP edition notice](https://ebible.org/details.php?id=engwebp) identifies the text as public domain and “World English Bible” as a trademark. The checked-in data contains the 260 New Testament chapters from the publisher's 2026-11-24 verse-per-line export. Verse wording and punctuation are preserved. Blank verse positions are retained as null so later verses keep their published numbering. The reader renders the verses covered by an indexed passage.
 
-## Source and licensing safeguards
+The [VPL archive](https://ebible.org/Scriptures/engwebp_vpl.zip) had SHA-256 `8970a1482027f9417305ed3a4ff5166548fb36ad2dcdad29c041de294c3ac506`. Its `engwebp_vpl.txt` had SHA-256 `a6df38da0fa7f92b7a5d249b14799dcfd583986db3fca0a3ab4c26857ca7d3f8`. The matching [HTML archive](https://ebible.org/Scriptures/engwebp_html.zip), used to check the `#V<n>` anchors, had SHA-256 `65f5f54371a349b1d6f5e66ed97fb1b5f098619124a262522f46f5a41dda8a77`. Those publisher URLs can change in place. To reproduce the committed data with those inputs, extract both archives and run:
 
-The external primary references use the World English Bible **Protestant 66-book edition (WEBP, `engwebp`)**, whose [publisher notice](https://ebible.org/details.php?id=engwebp) declares the translation public domain and the **World English Bible** name trademarked. Public-domain status permits copying text, but the project **does not yet** embed verbatim verse text. Its passage summaries are independently authored paraphrases. Do not relabel modified translation text as unmodified WEB.
+```sh
+node scripts/import-webp.mjs /path/to/engwebp_vpl.txt /path/to/extracted-html
+```
 
-External links open the **verified chapter HTML pages**, not unverified verse anchors. The project displays an exact book/chapter/verse citation alongside the link; it does not claim the external URL scrolls to a precise verse. Any future verse-level reader must inspect source anchor stability, edition changes, textual variants, and attribution before adding such links.
+## Deployment and checks
 
-Scholarly articles and critical Greek/Hebrew editions have separate rights. Do not import their text merely because the Bible translation is public domain. Every research claim remains `draft` until an independent audit verifies its historical, linguistic and bibliographic assertions.
+The GitHub Pages workflow builds and audits under the actual Pages base path, then verifies sample live routes, their canonical URLs, the stylesheet, and the deployed revision. The production root and canonical were checked at revision `28b699d8a1f8f2fcce9c5464047b4cab0f68ddee` on November 30, 2026. [Published site](https://benjaminarthurt.github.io/Jesus-paul-study/)
 
-## Canonical links and deployment
-
-The static site does not have an authorized production hostname. No domain is assumed. When deploying, set `PUBLIC_SITE_URL` to the public site's actual HTTPS base URL before `npm run build`. This supplies Astro's `site` setting and emits absolute canonical URLs in the shared layout. Without this variable, canonical tags are intentionally omitted rather than pointing to a guessed host.
-
-Links within the project use stable origin-relative paths ending with a slash. Query parameters for search and reader selection are treated as UI state, not separately canonical content. The canonical tag therefore points to the clean pathname.
-
-A static host must support routes like `/passages/ro-16-01-16/` and serve `index.html` within the route directory. If hosted under a non-root path, route generation and base path assumptions must be revised and tested **before publication**.
-
-## Accessibility, security and degradation
-
-The page uses labeled HTML controls, visible focus states, live result counts, keyboard-accessible links, and a responsive stacked layout for narrow screens. Search has an HTML-only full-index fallback; comparison leaves a visible sample pair if JavaScript is unavailable and clearly explains why selectors cannot change it.
-
-The reader builds dynamic content with DOM `textContent` and nodes, **not untrusted HTML strings**. Unknown query-parameter IDs are discarded before lookup. Linked primary text URLs are restricted to HTTPS links to the approved eBible `/engwebp/` chapter directory.
-
-All data is bundled in the static build: there is no external search service, telemetry feed, embedded third-party script or remote content execution. Keep this posture while expanding search functionality.
-
-## Acceptance and future work
-
-- [x] All indexed passages exposed at stable canonical-path routes.
-- [x] Multi-facet search, URL state, citation links, authorship and review-state labels.
-- [x] Two-column reference reader, source links, caution cards, evidence deep links.
-- [x] Automated tests for filtering, URL selection, chapter link safety and UI structure.
-- [x] Automated root-path canonical generation checked against a synthetic HTTPS origin in CI (not a real deployment).
-- [x] Built-site internal navigation and fragment URLs audited by `npm run test:site`.
-- [ ] Verify deployment origin and absolute canonical tags on the actual hosting target.
-- [ ] Independently review all cited texts and text-critical apparatus.
-- [ ] If full verse text is ever embedded, establish edition provenance and avoid misrepresenting modifications as an original translation.
-- [ ] Conduct keyboard/screen-reader QA and real-device contrast/performance checks.
-- [ ] Build candidate Synoptic parallel relationships, verifying wording and scope rather than auto-equating passages.
-
-This is a **first working reference reader**, not a complete scholarly text apparatus.
-
-## Automated publication smoke checks (November 2026)
-
-Run `npm run build && npm run test:site` to check all internal anchor destinations and fragments in the generated HTML. CI builds with `PUBLIC_SITE_URL=https://site.example.test` only to exercise canonical generation without inventing a production domain. This synthetic origin is **not** the production URL. When a real domain has been selected, rebuild with its true HTTPS origin and repeat tests against deployment.
-
-This audit does not inspect remote links, render CSS, run client-side scripts, verify color contrast, or simulate assistive technology. Those require a real host and manual browser/screen-reader accessibility work. Never report a passed internal-link audit as an end-to-end WCAG audit.
-
-## GitHub Pages publication
-
-The Publish research site workflow runs on pushes to main and can be run manually. Select GitHub Actions as the Pages build source. The workflow reads the actual origin and base path from Pages, installs locked dependencies, validates research, and audits the built artifact before deployment. Authored links in Markdown, the comparison form and client-side comparison links share the project mount.
-
-After deployment, the workflow fetches the home page, comparison reader, a disputed Gospel passage and a Pauline teaching directly from the Pages URL. It checks the deployed commit marker, canonical URLs and the home stylesheet. A successful build alone leaves production verification outstanding.
+`npm run test:validator` checks coverage of indexed WEBP ranges, cross-chapter boundaries, omitted verses, and citation URLs. `npm run build && npm run test:site` checks built links and fragments. Research citations and historical claims still require independent review, and screen-reader and real-device verification remain separate from the build audit.

@@ -1,5 +1,7 @@
 ---
 import Base from "../../layouts/Base.astro";
+import chapters from "../../../research/text/webp-nt.json";
+import { webpExcerpt, webpVerseHref } from "../../lib/webp-reader.mjs";
 import passages from "../../../research/index/passages.json";
 import books from "../../../research/index/books.json";
 import { getCollection } from "astro:content";
@@ -10,6 +12,7 @@ const topicLabels = new Map(topics.map(t => [t.id,t.data.title]));
 const bookTitles = new Map(books.map(b => [b.id,b.title]));
 const indexed = passages.map(p => ({
   ...p,
+  verseHref: webpVerseHref(p.sourceUrl, webpExcerpt(p, chapters)),
   search: passageSearchText(p, bookTitles.get(p.bookId), p.topics.map(t => topicLabels.get(t) ?? t))
 })).sort((a,b) => {
   const orderA = books.findIndex(book => book.id === a.bookId);
@@ -22,7 +25,7 @@ const statuses = ["draft","source-checked","reviewed"];
 <Base title="Search indexed Bible passages" description="Search original research summaries, biblical references, topics, authorship categories and textual cautions.">
   <p class="eyebrow">Reference index · {indexed.length} passage records</p>
   <h1>Search the passages</h1>
-  <p class="lead">Search all indexed Gospel, Pauline and contextual passages by reference, topic, book, or research summary. Follow each source back to its chapter in the World English Bible Protestant edition.</p>
+  <p class="lead">Search all indexed Gospel, Pauline and contextual passages by reference, topic, book, or research summary. Open each passage at its first verse in the World English Bible Protestant edition.</p>
   <p class="warning"><strong>Research index, not a full Bible concordance.</strong> Search matches original editorial summaries and metadata, <em>not</em> every word of Scripture. Many books have only selected passages indexed; `draft` does not mean a passage is independently verified.</p>
   <section class="panel" aria-label="Search filters">
     <form class="search-filters" id="passage-filters" role="search">
@@ -75,7 +78,7 @@ const statuses = ["draft","source-checked","reviewed"];
       <div class="passage-actions">
         <a href={`/passages/${p.id}/`}>Research &amp; citations</a>
         <a href={compareHref(p.sourceLayer.startsWith("jesus-") ? p.id : "mt-05-17-20",p.sourceLayer.startsWith("jesus-") ? "ga-03-23-25" : p.id)}>Compare side by side</a>
-        {p.sourceUrl && <a href={p.sourceUrl} target="_blank" rel="noopener noreferrer">Bible chapter (WEBP)</a>}
+        {p.verseHref && <a href={p.verseHref} target="_blank" rel="noopener noreferrer">Read on eBible.org (WEBP)</a>}
       </div>
     </article>)}
   </div>

@@ -43,7 +43,7 @@ The new `/comparisons/wealth-and-generosity/` study compares Gospel wealth warni
 
 ## Search and parallel reference reader
 
-Use `/search/` to filter the indexed passages by book, topic, corpus attribution, review status, and textual cautions. Each reference has a stable `/passages/<id>/` citation page with the primary WEBP chapter link, sources, and related evidence. Use `/compare/` to read two **editorial passage summaries** side by side and share the selection using URL parameters. It is **not** a verbatim, complete Bible text reader. See [implementation and deployment notes](docs/search-and-reader.md).
+Use `/search/` to filter indexed passages by book, topic, attribution, review status, and textual cautions. Each `/passages/<id>/` citation page includes the World English Bible Protestant edition (WEBP) excerpt and a direct source link. Use `/compare/` to read two excerpts alongside their editorial summaries and share the selected pair. See the [reader documentation](docs/search-and-reader.md).
 
 ## Explore
 
