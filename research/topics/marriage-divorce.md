@@ -10,4 +10,4 @@ Does Paul change Jesus' instructions about divorce or apply them to a situation 
 
 Paul explicitly distinguishes an instruction he attributes to the Lord from further guidance. The relation between those two parts must be studied alongside Matthew's version of the divorce teaching and its context.
 
-**Research state:** outline only.
+**Research state.** Greek wording, Gospel parallels and selected ancient divorce documents have been checked. The scope of Matthew’s qualification and the implications of Paul’s release for remarriage remain disputed. Independent review is pending.

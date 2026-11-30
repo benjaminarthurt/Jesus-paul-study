@@ -107,22 +107,28 @@
   {
     "status": "draft",
     "sourceIds": [
+      "web-protestant-66",
+      "sblgnt-divorce-collation",
+      "thgnt-matthew-19-9",
+      "guenther-2002-divorce",
+      "loader-2015-divorce",
       "kloppenborg-2023-synoptic"
     ],
     "id": "marriage-and-divorce",
     "title": "Divorce and remarriage in three Synoptic accounts",
     "topicId": "marriage-divorce",
     "comparisonType": "parallel-tradition",
-    "researchQuestion": "Does Matthew's qualification change how readers should interpret Mark's and Luke's shorter restrictions?",
-    "commonGround": "All three Gospels associate divorce and remarriage with morally serious marital commitments rather than presenting divorce as ethically neutral.",
+    "researchQuestion": "How do the narrative settings, Matthew’s two qualifications and the wording of Matthew 19:9 affect comparison with Mark and Luke?",
+    "commonGround": "Mark and Matthew use the same instruction against separating what God joined. All three Gospels connect divorce and remarriage with adultery in at least one formulation.",
     "observedDifferences": [
-      "Mark reports reciprocal implications for a husband and wife in the private explanation.",
-      "Matthew 19 places the debate against a question about permitted grounds and includes a qualification absent from Mark's wording.",
-      "Luke 16:18 states a compressed saying in the midst of material about Law, wealth and self-justification."
+      "Mark’s Jesus asks what Moses commanded and the questioners report what Moses permitted. In Matthew the questioners speak of a command and Jesus speaks of permission.",
+      "Mark gives cases for husbands and wives in the private instruction. Luke gives two brief statements without a certificate dispute or an explicit qualification.",
+      "Matthew 19:9 and 5:32 use different Greek constructions. The first qualifies the divorce-and-remarriage statement in the SBL text, while the second qualifies the statement about causing the dismissed wife to commit adultery.",
+      "The final clause of Matthew 19:9 about marrying a divorced woman varies across witnesses. Matthew 5:32 and Luke 16:18 contain their own versions of that statement."
     ],
-    "literaryContext": "Mark and Matthew place extended discussions around a challenge from questioners; Luke's brief placement is different.",
-    "alternativeReading": "Matthew's qualification may be read as a contextual exception, a redactional adaptation, or a clue about the meaning of unlawful unions; historical interpretations disagree.",
-    "limitation": "This study does not prescribe current divorce law, infer uniform early Christian practice, or settle the meaning of Matthew's exception language.",
+    "literaryContext": "Mark 10 and Matthew 19 present public challenges about divorce. Mark adds a private explanation. Matthew 5:31–32 places a related formulation in the Sermon on the Mount, and Luke 16:18 follows sayings about the Law.",
+    "alternativeReading": "Guenther proposes that Matthew 19 brackets the porneia case and that the word concerns unlawful unions. Loader sees an implicit requirement to divorce for adultery behind even the shorter forms. Both reconstructions remain disputed.",
+    "limitation": "The apparatus findings concern reported readings of Matthew 19:9. The selected literary parallels do not establish historical independence or identify which form of the instruction was known to Paul.",
     "witnesses": [
       {
         "bookId": "mk",
@@ -136,7 +142,7 @@
         "passageId": "mt-19-01-12",
         "sayingId": "mt-s-19-04-09",
         "relation": "parallel",
-        "note": "Matthew's controversy incorporates a qualification that requires independent textual interpretation."
+        "note": "Matthew includes a qualification in the public controversy. Matthew 5:31–32 supplies a related formulation in a different setting, and the final clause at 19:9 varies across manuscripts."
       },
       {
         "bookId": "lk",

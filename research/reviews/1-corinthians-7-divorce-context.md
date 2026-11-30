@@ -18,3 +18,8 @@ Draft source audit; selected article excerpts and publisher abstracts inspected,
 | Modern abuse and safety | Ancient divorce rules do not constitute a complete safeguarding protocol. | Separate theological remarriage conclusions from immediate safety and legal protection. |
 
 No status promotion. Historical reconstructions remain hypotheses requiring full-source and independent review.
+
+
+## November 30, 2026 follow-up
+
+The [divorce sayings collation](/research-reviews/divorce-sayings-critical-collation/) checks the Greek of verses 10–16, 27–28 and 39 and records the Synoptic parallels. Verse 15 uses *douloō* for enslavement, and verses 27 and 39 use *deō* for binding. Verse 39 expressly discusses marriage after widowhood. Verse 15 expressly permits accepting the unbelieving spouse’s departure, and the permission to remarry remains an inference. The two divorce documents examined, P.Oxy. 2.266 and P.Mur. 19, supply contextual examples with distinct provisions. The collation records competing interpretations from Instone-Brewer and Laney and the scope of Das’s publisher abstract. Independent review and access to Das’s full argument are pending.
