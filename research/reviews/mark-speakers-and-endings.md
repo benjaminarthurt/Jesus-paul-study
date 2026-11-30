@@ -14,3 +14,7 @@ Houghton reports that the critical edition ECM Mark ends its reconstructed text 
 - At 14:72 the narrator quotes Jesus through Peter's recollection. This supplies evidence for the narrative role of the earlier prediction, without adding a second occasion on which Jesus delivers it. [Prediction](/passages/mk-14-26-31/) · [Recollection](/passages/mk-14-66-72/)
 
 All 81 indexed Mark parents now have a first English-text disposition. This includes the composite Mark 7 anchor, unquoted teaching, scenes with other speakers, and both ending units. The published verse spans locate evidence; the notes identify interruptions and changes of speaker within a verse. Greek collation, complete parallel mapping and independent review remain open.
+
+## November 30, 2026 follow-up
+
+The SBL text brackets both the brief supplement after 16:8 and the longer ending. Houghton reports that Sinaiticus and Vaticanus stop at verse 8. His concluding discussion finds that GA 239 and GA 304 do not supply equivalent evidence because their catena texts break off within the verse. Irenaeus’s citation of 16:19 supplies early evidence for the circulation of that part of the longer ending. The comparative audit checks which Gospel speakers make the announcement and which accounts report appearances. [Houghton](/sources/#source-houghton-mark-ending) · [Irenaeus](/sources/#source-irenaeus-mark-16-19) · [Resurrection witness collation](/research-reviews/resurrection-witness-critical-collation/).

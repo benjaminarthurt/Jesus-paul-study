@@ -5182,7 +5182,7 @@
     "unitType": "context",
     "sourceUrl": "https://ebible.org/engwebp/LUK24.htm",
     "textualStatus": "variant-verse-12",
-    "textualNote": "The verse concerning Peter's visit to the tomb has textual-history discussion; this index records reference coverage only, not an adjudicated earliest wording."
+    "textualNote": "NET reports that P75 includes Peter’s tomb visit and Codex Bezae and some Old Latin witnesses omit it. SBLGNT and NA28 include the verse. Luke 24:34 separately reports the appearance to Simon."
   },
   {
     "id": "lk-24-13-35",
@@ -5227,7 +5227,7 @@
     "unitType": "context",
     "sourceUrl": "https://ebible.org/engwebp/LUK24.htm",
     "textualStatus": "variant-ascension-wording",
-    "textualNote": "The wording describing Jesus' departure or being carried into heaven in Luke 24:51 has a notable Western textual variant; exact wording requires a textual apparatus."
+    "textualNote": "NET reports that the first hand of Sinaiticus and Codex Bezae omit the explicit ascent phrase in verse 51, and that P75 includes it. Codex Bezae also omits the worship clause in verse 52. SBLGNT brackets both clauses."
   },
   {
     "id": "mk-01-01-13",
@@ -6426,7 +6426,7 @@
     "unitType": "disputed",
     "sourceUrl": "https://ebible.org/engwebp/MRK16.htm",
     "textualStatus": "disputed-longer-ending",
-    "textualNote": "Mark 16:9–20 is absent from some early witnesses and commonly considered a later ending; scholarly and confessional assessments differ."
+    "textualNote": "Houghton reports that Sinaiticus and Vaticanus end Mark at verse 8. WEBP prints 16:9–20, and Irenaeus already cites 16:19 in the late second century. A distinct brief supplement after 16:8 is also attested."
   },
   {
     "id": "mt-01-01-17",
