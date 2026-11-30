@@ -84,6 +84,7 @@ test("John's later adulterous-woman passage and uncertain John 3 speaker remain 
 test("John's manuscript variants and pastoral interpretation cautions remain distinct",()=>{
   for(const [id,status] of [
     ["jn-01-01-18","variant-prologue-1-18"],
+    ["jn-03-01-15","variant-son-of-man-in-heaven"],
     ["jn-05-01-15","disputed-5-3b-4"],
     ["jn-07-53-53","disputed-pericope-adulterae"],
     ["jn-08-01-11","disputed-pericope-adulterae"],
@@ -97,7 +98,7 @@ test("John's manuscript variants and pastoral interpretation cautions remain dis
     assert.equal(byId.get(id)?.textualStatus,undefined);
     assert.ok(byId.get(id)?.textualNote?.length>=60);
   }
-  for(const id of ["jn-s-09-35-39","jn-s-20-19-23","jn-s-21-15-19"]){
+  for(const id of ["jn-s-03-10-15","jn-s-09-35-39","jn-s-20-19-23","jn-s-21-15-19"]){
     assert.ok(johnSayings.find(s=>s.id===id)?.caution?.length>40,id);
   }
 });

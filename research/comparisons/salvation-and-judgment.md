@@ -5,9 +5,9 @@ status: draft
 jesus: [mt-25-31-46, mt-19-16-30, mk-10-17-31, lk-13-22-30, lk-19-01-10, jn-05-19-30]
 paul: [ga-02-11-21, ro-03-28-31, ro-02-06-16, 2co-05-01-10, ga-05-02-06]
 context: [jn-03-16-21, eph-02-01-10]
-sourceIds: [web-protestant-66]
+sourceIds: [web-protestant-66, sblgnt-john3-speech, voinov-2020-john3-speakers, niv-nlt-john3-boundaries]
 classification: apparent-tension
-reviewIds: [romans-2-faith-deeds-judgment, augustine-grace-reception, luther-chief-article, calvin-james-and-paul, oca-final-judgment]
+reviewIds: [john-3-speech-boundary, romans-2-faith-deeds-judgment, augustine-grace-reception, luther-chief-article, calvin-james-and-paul, oca-final-judgment]
 ---
 ## Research question
 
@@ -21,7 +21,7 @@ Does Jesus make salvation depend on conduct while Paul makes it depend on faith?
 
 [Luke 13](https://ebible.org/engwebp/LUK13.htm) warns against presuming admission to the kingdom. [Luke 19](https://ebible.org/engwebp/LUK19.htm) associates Zacchaeus's encounter with restitution, generosity and an announcement of salvation. The narrative does not explicitly establish a universal causal sequence between payment and salvation.
 
-[John 5](https://ebible.org/engwebp/JHN05.htm) combines belief and passage from death to life with resurrection and judgment involving deeds. John 3:16–21 is additional theological context, not an uncontested quotation of Jesus; see the [speech-boundary review](/research-reviews/john-3-speech-boundary/).
+[John 5](https://ebible.org/engwebp/JHN05.htm) combines belief and passage from death to life with resurrection and judgment involving deeds. John 3:16–21 supplies additional theological context. Its wording draws belief and deeds together, while the attribution to Jesus or to the evangelist remains open. [Speech-boundary review](/research-reviews/john-3-speech-boundary/).
 
 ## Pauline evidence
 

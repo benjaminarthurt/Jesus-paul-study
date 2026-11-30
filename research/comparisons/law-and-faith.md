@@ -5,12 +5,13 @@ status: draft
 jesus: [mt-05-17-20, mt-05-21-48, mt-28-16-20, mk-07-01-13, mk-07-14-23, mt-15-01-20, lk-16-16-17]
 paul: [ga-02-11-21, ga-03-10-14, ga-03-15-22, ga-03-23-25, ga-05-02-06, ga-05-13-14, ro-03-28-31, ro-07-01-06, ro-07-07-12, ro-08-01-04, ro-09-30-10-03, ro-10-04-04, ro-10-05-21, ro-13-08-10, ro-14-13-23]
 context: [ga-02-01-10, ac-11-27-30, ac-15-01-29, col-02-08-23]
-sourceIds: [web-protestant-66, novenson-2023-law, trout-2015-fulfilment, williams-2024-mark7, thiessen-2016-gentiles, abs-jerusalem-2010, sblgnt-mosaic-law, sim-2002-matthew-paul, fredriksen-2010-nations, badenas-1983-telos, schreiner-1993-romans-telos, morgado-1994-jerusalem, taylor-2001-jerusalem, net-acts-15-decree, josephus-izates]
+sourceIds: [web-protestant-66, novenson-2023-law, trout-2015-fulfilment, williams-2024-mark7, thiessen-2016-gentiles, abs-jerusalem-2010, sblgnt-mosaic-law, sim-2002-matthew-paul, fredriksen-2010-nations, badenas-1983-telos, schreiner-1993-romans-telos, morgado-1994-jerusalem, taylor-2001-jerusalem, net-acts-15-decree, josephus-izates, sblgnt-neighbor-love-collation, bauckham-1998-samaritan, scheffler-2013-samaritan]
 classification: apparent-tension
 reviewIds:
   - matthew-5-galatians-3-law
   - mark-7-romans-14-food-law
   - mosaic-law-critical-collation
+  - luke-10-speech-audit
 ---
 ## Research question and limits
 
@@ -42,7 +43,7 @@ Yet the **addressees** matter. A Gentile-specific interpretation does not automa
 
 Any account claiming Jesus honors the Law while Paul universally rejects it fails to address Romans 3:31, where Paul insists faith does not nullify the Law, and Romans 7:12, where he calls the commandment holy and good. Romans 13:8–10 and Galatians 5:13–14 also link love of neighbor with fulfilling the Law.
 
-These passages do not prove that Paul expects Gentiles to keep every command in the same form. They do mean the contrast is more complicated than an unconditional affirmation on one side and unconditional rejection on the other. Galatians 5 places a warning about circumcision and a summary of the Law through love within the *same chapter*.
+These passages do not prove that Paul expects Gentiles to keep every command in the same form. They do mean the contrast is more complicated than an unconditional affirmation on one side and unconditional rejection on the other. Galatians 5 places a warning about circumcision and a summary of the Law through love within the *same chapter*. The neighbor command in Galatians 5:14 and Romans 13:9 also appears in the Synoptic exchanges. Jesus quotes it in Mark and Matthew. Luke gives the wording to the lawyer and portrays Jesus endorsing its practice and illustrating mercy in the Samaritan story. [Luke and the parallel accounts](/research-reviews/luke-10-speech-audit/).
 
 Romans 7:1–6 describes a changed relation to the Law, while Romans 8:1–4 speaks of fulfilling the Law's righteous requirement. Romans 10:4 calls Christ the Law's *telos*; The sentence relates *telos* to righteousness for everyone who believes, and 10:5–8 continues reasoning from Torah. [Robert Badenas](https://digitalcommons.andrews.edu/dissertations/12/) argues for goal or culmination in the available dissertation abstract. [Thomas Schreiner, pp. 113–124](https://cdn.sbts.edu/documents/tschreiner/WTJ_55.pdf), argues that Christ ends the use of Torah to establish righteousness. Both account for more of the context than reading 10:4 as an unqualified decree about every Mosaic practice.
 
