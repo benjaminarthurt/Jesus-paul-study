@@ -712,5 +712,43 @@
         "note": "John foregrounds footwashing and serving one another instead of a direct counterpart of the institution words."
       }
     ]
+  },
+  {
+    "id": "refused-banquet-invitations",
+    "title": "Refused invitations and the widened banquet",
+    "topicId": "parables",
+    "status": "draft",
+    "comparisonType": "parallel-tradition",
+    "sourceIds": [
+      "web-protestant-66",
+      "sblgnt-luke14-banquet",
+      "van-eck-feast-patrons"
+    ],
+    "researchQuestion": "How does each banquet story explain who enters the meal and who remains outside?",
+    "commonGround": "Invited guests refuse a prepared meal, and the host directs servants to bring in others. The refusal changes who can enter.",
+    "observedDifferences": [
+      "Luke’s fellow diner introduces the kingdom banquet. The first guests cite a field, oxen and a marriage. The host sends a servant into town and then farther out.",
+      "Matthew’s king prepares a wedding for his son. Some invitees dismiss the call, and others kill his servants. The king retaliates.",
+      "Luke ends the story with the original invitees denied a place. Matthew also depicts a guest removed after entry for lacking wedding clothing."
+    ],
+    "literaryContext": "Luke places the parable after advice to a dinner host about inviting people unable to repay. Matthew sets the wedding during Jesus’ Jerusalem disputes. The banquet never becomes the same social occasion across both accounts.",
+    "alternativeReading": "Van Eck interprets Luke’s invitations and refusals through social honor and gossip. The literary frame also invites a reading about who will eat in God’s kingdom. The social reconstruction and the evangelist’s literary framing address different questions.",
+    "limitation": "WEBP includes a sentence at Luke 14:24 also read in Matthew 22:14. The SBLGNT text of Luke omits it. Selected editions and the publisher abstract were inspected. The manuscript witnesses and full scholarly argument remain to be checked.",
+    "witnesses": [
+      {
+        "bookId": "mt",
+        "passageId": "mt-22-01-14",
+        "sayingId": "mt-s-22-01-14",
+        "relation": "parallel",
+        "note": "The wedding meal retains judgment after the doors have opened to new guests."
+      },
+      {
+        "bookId": "lk",
+        "passageId": "lk-14-15-24",
+        "sayingId": "lk-s-14-16-24",
+        "relation": "parallel",
+        "note": "The host fills his house in successive rounds, while the first guests miss the meal."
+      }
+    ]
   }
 ]

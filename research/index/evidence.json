@@ -1392,7 +1392,8 @@
     ],
     "sourceIds": [
       "web-protestant-66",
-      "braun-luke-dinner-rules"
+      "braun-luke-dinner-rules",
+      "sblgnt-luke14-banquet"
     ]
   },
   {
@@ -1404,13 +1405,14 @@
     "title": "Unequal food and contested explanations",
     "observation": "Paul explicitly describes hunger, drunkenness and shaming. Kloppenborg disputes the inference that working hours explain late arrival.",
     "alternateReading": "Competitive allocation of portions is an alternative reconstruction informed by comparison with association meals.",
-    "limitation": "Neither the assembly floor plan nor the arrival times are supplied in the letter.",
+    "limitation": "The verb anticipates or describes taking one’s own meal. The clause supplies no timetable or arrival sequence. Neither the floor plan nor the portion sizes are stated.",
     "passageIds": [
       "1co-11-17-34"
     ],
     "sourceIds": [
       "web-protestant-66",
-      "kloppenborg-corinth-precedence"
+      "kloppenborg-corinth-precedence",
+      "sblgnt-1cor11-meal"
     ]
   },
   {

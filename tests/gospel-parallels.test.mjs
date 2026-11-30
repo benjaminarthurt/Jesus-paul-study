@@ -53,7 +53,7 @@ test("every Gospel witness resolves to the correct Gospel passage and optional c
       }
     }
   }
-  assert.equal(links,51,"Initial curated witnesses should remain an explicitly reviewed set");
+  assert.equal(links,53,"Curated witnesses include both banquet accounts");
 });
 
 test("bibliographic sources are real, distinct, and transparent about limited access",()=>{

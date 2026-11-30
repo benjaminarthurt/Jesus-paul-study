@@ -760,7 +760,8 @@
     "status": "draft",
     "sourceUrl": "https://ebible.org/engwebp/1CO11.htm",
     "granularity": "selected-unit",
-    "teachingType": "instruction"
+    "teachingType": "instruction",
+    "attributionNote": "Paul directs the group to wait for one another in 33. In 34 he addresses a hungry participant and separately defers other arrangements to a visit."
   },
   {
     "id": "1co-t-12-01-03",
@@ -10002,5 +10003,43 @@
     "granularity": "selected-unit",
     "teachingType": "doctrinal-argument",
     "attributionNote": "Paul speaks about his own forgiveness and the purpose of his earlier letter. No speech by Christ is reported."
+  },
+  {
+    "id": "1co-t-11-33-33",
+    "passageId": "1co-11-17-34",
+    "bookId": "1co",
+    "chapter": 11,
+    "startVerse": 33,
+    "endVerse": 33,
+    "title": "Wait for one another when assembling to eat",
+    "sourceLayer": "paul-undisputed",
+    "attribution": "letter-discourse",
+    "topics": [
+      "wealth-poverty"
+    ],
+    "status": "draft",
+    "sourceUrl": "https://ebible.org/engwebp/1CO11.htm",
+    "granularity": "selected-unit",
+    "teachingType": "instruction",
+    "attributionNote": "The plural reciprocal instruction is addressed to the assembled community."
+  },
+  {
+    "id": "1co-t-11-34-34",
+    "passageId": "1co-11-17-34",
+    "bookId": "1co",
+    "chapter": 11,
+    "startVerse": 34,
+    "endVerse": 34,
+    "title": "Eat at home if hungry so the gathering avoids judgment",
+    "sourceLayer": "paul-undisputed",
+    "attribution": "letter-discourse",
+    "topics": [
+      "wealth-poverty"
+    ],
+    "status": "draft",
+    "sourceUrl": "https://ebible.org/engwebp/1CO11.htm",
+    "granularity": "selected-unit",
+    "teachingType": "instruction",
+    "attributionNote": "The instruction precedes Paul’s statement that he will arrange other matters when he comes."
   }
 ]
