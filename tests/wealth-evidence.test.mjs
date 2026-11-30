@@ -54,8 +54,8 @@ test("wealth evidence uses real declared passages and sources", () => {
 
 test("source access reflects what was inspected and distinguishes a pastoral commentary", () => {
   assert.equal(sources.find(s=>s.id==="barclay-2023-rich-poverty")?.accessScope,"full-text");
-  assert.equal(sources.find(s=>s.id==="welborn-2013-equality")?.accessScope,"publisher-abstract-only");
-  assert.equal(sources.find(s=>s.id==="kubis-2015-widow")?.accessScope,"publisher-abstract-only");
+  assert.equal(sources.find(s=>s.id==="welborn-2013-equality")?.accessScope,"selected-excerpt");
+  assert.equal(sources.find(s=>s.id==="kubis-2015-widow")?.accessScope,"selected-excerpt");
   assert.equal(sources.find(s=>s.id==="shively-2012-mark10")?.type,"pastoral-commentary");
 });
 

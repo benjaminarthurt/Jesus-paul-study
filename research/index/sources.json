@@ -90,10 +90,10 @@
     "title": "‘That There May Be Equality’: The Contexts and Consequences of a Pauline Ideal",
     "publisher": "New Testament Studies 59(1), 73–90 (Cambridge University Press)",
     "year": 2013,
-    "location": "Publisher abstract only; full article behind access restriction",
+    "location": "Sections I, IV–V, pp. 73–74 and 85–90, from the accessible copy linked in the critical collation.",
     "url": "https://doi.org/10.1017/S0028688512000306",
-    "accessScope": "publisher-abstract-only",
-    "note": "The abstract describes an ideal of economic equality in collection practices. No claims are made about detailed arguments on inaccessible pages."
+    "accessScope": "selected-excerpt",
+    "note": "Contrasts Greek uses of equality with Paul’s voluntary transfer between participants of different means. The reading of the collection’s social novelty is the author’s argument."
   },
   {
     "id": "ndekha-2020-luke6",
@@ -138,10 +138,10 @@
     "title": "The Poor Widow's Mites: A Contextual Reading of Mark 12:41–44",
     "publisher": "The Biblical Annals 3(2), 339–381",
     "year": 2015,
-    "location": "Publisher abstract and bibliographic record only; full PDF not independently checked",
+    "location": "Pages 357–361 and 369–378, scanned issue copy. Issue imprint 2013; journal platform records publication on 2015-11-08.",
     "url": "https://doi.org/10.31743/ba.535",
-    "accessScope": "publisher-abstract-only",
-    "note": "The abstract argues for the widow as a positive example and acknowledges a competing negative/exploitation reading. Do not attribute unseen argumentation or page-specific claims."
+    "accessScope": "selected-excerpt",
+    "note": "Argues from the immediate and wider Markan context for exemplary discipleship and a literary anticipation of Jesus’ self-offering."
   },
   {
     "id": "sybrandi-2024-romans16",
@@ -366,10 +366,10 @@
     "title": "Copper Coins, Catchwords, and Contextual Cues: The Climactic Placement of the Widow’s Mites (Mark 12:41–44)",
     "publisher": "Tyndale Bulletin 74, 29–48",
     "year": 2023,
-    "location": "Article abstract and bibliographic metadata; full argument awaiting detailed review",
+    "location": "Pages 39–47, the five temple debates and synthesis.",
     "url": "https://doi.org/10.53751/001c.72643",
-    "accessScope": "publisher-abstract-only",
-    "note": "Inspected article abstract/metadata, not complete arguments. Identifies competing readings of the widow and the placement after criticism of scribes; does not establish one final interpretation."
+    "accessScope": "selected-excerpt",
+    "note": "Defends both an exemplary reading of the widow and a critique of leaders who harm widows. Identifies the links specific to Mark’s arrangement."
   },
   {
     "id": "bird-cor14-nottingham",
@@ -1013,5 +1013,41 @@
     "url": "https://penelope.uchicago.edu/Josephus/ant-20.html",
     "accessScope": "selected-excerpt",
     "note": "In Josephus’ narrative, two advisers disagree about circumcision for Izates. This is contextual evidence for diversity in Jewish practice and argument."
+  },
+  {
+    "id": "sblgnt-wealth-collation",
+    "type": "primary-edition",
+    "author": "Michael W. Holmes, editor",
+    "title": "The Greek New Testament: SBL Edition and apparatus",
+    "publisher": "Society of Biblical Literature and Logos Bible Software",
+    "year": 2010,
+    "location": "Selected verses in Mark 10–13, Luke 6, 12, 16, 18–21, Matthew 10, 12, 19, 25, 1 Corinthians 16, 2 Corinthians 8–9, and Romans 15.",
+    "url": "https://github.com/LogosBible/SBLGNT/tree/d7f35adca9ec410e1d1499c63b4dd989d76c8d4d/data",
+    "accessScope": "selected-excerpt",
+    "note": "The Greek text and relevant edition apparatus were compared. Individual manuscript facsimiles were outside this check."
+  },
+  {
+    "id": "wright-1982-widow",
+    "type": "peer-reviewed-article",
+    "author": "Addison G. Wright",
+    "title": "The Widow’s Mites: Praise or Lament?—A Matter of Context",
+    "publisher": "Catholic Biblical Quarterly 44(2), 256–265",
+    "year": 1982,
+    "location": "Pages 260–263, including the Corban comparison and the sequence common to Mark and Luke.",
+    "url": "https://www.pas.rochester.edu/~tim/study/Widow%27s%20Mite.pdf",
+    "accessScope": "selected-excerpt",
+    "note": "Argues the scene laments the widow’s loss. Claims about what influenced her are a reconstruction, since the narrative gives no account of her motive."
+  },
+  {
+    "id": "grindheim-2014-zacchaeus",
+    "type": "peer-reviewed-article",
+    "author": "Sigurd Grindheim",
+    "title": "Luke, Paul, and the Law",
+    "publisher": "Novum Testamentum 56(4), 335–358",
+    "year": 2014,
+    "location": "Page 349 and note 43, on the competing habitual and prospective readings of Luke 19:8.",
+    "url": "https://www.sigurdgrindheim.com/Luke%20Paul%20Law.pdf",
+    "accessScope": "selected-excerpt",
+    "note": "Defends a prospective reading and gives evidence for the habitual counterreading, including the form of both Greek verbs."
   }
 ]

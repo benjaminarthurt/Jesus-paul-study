@@ -4700,14 +4700,15 @@
     "bookId": "lk",
     "reference": "Luke 19:1–10",
     "sourceLayer": "jesus-synoptic",
-    "summary": "Luke describes Zacchaeus promising significant giving and restitution; Jesus announces salvation in this household.",
+    "summary": "Zacchaeus speaks of giving half his possessions to the poor and making fourfold restitution if he has defrauded anyone. Jesus announces salvation in this household.",
     "topics": [
       "wealth-poverty"
     ],
     "status": "draft",
     "sourceUrl": "https://ebible.org/engwebp/LUK19.htm",
     "unitType": "dialogue",
-    "title": "Zacchaeus and restitution"
+    "title": "Zacchaeus and restitution",
+    "textualNote": "The verbs of giving and repaying in Luke 19:8 are Greek present indicatives. Interpreters disagree whether Zacchaeus describes existing practices or makes a commitment."
   },
   {
     "id": "lk-19-11-27",
@@ -5949,7 +5950,9 @@
     "status": "draft",
     "title": "Rich man and possessions",
     "unitType": "dialogue",
-    "sourceUrl": "https://ebible.org/engwebp/MRK10.htm"
+    "sourceUrl": "https://ebible.org/engwebp/MRK10.htm",
+    "textualStatus": "variant-riches-qualifier",
+    "textualNote": "At Mark 10:24 WEBP includes a qualifier about trusting in riches. The SBL Greek edition prints the shorter reading. Both readings retain the warning about the rich in 10:25."
   },
   {
     "id": "mk-10-32-34",

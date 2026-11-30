@@ -32,3 +32,9 @@
 - [ ] Audit the full narrative of Mark 11–13 around the widow rather than only the short vignette.
 - [ ] Review historical economic conditions, charity practices and social stratification in first-century communities.
 - [ ] Perform independent editorial review before raising research status.
+
+## 2026-11-30 critical collation
+
+The [critical collation](../research/reviews/wealth-poverty-critical-collation.md) adds Greek and edition checks for the rich ruler, the widow in Mark and Luke, Zacchaeus, Matthew 25, and 2 Corinthians 8–9. It compares Wright’s lament with Kubiś’s exemplary-widow argument and Otten’s combined reading. Selected pages of Kubiś, Otten, and Welborn were inspected, superseding the initial abstract-only access records. The Kubiś scan has a 2013 issue imprint. The publisher records a 2015 online date, so the existing bibliography identifier remains usable.
+
+The source and evidence indexes record the inspected sections and the limits of what they establish. The comparison remains draft pending independent review, fuller corroboration of first-century giving practices, and evaluation of how broadly Paul intends the principle of equality.

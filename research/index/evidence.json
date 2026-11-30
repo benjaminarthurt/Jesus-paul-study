@@ -200,11 +200,12 @@
     ],
     "sourceIds": [
       "web-protestant-66",
-      "shively-2012-mark10"
+      "shively-2012-mark10",
+      "sblgnt-wealth-collation"
     ],
     "observation": "Mark portrays Jesus instructing one wealthy man to sell his possessions, give to the poor, and follow; the later teaching also describes wealth as a serious impediment to entering the kingdom.",
     "alternateReading": "The imperative is addressed to a particular person, not stated as a uniform accounting rule for every follower. Yet its placement within broader discipleship teaching makes it difficult to dismiss as irrelevant beyond that encounter.",
-    "limitation": "Matthew and Luke contain versions of a related Gospel tradition, not three independent verbatim historical transcripts. Shively is a pastoral commentator and her application is not a consensus judgment.",
+    "limitation": "Mark 10:24’s qualifier about trusting in riches varies by edition. The adjacent warning about the rich remains under either reading; the related Gospel accounts do not supply independent verbatim transcripts.",
     "comparisonId": "wealth-and-generosity",
     "status": "draft"
   },
@@ -221,7 +222,8 @@
     ],
     "sourceIds": [
       "web-protestant-66",
-      "ndekha-2020-luke6"
+      "ndekha-2020-luke6",
+      "sblgnt-wealth-collation"
     ],
     "observation": "In Luke, the teaching on the plain addresses the poor and the rich with opposing blessings and woes, while further accounts criticize hoarding, urge almsgiving, and portray a rich person ignoring someone in need.",
     "alternateReading": "Some interpret Luke's poverty language chiefly as disciples' dependence on God or as an anticipated reversal rather than a blanket claim that material poverty is itself virtuous and wealth itself always culpable.",
@@ -235,14 +237,17 @@
     "kind": "historical-interpretation",
     "assessment": "interpretation-dependent",
     "passageIds": [
-      "mt-25-31-46"
+      "mt-25-31-46",
+      "mt-10-34-42",
+      "mt-12-46-50"
     ],
     "sourceIds": [
       "web-protestant-66",
-      "vanzyl-2013-matthew25"
+      "vanzyl-2013-matthew25",
+      "sblgnt-wealth-collation"
     ],
     "observation": "Matthew portrays the Son of Man relating treatment of hungry, thirsty, stranger, unclothed, sick and imprisoned people to treatment of himself.",
-    "alternateReading": "Scholars disagree whether 'the least of these my brothers' refers particularly to Jesus' disciples or emissaries, to needy people in general, or to a deliberately wider ethical horizon that connects both.",
+    "alternateReading": "Matthew 10:40–42 and 12:49–50 support a disciple-focused referent. Matthew 25 describes people in need without explicitly calling them disciples. Van Zyl treats the identity of the judged and the identity of the recipients as distinct questions.",
     "limitation": "A contested audience/beneficiary identification prevents direct inference of a universal civil welfare policy or a claim that charity alone exhausts Matthew's theology of judgment.",
     "comparisonId": "wealth-and-generosity",
     "status": "draft"
@@ -260,11 +265,12 @@
     "sourceIds": [
       "web-protestant-66",
       "barclay-2023-rich-poverty",
-      "welborn-2013-equality"
+      "welborn-2013-equality",
+      "sblgnt-wealth-collation"
     ],
     "observation": "Paul organizes contributions across communities and speaks of matching current abundance to others' shortage with an aim of equality; Romans identifies the poor among Jerusalem believers as recipients.",
-    "alternateReading": "The scope is an interchurch project, not a proposed model for state redistribution or a complete prescription for how Christians should organize all property. Interpretations of equality differ.",
-    "limitation": "Barclay's article is examined in full; Welborn's contribution is drawn only from the publisher abstract and must not be cited for unseen arguments or pages.",
+    "alternateReading": "Barclay stresses peer reciprocity as needs fluctuate. Welborn accents the equalizing material transfer across social classes. Both readings connect equality to relief of shortage and go beyond the meaning of a single Greek word.",
+    "limitation": "Paul names present surplus and future or reciprocal supply without specifying the timing or kind of the return. The interassembly collection provides no direct specification for a modern civil system.",
     "comparisonId": "wealth-and-generosity",
     "status": "draft"
   },
@@ -280,7 +286,8 @@
     ],
     "sourceIds": [
       "web-protestant-66",
-      "barclay-2023-rich-poverty"
+      "barclay-2023-rich-poverty",
+      "sblgnt-wealth-collation"
     ],
     "observation": "In 2 Corinthians 8:8 Paul describes his appeal as not a command; 8:12 concerns one's means and 8:13 avoids transferring distress; 9:7 opposes grudging or compelled contributions.",
     "alternateReading": "Paul's noncoercive rhetoric can nonetheless create strong communal expectations, and his Macedonian example celebrates giving out of poverty. The difference from the rich-ruler demand need not signal rejection of Jesus' ethic.",
@@ -317,16 +324,23 @@
     "passageIds": [
       "mk-12-38-40",
       "mk-12-41-44",
-      "mk-14-01-11"
+      "mk-14-01-11",
+      "mk-12-28-34",
+      "mk-13-01-08",
+      "lk-20-41-47",
+      "lk-21-01-04",
+      "lk-21-05-19"
     ],
     "sourceIds": [
       "web-protestant-66",
       "kubis-2015-widow",
-      "otten-2023-widow"
+      "otten-2023-widow",
+      "sblgnt-wealth-collation",
+      "wright-1982-widow"
     ],
-    "observation": "Jesus observes a poor widow contributing from her livelihood immediately after criticism of scribes who exploit widows. The nearby anointing episode also contests assumptions about how costly gifts should be evaluated.",
-    "alternateReading": "Some readings commend the widow as an exemplar of self-giving, while others emphasize the indictment of a system that consumes vulnerable people's resources. Kubiś's abstract argues for a positive reading while acknowledging a negative one.",
-    "limitation": "The article's abstract was inspected, not its full analysis; the narrator records the widow's action, not Jesus ordering impoverished people to surrender their last resources.",
+    "observation": "In both Mark and Luke, a warning about scribes consuming widows’ houses precedes the poor widow’s gift; a prediction of the temple’s destruction follows. Jesus contrasts her gift from shortage with others’ gifts from surplus.",
+    "alternateReading": "Wright takes the scene as a lament about religious exploitation. Kubiś reads it as exemplary self-giving. Otten argues its position among Mark’s temple disputes sustains both devotion and institutional critique.",
+    "limitation": "Jesus ranks the donation’s relative magnitude. The texts record neither a direction to give everything nor the widow’s motive, and do not say that a scribe received or required her gift.",
     "comparisonId": "wealth-and-generosity",
     "status": "draft"
   },
@@ -342,11 +356,13 @@
     ],
     "sourceIds": [
       "web-protestant-66",
-      "ndekha-2020-luke6"
+      "ndekha-2020-luke6",
+      "sblgnt-wealth-collation",
+      "grindheim-2014-zacchaeus"
     ],
-    "observation": "Luke reports Zacchaeus pledging half his property to the poor and restitution for wrongdoing, alongside the rich ruler's distinct call to sell all and the disciples' broader instruction to give alms.",
-    "alternateReading": "Zacchaeus's episode is narrative description rather than a general rule that giving exactly half suffices; juxtaposition may show Luke's emphasis on concrete generosity and repentance in differing situations.",
-    "limitation": "The sources do not supply a single formula for the appropriate percentage of wealth to give. Different audiences, genres, and sequences matter.",
+    "observation": "Luke reports Zacchaeus speaking of giving half his possessions and making fourfold restitution if he has defrauded anyone. Jesus announces that salvation has come to his household.",
+    "alternateReading": "Both verbs are present indicatives. A prospective reading understands a new commitment, while a habitual reading sees Zacchaeus defending how he already acts.",
+    "limitation": "The narrative specifies no giving percentage for other people. The grammar allows both readings, and the account does not report the transfer being carried out.",
     "comparisonId": "wealth-and-generosity",
     "status": "draft"
   },
@@ -369,6 +385,28 @@
     "limitation": "Acts 4's narrated practices cannot be attributed as direct instructions spoken by Jesus or as Paul's first-person eyewitness report.",
     "comparisonId": "wealth-and-generosity",
     "status": "draft"
+  },
+  {
+    "id": "wealth-10-willingness-and-debt",
+    "title": "Paul presents willing contributions alongside persuasion and debt",
+    "comparisonId": "wealth-and-generosity",
+    "kind": "textual-observation",
+    "assessment": "interpretation-dependent",
+    "status": "draft",
+    "passageIds": [
+      "1co-16-01-04",
+      "2co-08-16-24",
+      "2co-09-01-15",
+      "ro-15-25-28"
+    ],
+    "sourceIds": [
+      "web-protestant-66",
+      "sblgnt-wealth-collation",
+      "barclay-2023-rich-poverty"
+    ],
+    "observation": "Paul directs regular preparation in 1 Corinthians 16, warns of embarrassment in 2 Corinthians 9, and says in Romans 15 that the givers both choose the contribution and owe material service.",
+    "alternateReading": "The instructions and moral obligation can coexist with a freely determined amount. An appeal through public expectations may still create pressure that some contributors experience as coercive.",
+    "limitation": "The letters document Paul’s rhetoric and arrangements. They do not establish how individual contributors experienced that pressure or whether Jerusalem received the final contribution."
   },
   {
     "id": "women-01-gospel-followers",
