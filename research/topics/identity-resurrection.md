@@ -10,10 +10,10 @@ What is explicitly said by Jesus versus represented by others or the narrator?
 
 ## Scope
 
-The references above are an initial map of Mark rather than an exhaustive examination of the entire New Testament. Distinguish Jesus' quoted speech, narrated actions, and authorial interpretation. The form of each passage must inform its weight in any later comparison with Paul.
+The index gathers passages from the Gospels and Pauline letters. Its resurrection audit compares the Gospel tomb and appearance accounts with Paul’s witness list. It tracks the words of messengers and witnesses, direct speech attributed to Jesus, and the manuscript variants that affect the comparison.
 
 ## Further research
 
-Compare relevant Gospel parallels, Hebrew Bible references, ancient social contexts, and credible counterreadings. Cite editions and historical literature before changing this page to source-checked.
+The collation compares resurrection language in selected Gospel and Pauline passages and documents two readings of Paul’s transformed body. A wider review of the identity and divinity claims and independent review of the textual work remain open. [Resurrection witness collation](/research-reviews/resurrection-witness-critical-collation/).
 
-**Status:** preliminary index, not an established conclusion.
+**Status.** Draft, with a primary-text and specialist comparison on resurrection witnesses and transformed life.

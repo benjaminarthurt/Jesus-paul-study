@@ -530,22 +530,28 @@
     "sourceIds": [
       "kloppenborg-2023-synoptic",
       "felix-just-john-synoptics",
-      "usccb-john-intro"
+      "usccb-john-intro",
+      "web-protestant-66",
+      "sblgnt-resurrection-collation",
+      "houghton-mark-ending",
+      "net-luke24-resurrection-variants",
+      "irenaeus-mark-16-19"
     ],
     "id": "empty-tomb-witnesses",
     "title": "Women and the first empty-tomb reports",
     "topicId": "women-authority",
     "comparisonType": "distinct-presentations",
     "researchQuestion": "What do the narratives say about women's role, the initial message and the subsequent appearances?",
-    "commonGround": "The Gospel narratives place women at the discovery or first reporting of the empty tomb, though details of who goes, what they see and how they respond differ.",
+    "commonGround": "Mary Magdalene is named in all four accounts. Each Gospel links a woman or women to the discovery or first reporting of the empty tomb.",
     "observedDifferences": [
-      "Mark 16:1–8 ends in fear and silence in its earliest recoverable shorter ending; its later ending is textually disputed.",
-      "Matthew reports a message to women and an encounter with the risen Jesus.",
-      "Luke emphasizes women's announcement to apostles and initial skepticism; John features Mary Magdalene returning and later recognizing Jesus in an individualized encounter."
+      "In Mark 16:1–8 the young man announces the resurrection and directs the women to tell the disciples and Peter about Galilee. The women flee in fear, and the recovered text ends before an appearance.",
+      "Matthew’s angel announces the resurrection. Jesus subsequently meets the women and charges them to tell his brothers to go to Galilee.",
+      "Luke’s two messengers recall Jesus’ earlier words. The women report to the apostles, who initially disbelieve them. Peter’s visit in 24:12 has a manuscript variant, and the appearance to Simon is reported separately in 24:34.",
+      "John distinguishes Mary Magdalene’s initial report of an absent body from her later report of seeing Jesus, following the personal encounter and commission."
     ],
-    "literaryContext": "The narratives differ in sequencing, named people and reactions. They should be read side by side rather than combined into an invented chronology.",
-    "alternativeReading": "Readers may seek a coherent sequence, but such harmonizations add assumptions beyond what an individual account explicitly states.",
-    "limitation": "A comparison of literary witnesses cannot itself determine the full historical sequence or assign later institutional offices.",
+    "literaryContext": "Mark ends with a promised Galilee meeting. Matthew narrates a Galilee meeting, Luke centers the accounts in and around Jerusalem, and John 20 describes a personal encounter and a gathering before John 21 adds a scene at the Sea of Tiberias.",
+    "alternativeReading": "The differing encounters and groupings may have room within a wider sequence. An exact joined itinerary depends on additional assumptions about unreported movements and encounters.",
+    "limitation": "The witnesses establish what each account narrates. The Greek text ending at Mark 16:8 and the early Christian evidence for the circulation of the longer ending address different textual questions.",
     "witnesses": [
       {
         "bookId": "mk",

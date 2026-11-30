@@ -979,14 +979,85 @@
     "status": "draft",
     "passageIds": [
       "lk-20-27-40",
+      "lk-24-36-49",
       "1co-15-35-58"
     ],
     "sourceIds": [
-      "web-protestant-66"
+      "web-protestant-66",
+      "sblgnt-resurrection-collation",
+      "wright-paul-anthropology",
+      "engberg-pedersen-2009-material-spirit"
     ],
-    "observation": "Luke describes changed marriage arrangements; Paul describes a transformed resurrection body.",
-    "alternateReading": "The spiritual body need not imply an immaterial or disembodied existence.",
-    "limitation": "Greek terminology and ancient resurrection traditions require specialist review."
+    "observation": "Luke distinguishes Jesus in the appearance scene from a pneuma without flesh and bones. Paul uses pneumatikon to qualify sōma and describes the body as raised imperishable.",
+    "alternateReading": "Wright reads the body as animated by the Spirit. Engberg-Pedersen reads the passage in light of a concrete, material cosmology of pneuma.",
+    "limitation": "Luke’s noun and Paul’s adjective occur in different arguments. The two passages do not give a shared account of the constitution of the transformed body."
+  },
+  {
+    "id": "resurrection-and-afterlife-cephas-and-simon",
+    "comparisonId": "resurrection-and-afterlife",
+    "title": "The appearance to Simon or Cephas",
+    "kind": "source-comparison",
+    "assessment": "agreement",
+    "status": "draft",
+    "passageIds": [
+      "lk-24-13-35",
+      "1co-15-01-11"
+    ],
+    "sourceIds": [
+      "web-protestant-66",
+      "sblgnt-resurrection-collation",
+      "murphy-oconnor-1co15-tradition"
+    ],
+    "observation": "The assembled people in Luke 24:34 report an appearance to Simon. Paul’s list begins with an appearance to Cephas. Both reports use the Greek form ōphthē.",
+    "alternateReading": "The reports may draw on a shared appearance tradition, with Luke putting the statement into the mouths of the gathered disciples.",
+    "limitation": "The reports supply no place or description of the encounter and do not establish a direction of dependence."
+  },
+  {
+    "id": "resurrection-and-afterlife-witness-selection",
+    "comparisonId": "resurrection-and-afterlife",
+    "title": "Paul’s list and the Gospel women",
+    "kind": "source-comparison",
+    "assessment": "interpretation-dependent",
+    "status": "draft",
+    "passageIds": [
+      "mk-16-01-08",
+      "mt-28-01-10",
+      "lk-24-01-11",
+      "jn-20-11-18",
+      "1co-15-01-11"
+    ],
+    "sourceIds": [
+      "web-protestant-66",
+      "sblgnt-resurrection-collation",
+      "murphy-oconnor-1co15-tradition",
+      "cook-2017-empty-tomb"
+    ],
+    "observation": "Paul names no women or discoverers of the tomb. The Gospel accounts give women a role in the first tomb reports, and Matthew and John narrate appearances to women.",
+    "alternateReading": "Cook argues that Paul’s burial and resurrection language presupposes an empty tomb. The Gospel narratives preserve details about discovery beyond that proposed presupposition.",
+    "limitation": "Paul gives no reason for the selection of names and does not identify all group members. Treating his list as exhaustive would require evidence."
+  },
+  {
+    "id": "resurrection-and-afterlife-mark-endings",
+    "comparisonId": "resurrection-and-afterlife",
+    "title": "Mark’s appearance reports depend on the ending read",
+    "kind": "text-critical",
+    "assessment": "interpretation-dependent",
+    "status": "draft",
+    "passageIds": [
+      "mk-16-01-08",
+      "mk-16-09-20",
+      "mt-28-01-10",
+      "jn-20-11-18"
+    ],
+    "sourceIds": [
+      "web-protestant-66",
+      "sblgnt-resurrection-collation",
+      "houghton-mark-ending",
+      "irenaeus-mark-16-19"
+    ],
+    "observation": "At 16:8 Mark ends with the women fleeing after the messenger’s announcement. Mark 16:9–20 adds appearances and a commission. Irenaeus cites 16:19.",
+    "alternateReading": "The abrupt ending may be intentional or the surviving endpoint after an earlier ending was lost. Irenaeus attests circulation of at least part of the longer form.",
+    "limitation": "Published witness reports establish selected textual forms. The evidence leaves the earliest authorial endpoint and the origin of the supplement open."
   },
   {
     "id": "end-times-expectations-watchfulness",

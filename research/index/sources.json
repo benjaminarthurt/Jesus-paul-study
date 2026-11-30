@@ -438,10 +438,10 @@
     "title": "Unfinished Business: The Ending of Mark in Two Catena Manuscripts",
     "publisher": "New Testament Studies, Cambridge University Press",
     "year": 2022,
-    "location": "Online publication date; abstract and introduction, including discussion of GA 239 and GA 304.",
+    "location": "Introduction and conclusion, including the report of ECM Mark and the discussion of GA 239 and GA 304.",
     "url": "https://doi.org/10.1017/S0028688522000224",
     "accessScope": "selected-excerpt",
-    "note": "Inspected the publisher abstract and opening discussion in the accessible PDF. The manuscript images and ECM apparatus cited by the author were not independently inspected."
+    "note": "Compared the article’s argument about the two catena manuscripts with its account of early witnesses and ECM Mark. This record relies on Houghton’s reports of the manuscripts and ECM."
   },
   {
     "id": "braun-luke-dinner-rules",
@@ -1421,5 +1421,101 @@
     "url": "https://hts.org.za/index.php/hts/article/view/2010/3871",
     "accessScope": "selected-excerpt",
     "note": "Proposes a literary echo based on recurrent narrative details and discusses differences of setting, genre and action."
+  },
+  {
+    "id": "sblgnt-resurrection-collation",
+    "type": "primary-edition",
+    "author": "Michael W. Holmes, editor",
+    "title": "The Greek New Testament: SBL Edition and apparatus",
+    "publisher": "Society of Biblical Literature and Logos Bible Software",
+    "year": 2010,
+    "location": "Selected verses in Mark 12 and 16, Matthew 28, Luke 20 and 24, John 1, 5, 11 and 20–21, 1 Corinthians 15 and 1 Thessalonians 4.",
+    "url": "https://github.com/LogosBible/SBLGNT/tree/d7f35adca9ec410e1d1499c63b4dd989d76c8d4d/data",
+    "accessScope": "selected-excerpt",
+    "note": "Checked Greek speaker changes, witness reports, resurrection vocabulary and edition readings for the endings of Mark and Luke."
+  },
+  {
+    "id": "net-luke24-resurrection-variants",
+    "type": "primary-edition",
+    "author": "NET Bible translation committee",
+    "title": "New English Translation, Luke 24",
+    "publisher": "Biblical Studies Press, NET Bible online",
+    "year": null,
+    "location": "Text-critical notes on 24:12 and 24:51–52.",
+    "url": "https://www.biblegateway.com/passage/?search=Luke+24&version=NET%3BNASB",
+    "accessScope": "selected-excerpt",
+    "note": "Reports readings of P75, Bezae, first-hand Sinaiticus and versional witnesses at the relevant verses. Inspected translator notes for the manuscript reports."
+  },
+  {
+    "id": "irenaeus-mark-16-19",
+    "type": "primary-edition",
+    "author": "Irenaeus of Lyons, translated by Alexander Roberts and William H. Rambaut",
+    "title": "Against Heresies 3.10.5",
+    "publisher": "Ante-Nicene Fathers, vol. 1, hosted by New Advent",
+    "year": 1885,
+    "location": "Book 3, chapter 10, §5, the citation identified as near the conclusion of Mark.",
+    "url": "https://www.newadvent.org/fathers/0103310.htm",
+    "accessScope": "selected-excerpt",
+    "note": "Directly inspected an English translation of the ancient quotation of Mark 16:19. It establishes early circulation of that part of the longer ending."
+  },
+  {
+    "id": "murphy-oconnor-1co15-tradition",
+    "type": "peer-reviewed-article",
+    "author": "Jerome Murphy-O’Connor",
+    "title": "Tradition and Redaction in 1 Corinthians 15:3–7",
+    "publisher": "The Catholic Biblical Quarterly 43(4), 582–589; reprinted in Keys to First Corinthians, Oxford University Press, pp. 230–241",
+    "year": 1981,
+    "location": "Reprint, selected pp. 230–233 and 238–241.",
+    "url": "https://doi.org/10.1093/acprof:oso/9780199564156.003.0014",
+    "accessScope": "selected-excerpt",
+    "note": "Identifies a received formula in 3b–5 and considers traditional material and Pauline editorial work in 6–7."
+  },
+  {
+    "id": "cook-2017-empty-tomb",
+    "type": "peer-reviewed-article",
+    "author": "John Granger Cook",
+    "title": "Resurrection in Paganism and the Question of an Empty Tomb in 1 Corinthians 15",
+    "publisher": "New Testament Studies 63(1), 56–75",
+    "year": 2017,
+    "location": "Introduction and conclusion, including the nature and limits of the historical inference.",
+    "url": "https://doi.org/10.1017/S002868851600028X",
+    "accessScope": "selected-excerpt",
+    "note": "Argues that the resurrection language makes an empty tomb a probable presupposition for Paul. The argument concerns belief about the tomb rather than a report of its discovery."
+  },
+  {
+    "id": "wright-paul-anthropology",
+    "type": "scholarly-overview",
+    "author": "N. T. Wright",
+    "title": "Mind, Spirit, Soul and Body: All for One and One for All",
+    "publisher": "NTWrightPage, author-hosted text",
+    "year": null,
+    "location": "Discussion of psychikos and pneumatikos in 1 Corinthians 2 and 15.",
+    "url": "https://ntwrightpage.com/2016/07/12/mind-spirit-soul-and-body/",
+    "accessScope": "selected-excerpt",
+    "note": "Reads Paul’s spiritual body as bodily existence animated by the Spirit."
+  },
+  {
+    "id": "engberg-pedersen-2009-material-spirit",
+    "type": "peer-reviewed-article",
+    "author": "Troels Engberg-Pedersen",
+    "title": "The Material Spirit: Cosmology and Ethics in Paul",
+    "publisher": "New Testament Studies 55(2), 179–197",
+    "year": 2009,
+    "location": "Publisher abstract and selected published notes, especially notes 19 and 27–36.",
+    "url": "https://doi.org/10.1017/S0028688509000125",
+    "accessScope": "selected-excerpt",
+    "note": "Proposes a concrete cosmology of pneuma informed by Stoic analogies. The primary argument is represented by the abstract and accompanying notes."
+  },
+  {
+    "id": "nabre-2ma7-resurrection",
+    "type": "primary-edition",
+    "author": "Confraternity of Christian Doctrine",
+    "title": "New American Bible, Revised Edition, 2 Maccabees 7",
+    "publisher": "United States Conference of Catholic Bishops",
+    "year": 2011,
+    "location": "2 Maccabees 7:9–14 and the note on 7:9.",
+    "url": "https://bible.usccb.org/bible/2maccabees/7",
+    "accessScope": "selected-excerpt",
+    "note": "English text of an ancient Jewish account of martyrs’ hopes for resurrection and restoration."
   }
 ]
