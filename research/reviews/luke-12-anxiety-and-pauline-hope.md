@@ -17,3 +17,7 @@ Scott Geminn, Ancient Wisdom for This Anxious Age: Luke 12:22–34’s Imperativ
 ## Limitations and next checks
 
 Obtain independent Pauline scholarship, full Geminn article and Greek collation of the relevant imperatives. Distinguish ordinary worry, material insecurity and clinical anxiety. Do not turn ancient exhortations into a diagnosis, a claim that illness reflects deficient faith, or a substitute for treatment. Draft only.
+
+## November 30, 2026 follow-up
+
+The [comparative collation](/research-reviews/expectation-hope-and-endurance-collation/) adds selected sections of Geminn’s full article, the Greek of Luke 12 and Philippians 4, and the positive use of the same verb for Timothy’s concern in Philippians 2:20. It places Romans 8’s account of hope within its discussion of creation’s groaning and human weakness. The wider clinical argument and independent review remain open.
