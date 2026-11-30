@@ -30,7 +30,7 @@
     "title": "The nature of the law's fulfilment in Matthew 5:17: An exegetical and theological study",
     "publisher": "In die Skriflig 49(1)",
     "year": 2015,
-    "location": "Abstract; discussion of fulfilment and kingdom; Conclusion",
+    "location": "Pages 2–5 and 7 on the Matthean use of fulfillment, the antitheses, and the kingdom.",
     "url": "https://doi.org/10.4102/ids.v49i1.1910",
     "accessScope": "selected-excerpt",
     "note": "Proposes a salvation-historical/kingdom interpretation of Matthew's fulfilment language. Interpretive proposal, not consensus."
@@ -42,7 +42,7 @@
     "title": "The Stomach Purifies All Foods: Jesus' Anatomical Argument in Mark 7.18–19",
     "publisher": "New Testament Studies 70(3), 371–391",
     "year": 2024,
-    "location": "Abstract; sections on Mark 7.18–19 and alternative parsing",
+    "location": "Sections 2–5 and note 52, including the manuscript variation and the nominative-absolute analysis.",
     "url": "https://doi.org/10.1017/S0028688523000516",
     "accessScope": "selected-excerpt",
     "note": "Argues against the conventional narrator-gloss reading of Mark 7:19c. One recent scholarly case, not a settled correction of all translations."
@@ -905,5 +905,113 @@
     "location": "Volume 69, no. 1, article 1375. Publisher abstract.",
     "note": "Used for the author’s account of invitation, honor and the coordinated refusals. The full argument and comparative evidence were not inspected.",
     "accessScope": "publisher-abstract-only"
+  },
+  {
+    "id": "sblgnt-mosaic-law",
+    "type": "primary-edition",
+    "author": "Michael W. Holmes, editor",
+    "title": "The Greek New Testament: SBL Edition and apparatus",
+    "publisher": "Society of Biblical Literature and Logos Bible Software",
+    "year": 2010,
+    "location": "Selected verses in Matthew 5, 11, 15, 28; Mark 7; Luke 16; Acts 11–12, 15, 21; Galatians 2–3, 5; Romans 3, 7–10, 13–14; Colossians 2.",
+    "url": "https://github.com/LogosBible/SBLGNT/tree/d7f35adca9ec410e1d1499c63b4dd989d76c8d4d/data",
+    "accessScope": "selected-excerpt",
+    "note": "Inspected Greek text and the modern-edition apparatus. Individual manuscript facsimiles were outside this check."
+  },
+  {
+    "id": "sim-2002-matthew-paul",
+    "type": "peer-reviewed-article",
+    "author": "David C. Sim",
+    "title": "Matthew’s anti-Paulinism: A neglected feature of Matthean studies",
+    "publisher": "HTS Teologiese Studies / Theological Studies 58(2), 767–783",
+    "year": 2002,
+    "location": "Pages 775–779, including Matthew 5:17–19 and 28:16–20.",
+    "url": "https://hts.org.za/index.php/hts/article/download/557/456",
+    "accessScope": "selected-excerpt",
+    "note": "Argues that Matthew’s Gentile disciples inherit Torah observance and that the Gospel responds to Pauline Christianity. This is an interpretive and historical proposal."
+  },
+  {
+    "id": "fredriksen-2010-nations",
+    "type": "peer-reviewed-article",
+    "author": "Paula Fredriksen",
+    "title": "Judaizing the Nations: The Ritual Demands of Paul’s Gospel",
+    "publisher": "New Testament Studies 56(2), 232–252",
+    "year": 2010,
+    "location": "Sections 2–4, on exclusive worship, Israel and the nations, and ritual demands.",
+    "url": "https://doi.org/10.1017/S0028688509990294",
+    "accessScope": "selected-excerpt",
+    "note": "Argues that Paul’s Gentiles were required to worship Israel’s God exclusively while retaining their ethnic distinction."
+  },
+  {
+    "id": "badenas-1983-telos",
+    "type": "academic-book",
+    "author": "Robert Badenas",
+    "title": "The Meaning of Telos in Romans 10:4",
+    "publisher": "Andrews University, PhD dissertation",
+    "year": 1983,
+    "location": "Institutional repository abstract summarizing chapters II and III.",
+    "url": "https://digitalcommons.andrews.edu/dissertations/12/",
+    "accessScope": "publisher-abstract-only",
+    "note": "The repository abstract gives the goal or culmination argument; the full dissertation PDF was inaccessible in this pass."
+  },
+  {
+    "id": "schreiner-1993-romans-telos",
+    "type": "peer-reviewed-article",
+    "author": "Thomas R. Schreiner",
+    "title": "Paul’s View of the Law in Romans 10:4–5",
+    "publisher": "Westminster Theological Journal 55(1), 113–135",
+    "year": 1993,
+    "location": "Pages 113–124, especially the reading of Romans 10:3–4.",
+    "url": "https://cdn.sbts.edu/documents/tschreiner/WTJ_55.pdf",
+    "accessScope": "selected-excerpt",
+    "note": "Reads telos in relation to ending the pursuit of righteousness through Law for those who believe."
+  },
+  {
+    "id": "morgado-1994-jerusalem",
+    "type": "peer-reviewed-article",
+    "author": "Todd A. Morgado",
+    "title": "Paul in Jerusalem: A Comparison of His Visits in Acts and Galatians",
+    "publisher": "Journal of the Evangelical Theological Society 37(1), 55–68",
+    "year": 1994,
+    "location": "Pages 62–68, comparing the council and famine-relief identifications.",
+    "url": "https://archive.etsjets.org/files/JETS-PDFs/37/37-1/JETS_37-1_055-068_Morgado.pdf",
+    "accessScope": "selected-excerpt",
+    "note": "Defends matching Galatians 2:1–10 to Acts 11:27–30 and 12:25, and discusses objections."
+  },
+  {
+    "id": "taylor-2001-jerusalem",
+    "type": "peer-reviewed-article",
+    "author": "Justin Taylor",
+    "title": "The Jerusalem Decrees (Acts 15.20, 29 and 21.25) and the Incident at Antioch (Gal 2.11–14)",
+    "publisher": "New Testament Studies 47(3), 372–380",
+    "year": 2001,
+    "location": "Cambridge publisher abstract.",
+    "url": "https://doi.org/10.1017/S0028688501000224",
+    "accessScope": "publisher-abstract-only",
+    "note": "Identifies alternative Noahide and resident-alien readings. The full treatment was unavailable."
+  },
+  {
+    "id": "net-acts-15-decree",
+    "type": "primary-edition",
+    "author": "NET Bible translation editors",
+    "title": "NET Bible, Acts 15:20 and 15:29 with textual notes",
+    "publisher": "Biblical Studies Press",
+    "year": null,
+    "location": "Textual notes 6–7 on Acts 15:29 in the linked selection.",
+    "url": "https://classic.net.bible.org/passage.php/o/w/passage.php?passage=Act+15%3A20%2C29",
+    "accessScope": "selected-excerpt",
+    "note": "Reports the omission of the strangled-food clause and the addition of a negative Golden Rule in Codex Bezae."
+  },
+  {
+    "id": "josephus-izates",
+    "type": "primary-edition",
+    "author": "Flavius Josephus, translated by William Whiston",
+    "title": "Jewish Antiquities, book 20",
+    "publisher": "University of Chicago, LacusCurtius digital transcription",
+    "year": null,
+    "location": "20.34–48, book 20, chapter 2 §§3–5 in Whiston’s division.",
+    "url": "https://penelope.uchicago.edu/Josephus/ant-20.html",
+    "accessScope": "selected-excerpt",
+    "note": "In Josephus’ narrative, two advisers disagree about circumcision for Izates. This is contextual evidence for diversity in Jewish practice and argument."
   }
 ]
