@@ -88,7 +88,7 @@ test("secondary sources retain their access limitations and the primary edition 
     assert.ok(d.sourceIds.includes(d.primarySourceId),d.id);
     assert.equal(new Set(d.sourceIds).size,d.sourceIds.length,d.id);
     for(const id of d.sourceIds)assert.ok(sources.has(id),`${d.id}: ${id}`);
-    assert.ok(sources.get(d.primarySourceId)?.accessScope==="full-text");
+    assert.ok(sources.get(d.primarySourceId)?.accessScope==="selected-excerpt");
   }
   const law=byId.get("law-fulfillment-and-gentile-observance");
   assert.ok(law.sourceIds.includes("thiessen-2016-gentiles"));

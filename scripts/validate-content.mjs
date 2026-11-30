@@ -1,3 +1,4 @@
+import { sourceAccessLabels } from "../src/lib/source-access.mjs";
 import { buildCandidateIndex } from "../src/lib/gospel-candidates.mjs";
 import { validateExtraction } from "./validate-extraction.mjs";
 import { readFileSync, readdirSync } from "node:fs";
@@ -114,12 +115,21 @@ for (const entry of comparisonEntries) {
   }
 }
 const sourceIds = new Set();
-const accessScopes = new Set(["full-text", "publisher-abstract-only", "selected-excerpt"]);
+const accessScopes = new Set(Object.keys(sourceAccessLabels));
+const directlyInspected = new Set(["full-text", "publisher-abstract-only", "selected-excerpt"]);
+const sourcesById = new Map(sources.map(source => [source.id, source]));
 for (const source of sources) {
   if (typeof source.id !== "string" || !source.id || sourceIds.has(source.id)) errors.push("Missing or duplicate source id " + String(source.id));
   sourceIds.add(source.id);
   if (!["primary-edition", "scholarly-overview", "peer-reviewed-article", "academic-book", "historical-overview", "pastoral-commentary", "denominational-report"].includes(source.type)) errors.push("Unknown source type " + source.id);
   if (!accessScopes.has(source.accessScope)) errors.push("Unknown source accessScope " + source.id);
+  if (source.accessScope === "secondary-citation") {
+    if (!directlyInspected.has(sourcesById.get(source.viaSourceId)?.accessScope)) {
+      errors.push("Secondary citation must identify a directly inspected source: " + source.id);
+    }
+  } else if (source.viaSourceId !== undefined) {
+    errors.push("Only secondary citations may declare viaSourceId: " + source.id);
+  }
   if (!["author","title","publisher","location","note"].every(k => typeof source[k] === "string" && source[k].trim())) errors.push("Source required metadata missing: " + source.id);
   try {
     const url = new URL(source.url);

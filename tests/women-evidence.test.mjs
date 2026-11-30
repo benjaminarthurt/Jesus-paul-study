@@ -76,5 +76,5 @@ test("source records identify the two contested issues and publication type hone
   assert.equal(sources.find(s=>s.id==="burer-wallace-2001-junia")?.accessScope,"publisher-abstract-only");
   assert.equal(sources.find(s=>s.id==="niccum-1997-cor14")?.accessScope,"publisher-abstract-only");
   assert.equal(sources.find(s=>s.id==="bfc-2023-1tim2")?.type,"denominational-report");
-  assert.equal(sources.find(s=>s.id==="collins-2010-pastorals")?.accessScope,"publisher-abstract-only");
+  assert.equal(sources.find(s=>s.id==="collins-2010-pastorals")?.accessScope,"selected-excerpt");
 });
