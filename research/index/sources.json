@@ -1313,5 +1313,113 @@
     "url": "https://cojs.org/wadi_murabba-at_aramaic_papyrus-_writ_of_divorce/",
     "accessScope": "selected-excerpt",
     "note": "Records the dowry settlement and an express release to marry a Jewish man. The consulted translation dates the deed to 71/72 or 111 CE."
+  },
+  {
+    "id": "sblgnt-john3-speech",
+    "type": "primary-edition",
+    "author": "Michael W. Holmes, editor",
+    "title": "The Greek New Testament: SBL Edition and apparatus",
+    "publisher": "Society of Biblical Literature and Logos Bible Software",
+    "year": 2010,
+    "location": "John 3:1–36 and 4:1, with selected comparisons in John 1 and 5.",
+    "url": "https://github.com/LogosBible/SBLGNT/tree/d7f35adca9ec410e1d1499c63b4dd989d76c8d4d/data",
+    "accessScope": "selected-excerpt",
+    "note": "Inspected the Greek reply markers and passages where editions vary in wording. The edition apparatus compares printed texts."
+  },
+  {
+    "id": "igntp-john3-majuscules",
+    "type": "primary-edition",
+    "author": "U. B. Schmid, with W. J. Elliott and D. C. Parker",
+    "title": "The Gospel According to St. John, Volume Two: The Majuscules",
+    "publisher": "International Greek New Testament Project, second electronic edition",
+    "year": 2013,
+    "location": "Electronic apparatus units B04K3V13, B04K3V31 and B04K3V34.",
+    "url": "https://itseeweb.cal.bham.ac.uk/iohannes/majuscule/edition/Majuscules-full.xml",
+    "accessScope": "selected-excerpt",
+    "note": "Inspected published apparatus entries including readings of Sinaiticus, Vaticanus and Bezae. The witness evidence comes from the apparatus."
+  },
+  {
+    "id": "net-john3-13-notes",
+    "type": "primary-edition",
+    "author": "NET Bible translation committee",
+    "title": "New English Translation, John 3:13",
+    "publisher": "Biblical Studies Press, Classic NET Bible online",
+    "year": null,
+    "location": "Text-critical note at 3:13.",
+    "url": "https://classic.net.bible.org/passage.php?passage=Joh+3%3A13-17%2C31-36",
+    "accessScope": "selected-excerpt",
+    "note": "Reports omission of the longer ending in P66 and P75 and weighs possible origins of the longer and shorter readings."
+  },
+  {
+    "id": "black-1985-john3-13",
+    "type": "peer-reviewed-article",
+    "author": "David Alan Black",
+    "title": "The Text of John 3:13",
+    "publisher": "Grace Theological Journal 6(1), 49–66",
+    "year": 1985,
+    "location": "Introduction, external evidence and conclusion, selected pp. 49–52, 64–66.",
+    "url": "https://biblicalstudies.org.uk/pdf/gtj/06-1_049.pdf",
+    "accessScope": "selected-excerpt",
+    "note": "Defends the longer wording and considers whether difficulty with its meaning could explain omission."
+  },
+  {
+    "id": "voinov-2020-john3-speakers",
+    "type": "peer-reviewed-article",
+    "author": "Vitaly Voinov",
+    "title": "Intrusive Voices: Translating Unexpected Changes of Speaker in the Bible",
+    "publisher": "The Bible Translator 71(3), 281–302",
+    "year": 2020,
+    "location": "Section 4.2, pp. 298–299.",
+    "url": "https://doi.org/10.1177/2051677020962171",
+    "accessScope": "selected-excerpt",
+    "note": "Compares the options for closing the speech of Jesus and the Baptist and compares translation conventions."
+  },
+  {
+    "id": "niv-nlt-john3-boundaries",
+    "type": "primary-edition",
+    "author": "Biblica and Tyndale House Publishers, translation publishers",
+    "title": "New International Version and New Living Translation, John 3",
+    "publisher": "Bible Gateway parallel edition display",
+    "year": null,
+    "location": "Quotation marks and footnotes at 3:15–21 and 3:30–36.",
+    "url": "https://www.biblegateway.com/passage/?search=John+3&version=NIV%3BNLT",
+    "accessScope": "selected-excerpt",
+    "note": "Compared the boundaries printed by the 2011 NIV and the NLT display and checked the NIV footnotes on the possible longer quotations."
+  },
+  {
+    "id": "sblgnt-neighbor-love-collation",
+    "type": "primary-edition",
+    "author": "Michael W. Holmes, editor",
+    "title": "The Greek New Testament: SBL Edition and apparatus",
+    "publisher": "Society of Biblical Literature and Logos Bible Software",
+    "year": 2010,
+    "location": "Mark 12:28–34, Matthew 22:34–40, Luke 10:25–37, Galatians 5:13–14 and Romans 13:8–10.",
+    "url": "https://github.com/LogosBible/SBLGNT/tree/d7f35adca9ec410e1d1499c63b4dd989d76c8d4d/data",
+    "accessScope": "selected-excerpt",
+    "note": "Checked who speaks in each exchange and the common wording of the neighbor command. Compared edition readings in the speech introductions."
+  },
+  {
+    "id": "bauckham-1998-samaritan",
+    "type": "peer-reviewed-article",
+    "author": "Richard Bauckham",
+    "title": "The Scrupulous Priest and the Good Samaritan: Jesus’ Parabolic Interpretation of the Law of Moses",
+    "publisher": "New Testament Studies 44(4), 475–489",
+    "year": 1998,
+    "location": "Selected pp. 475–479 and 486–487.",
+    "url": "https://doi.org/10.1017/S0028688500016684",
+    "accessScope": "selected-excerpt",
+    "note": "Interprets the story as a potential conflict of Torah obligations and the Samaritan as an exemplar of obeying the command."
+  },
+  {
+    "id": "scheffler-2013-samaritan",
+    "type": "peer-reviewed-article",
+    "author": "Eben Scheffler",
+    "title": "The assaulted (man) on the Jerusalem – Jericho road: Luke’s creative interpretation of 2 Chronicles 28:15",
+    "publisher": "HTS Teologiese Studies / Theological Studies 69(1), a2010",
+    "year": 2013,
+    "location": "Comparison of similarities and differences between 2 Chronicles 28:15 and Luke 10:30–37.",
+    "url": "https://hts.org.za/index.php/hts/article/view/2010/3871",
+    "accessScope": "selected-excerpt",
+    "note": "Proposes a literary echo based on recurrent narrative details and discusses differences of setting, genre and action."
   }
 ]

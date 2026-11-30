@@ -493,17 +493,21 @@
     "topicId": "mosaic-law",
     "classification": "agreement",
     "researchQuestion": "Does Paul depart from the centrality of neighbor-love in the Gospel accounts?",
-    "assessment": "The selected Pauline letters explicitly summarize ethical responsibility through neighbor-love, closely aligning with Gospel portrayals of the greatest commandments.",
+    "assessment": "The core Greek wording of the neighbor command in Mark 12:31 and Matthew 22:39 is shared by Galatians 5:14 and Romans 13:9. Luke gives the command to the lawyer and portrays Jesus endorsing its practice.",
     "commonGround": "Both Gospel teaching and Paul place love for neighbor centrally within interpretation and practice of divine instruction.",
     "differences": [
-      "Mark depicts Jesus quoting Jewish commandments in dialogue with a scribe; Luke's lawyer articulates the paired commandments before Jesus' Good Samaritan teaching.",
-      "Paul summarizes the Law through love in Galatians and Romans, then develops practical community ethics, including charity and nonretaliation."
+      "Jesus gives both commands in Mark and Matthew, and Luke gives them to the lawyer before Jesus answers with the Samaritan story.",
+      "Galatians connects Leviticus 19:18 with mutual service in freedom. Romans uses it to sum up several prohibitions and describes love as doing no harm to a neighbor.",
+      "In Luke the final question asks which traveler became a neighbor. Jesus’ closing command follows the lawyer’s identification of the merciful traveler."
     ],
     "counterReading": "Agreement on love does not erase all disputes about circumcision, justification, sexual ethics or specific Torah obligations; invoking one shared principle cannot settle those debates.",
-    "limitations": "In Luke 10:25–28 the lawyer, not Jesus, voices the commandment list. Source-layer labels must not obscure this distinction.",
+    "limitations": "In Luke 10:25–28 the lawyer, not Jesus, voices the commandment list. The shared scriptural wording leaves open whether Paul knew the particular Gospel traditions represented here.",
     "sourceIds": [
       "web-protestant-66",
-      "novenson-2023-law"
+      "novenson-2023-law",
+      "sblgnt-neighbor-love-collation",
+      "bauckham-1998-samaritan",
+      "scheffler-2013-samaritan"
     ],
     "jesus": [
       {

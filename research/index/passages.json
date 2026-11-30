@@ -1956,14 +1956,16 @@
     "reference": "John 3:1–15",
     "sourceLayer": "jesus-john",
     "title": "Nicodemus and new birth",
-    "summary": "Jesus speaks with Nicodemus about being born from above, the Spirit and the Son of Man.",
+    "summary": "Jesus speaks with Nicodemus about new birth and the Spirit. The ensuing words about the Son of Man have a debated speech boundary.",
     "topics": [
       "kingdom",
       "identity-resurrection"
     ],
     "status": "draft",
     "unitType": "dialogue",
-    "sourceUrl": "https://ebible.org/engwebp/JHN03.htm"
+    "sourceUrl": "https://ebible.org/engwebp/JHN03.htm",
+    "textualStatus": "variant-son-of-man-in-heaven",
+    "textualNote": "In John 3:13, WEBP includes a clause about the Son of Man being in heaven. Sinaiticus and Vaticanus omit it in the IGNTP apparatus, and SBLGNT prints the shorter text. The wording variant leaves open whether Jesus’ reply continues through verses 13–15."
   },
   {
     "id": "jn-03-16-21",
@@ -1979,7 +1981,7 @@
     "status": "draft",
     "unitType": "context",
     "sourceUrl": "https://ebible.org/engwebp/JHN03.htm",
-    "textualNote": "John 3:16–21 has no ancient quotation marks. Scholars differ whether this is Jesus speaking to Nicodemus or the evangelist's theological commentary. It is not included in the core sayings index as certain Jesus speech."
+    "textualNote": "The speaker is uncertain. WEBP and NLT print John 3:16–21 within Jesus’ reply. The NIV closes the reply at verse 15 and gives verse 21 as an alternate endpoint in a footnote."
   },
   {
     "id": "jn-03-22-30",
@@ -2008,7 +2010,7 @@
     "status": "draft",
     "unitType": "context",
     "sourceUrl": "https://ebible.org/engwebp/JHN03.htm",
-    "textualNote": "The speaker of John 3:31–36 is uncertain: John the Baptist may continue from 3:27–30, or the evangelist may be commenting. Neither possibility makes it an unambiguous Jesus saying."
+    "textualNote": "The speaker is uncertain. WEBP and NLT continue John the Baptist’s reply through verse 36. The NIV closes the reply at verse 30 and gives verse 36 as an alternate endpoint in a footnote."
   },
   {
     "id": "jn-04-01-06",

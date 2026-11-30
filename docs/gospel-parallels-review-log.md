@@ -32,3 +32,7 @@ The 16 dossiers contain 51 witness links selected from the previously committed 
 - [ ] Independent editorial, accessibility, and publication review
 
 All new dossier records intentionally remain `draft`.
+
+## November 30, 2026 — the greatest-commandment exchanges
+
+The Greek of Mark 12:28–34, Matthew 22:34–40 and Luke 10:25–37 was checked against the English scene divisions. The comparison limits the overlap to the legal exchange and distinguishes the Samaritan’s speech within Jesus’ story, the lawyer’s answer about mercy, and Jesus’ final direction. Galatians 5:14 and Romans 13:9 share the core wording from Leviticus 19:18. The research records proposals about the story’s legal and scriptural background and leaves literary dependence open. [Luke 10 source audit](/research-reviews/luke-10-speech-audit/).

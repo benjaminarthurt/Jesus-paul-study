@@ -244,7 +244,10 @@
     "sourceIds": [
       "kloppenborg-2023-synoptic",
       "web-protestant-66",
-      "sblgnt-luke10-neighbor"
+      "sblgnt-luke10-neighbor",
+      "sblgnt-neighbor-love-collation",
+      "bauckham-1998-samaritan",
+      "scheffler-2013-samaritan"
     ],
     "id": "love-god-and-neighbor",
     "title": "The highest commands: love of God and neighbor",
@@ -253,13 +256,13 @@
     "researchQuestion": "What changes when the commandments come from Jesus' answer in Mark/Matthew versus a legal expert's answer in Luke?",
     "commonGround": "The texts associate the way of faithfulness with love of God and neighbor, drawing on Jewish scriptural commandments.",
     "observedDifferences": [
-      "Mark depicts a scribe asking which commandment ranks first; Jesus cites Israel's confession and neighbor-love.",
-      "Matthew presents a question about the greatest commandment and makes the Law and Prophets hang on these commands.",
-      "In Luke 10 the expert articulates the commandments in response to Jesus' question; the Good Samaritan addresses a subsequent challenge about who counts as neighbor."
+      "Mark names Jesus as the speaker of the paired commands in 29–31. The scribe, in his own reply, places love above offerings and sacrifices.",
+      "Matthew gives the paired commands to Jesus and makes the Law and Prophets hang on them. The SBL edition introduces Jesus’ reply with a pronoun, and Robinson–Pierpont supplies the name.",
+      "In Luke 10:27 the legal expert articulates both commands. Jesus commends acting on his answer and later asks who became a neighbor. The expert names the one who did mercy and Jesus directs him to do likewise."
     ],
     "literaryContext": "Mark and Matthew locate the exchange in Jerusalem disputes. Luke uses the legal conversation as a preface to a travel-story parable.",
-    "alternativeReading": "These may reflect shared teaching traditions presented through different narrative forms, not verbatim transcripts of one Q&A.",
-    "limitation": "Do not attribute every quotation in Luke 10:25–28 directly to Jesus; the expert speaks key words in Luke's version.",
+    "alternativeReading": "The common scriptural wording supports comparing the legal exchanges. Bauckham reads the Samaritan story as a case about conflicting Torah obligations, and Scheffler proposes a scriptural echo of 2 Chronicles 28:15.",
+    "limitation": "The related Luke witness is the legal exchange. The Samaritan story follows the lawyer’s second question and has no matching narrative in the selected Mark and Matthew scenes. Shared wording alone leaves literary dependence open.",
     "witnesses": [
       {
         "bookId": "mk",
