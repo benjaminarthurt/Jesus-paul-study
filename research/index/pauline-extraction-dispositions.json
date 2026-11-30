@@ -429,13 +429,15 @@
       "1co-t-11-33-34",
       "1co-t-11-17-19",
       "1co-t-11-27-29",
-      "1co-t-11-30-32"
+      "1co-t-11-30-32",
+      "1co-t-11-33-33",
+      "1co-t-11-34-34"
     ],
     "reviewStatus": "pending",
-    "note": "Paul addresses divisions and hunger before citing the supper. Verse 23 frames the tradition, 24–25 report words over bread and cup, and 26 supplies an explanation. Verse 34 closes with a local meal instruction and defers other matters to a visit.",
+    "note": "Paul addresses divisions and hunger before citing the supper. Verse 23 frames the tradition, 24–25 report words over bread and cup, and 26 supplies an explanation. Verse 34 closes with a local meal instruction and defers other matters to a visit. Verse 33 addresses participants reciprocally. Verse 34 distinguishes a hungry person’s immediate conduct from Paul’s promise to give later directions.",
     "primaryTextCheck": {
       "edition": "WEBP",
-      "date": "2026-11-26",
+      "date": "2026-11-30",
       "scope": "English passage in chapter context",
       "chapterUrls": [
         "https://ebible.org/engwebp/1CO11.htm"

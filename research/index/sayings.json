@@ -4824,7 +4824,8 @@
     ],
     "status": "draft",
     "sourceEdition": "World English Bible (Protestant edition)",
-    "sourceUrl": "https://ebible.org/engwebp/LUK14.htm"
+    "sourceUrl": "https://ebible.org/engwebp/LUK14.htm",
+    "caution": "At Luke 14:24 WEBP includes a final sentence also found at Matthew 22:14. Its footnote reports that some editions omit the sentence. The SBLGNT main text ends with the host’s exclusion of the original invitees. The sentence cannot be used as secure evidence of shared wording."
   },
   {
     "id": "lk-s-14-26-33",

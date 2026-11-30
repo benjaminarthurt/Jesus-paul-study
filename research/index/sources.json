@@ -871,5 +871,39 @@
     "accessScope": "bibliographic-only",
     "location": "Volume 125, pages 781–795, as listed in the author’s Baylor CV.",
     "note": "The link leads to the publication listing. No argument from the article has been verified or used as evidence."
+  },
+  {
+    "id": "sblgnt-luke14-banquet",
+    "type": "primary-edition",
+    "author": "Michael W. Holmes, editor",
+    "title": "SBL Greek New Testament, Luke 14",
+    "publisher": "Society of Biblical Literature and Logos Bible Software",
+    "url": "https://www.biblegateway.com/passage/?search=Luke+14&version=SBLGNT",
+    "location": "Verses 12–24, including the ending at 24.",
+    "note": "Selected Greek verses compared with the English passage. Manuscript witnesses were not independently inspected.",
+    "accessScope": "selected-excerpt"
+  },
+  {
+    "id": "sblgnt-1cor11-meal",
+    "type": "primary-edition",
+    "author": "Michael W. Holmes, editor",
+    "title": "SBL Greek New Testament, 1 Corinthians 11",
+    "publisher": "Society of Biblical Literature and Logos Bible Software",
+    "url": "https://www.biblegateway.com/passage/?search=1+Corinthians+11&version=SBLGNT",
+    "location": "Verses 20–22 and 33–34.",
+    "note": "Selected Greek verses compared with the English passage. Manuscript witnesses were not independently inspected.",
+    "accessScope": "selected-excerpt"
+  },
+  {
+    "id": "van-eck-feast-patrons",
+    "type": "peer-reviewed-article",
+    "author": "Ernest van Eck",
+    "title": "When patrons are patrons: A social-scientific and realistic reading of the parable of the Feast (Lk 14:16b–23)",
+    "publisher": "HTS Teologiese Studies / Theological Studies",
+    "year": 2013,
+    "url": "https://hts.org.za/index.php/hts/article/view/1375/0",
+    "location": "Volume 69, no. 1, article 1375. Publisher abstract.",
+    "note": "Used for the author’s account of invitation, honor and the coordinated refusals. The full argument and comparative evidence were not inspected.",
+    "accessScope": "publisher-abstract-only"
   }
 ]
