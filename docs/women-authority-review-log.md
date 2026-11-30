@@ -34,3 +34,9 @@ World English Bible Protestant edition (engwebp) linked by chapter: Luke 8, 10 a
 - [ ] Conduct independent editorial review and document disagreements before changing the research status.
 
 Revision history is retained in Git.
+
+## 2026-11-30 critical collation
+
+The [critical collation](../research/reviews/women-authority-critical-collation.md) checks six published witness transcriptions for 1 Corinthians 14 and directly inspects Vaticanus page 1474. The notes identify damaged text in 𝔓46 and distinguish the alternative placement from claims about marginal marks. Selected sections of Bird’s full thesis and Baum’s article were inspected, superseding the original abstracts.
+
+The research also adds Burer’s 2015 rejoinder and Chrysostom’s reception of Romans 16:7, checks Sybrandi’s analysis of Phoebe, and compares Wolters and Westfall on *authentein*. The broader comparison remains draft pending independent review. Further work could assess the Latin witnesses and corroborate the social context and canonical application of the restrictions.

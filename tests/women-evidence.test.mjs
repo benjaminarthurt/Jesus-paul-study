@@ -50,7 +50,8 @@ test("the Corinthians speech restriction is labeled as a contested positional va
   assert.equal(p?.sourceLayer,"paul-undisputed");
   assert.equal(p?.textualStatus,"transposed-in-some-manuscripts");
   assert.match(p?.textualNote??"",/after v\.40/);
-  assert.match(p?.textualNote??"",/critical-apparatus review/i);
+  assert.match(p?.textualNote??"",/Vaticanus and the surviving portions/);
+  assert.match(p?.textualNote??"",/does not settle/);
   assert.ok(dossier.includes("after verse 40"));
   assert.ok(dossier.includes("interpolation"));
   assert.ok(!study.jesus.includes("mk-16-09-20"));

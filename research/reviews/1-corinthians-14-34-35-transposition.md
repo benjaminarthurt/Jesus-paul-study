@@ -1,6 +1,6 @@
 # 1 Corinthians 14:34–35 — transposition, attribution and women's speech
 
-**Issue:** #5 · **Status:** draft, not independently critical-apparatus verified
+**Issue:** #5 · **Status:** draft; see the critical collation for the latest manuscript checks
 
 ## Why this passage requires special handling
 
@@ -62,12 +62,6 @@ The following audit compares accessible publisher texts and abstracts; it is **n
 4. **A Vaticanus marginal mark is not equivalent to a manuscript omitting verses 34–35.** The physical mark and its significance require independent verification.
 5. **The website must preserve uncertainty:** no change from draft to source-checked or reviewed is justified yet.
 
-## Verification queue
+## November 30 critical collation
 
-1. Consult a critical Greek apparatus and record specific manuscript sigla and dates for each placement.
-2. Check whether any witness omits the verses entirely; distinguish primary manuscript evidence from modern reconstructions.
-3. Compare two or more full-text specialist treatments representing different positions.
-4. Analyze verse 36 discourse syntax and the scope of silence commands elsewhere in chapter 14.
-5. Record exact citations, stable passage IDs, reviewer and date; do not promote the record without independent review.
-
-**Disposition:** textually and interpretively contested; no settled conclusion about interpolation or universal applicability.
+The [critical collation](/research-reviews/women-authority-critical-collation/) supersedes the access and verification status of the November 22 snapshot. It includes selected pages of Bird’s thesis and Baum’s study, six published witness transcriptions, and direct inspection of Vaticanus page 1474. Independent review of the placement evidence, marginal marks, and competing authorship arguments remains pending.

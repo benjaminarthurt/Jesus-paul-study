@@ -51,3 +51,7 @@ The sources disagree about the force of the phrase in Romans 16:7. Sybrandi's in
 Before promotion: inspect Greek critical edition, analyze `en tois apostolois` with full-text opposing scholarship, verify the semantic range of `diakonos` and `prostatis`, compare translations, record manuscript/onomastic evidence and independent reviewer.
 
 **Disposition:** direct evidence of substantial female participation; exact offices and Junia's apostolic description remain contested.
+
+## November 30 critical collation
+
+The [critical collation](/research-reviews/women-authority-critical-collation/) adds inspection of Sybrandi’s Phoebe discussion, the Greek of Romans 16:1–7, Chrysostom’s ancient reading of Junia, and Burer’s full-length 2015 defense of the alternative syntax.
