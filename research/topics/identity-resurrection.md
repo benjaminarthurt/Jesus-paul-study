@@ -14,6 +14,6 @@ The index gathers passages from the Gospels and Pauline letters. Its resurrectio
 
 ## Further research
 
-The collation compares resurrection language in selected Gospel and Pauline passages and documents two readings of Paul’s transformed body. A wider review of the identity and divinity claims and independent review of the textual work remain open. [Resurrection witness collation](/research-reviews/resurrection-witness-critical-collation/).
+The collation compares resurrection language in selected Gospel and Pauline passages and documents two readings of Paul’s transformed body. The identity review compares the Gospel speakers and the Pauline confessions, including the Shema and Isaiah echoes, wording variants in John and differing readings of Philippians 2. Independent review remains open. [Resurrection witness collation](/research-reviews/resurrection-witness-critical-collation/) · [Identity and divinity collation](/research-reviews/identity-divinity-critical-collation/).
 
-**Status.** Draft, with a primary-text and specialist comparison on resurrection witnesses and transformed life.
+**Status.** Draft, with primary-text and specialist comparisons on resurrection, transformed life and Jesus’ relationship to God.
