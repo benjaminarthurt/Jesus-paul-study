@@ -23,3 +23,7 @@ Draft review. Access recorded below is limited to retrieved extracts, abstracts 
 ## Verification queue
 
 Read full arguments by Watson, Snodgrass and Gathercole; assess Du Toit's complete exegesis and McFadden's chapter on Romans 2; obtain contrasting Matthew 25 scholarship; check Greek justification vocabulary and the distinction between works of law and deeds. No status or classification change.
+
+## November 30, 2026 follow-up
+
+The [Greek and scholarly collation](/research-reviews/salvation-and-atonement-critical-collation/) adds selected pages and the conclusion of Du Toit’s argument and selected pages of Gathercole’s argument. It compares the future justification verbs in Romans 2:13 and 3:20 and the different constructions for judgment according to deeds and justification from works of the Law. It also checks Donahue’s account of the least in Matthew 25 and records the limits of the broader reading. Independent review and the remaining limited-access works are still open.

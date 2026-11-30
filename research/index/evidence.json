@@ -813,11 +813,14 @@
       "ga-02-11-21"
     ],
     "sourceIds": [
-      "web-protestant-66"
+      "web-protestant-66",
+      "sblgnt-salvation-atonement",
+      "donahue-1986-matthew25",
+      "heil-1998-matthew25"
     ],
-    "observation": "Matthew depicts judgment involving treatment of others; Paul contrasts justification with works of the Law.",
-    "alternateReading": "Final judgment and justification may describe distinct but related dimensions of salvation.",
-    "limitation": "The referent of the least ones and scope of works of the Law remain debated."
+    "observation": "Matthew’s king distinguishes the groups by how they treated the least. Romans 3 and Galatians 2 exclude works of the Law as the ground of justification.",
+    "alternateReading": "Judgment according to deeds and justification apart from works of the Law can address different but related questions.",
+    "limitation": "Matthew’s least may be vulnerable disciples or a broader group. Neither passage identifies its categories with those of the other."
   },
   {
     "id": "salvation-and-judgment-deeds",
@@ -827,17 +830,43 @@
     "assessment": "agreement",
     "status": "draft",
     "passageIds": [
+      "mt-25-31-46",
       "jn-05-19-30",
       "ro-02-06-16",
+      "ro-03-01-20",
       "2co-05-01-10",
       "ga-05-02-06"
     ],
     "sourceIds": [
-      "web-protestant-66"
+      "web-protestant-66",
+      "sblgnt-salvation-atonement",
+      "du-toit-2016-romans2",
+      "gathercole-2002-romans2"
     ],
-    "observation": "John and Paul describe accountability involving conduct; Galatians connects faith and love.",
-    "alternateReading": "Romans 2 may function rhetorically as a standard exposing human failure.",
-    "limitation": "The passages do not establish a single causal model of salvation."
+    "observation": "Matthew, John and Paul depict accountability involving conduct. Romans 2:13 and 3:20 use future forms of the same verb for justification.",
+    "alternateReading": "Du Toit sees Romans 2 pressing the requirements of the old era. Gathercole reads its obedient Gentiles as recipients of new-covenant promises.",
+    "limitation": "Romans 2:14–15 gives no explicit label for these Gentiles. The passages leave the relationship between deeds and the verdict contested."
+  },
+  {
+    "id": "salvation-and-judgment-faith-genitive",
+    "comparisonId": "salvation-and-judgment",
+    "title": "Faith in Christ and Christ’s faithfulness",
+    "kind": "source-comparison",
+    "assessment": "interpretation-dependent",
+    "status": "draft",
+    "passageIds": [
+      "ro-03-21-26",
+      "ga-02-11-21"
+    ],
+    "sourceIds": [
+      "web-protestant-66",
+      "sblgnt-salvation-atonement",
+      "matlock-2007-pistis",
+      "stubbs-2008-pistis"
+    ],
+    "observation": "The passages put the disputed genitive construction beside explicit references to people believing.",
+    "alternateReading": "Matlock defends the rhetorical logic of faith in Christ. Stubbs favors a Christ-centered reading within an account of participation in Christ.",
+    "limitation": "The genitive choice leaves the explicit language about believing in both passages. It does not decide how Paul relates deeds to final judgment."
   },
   {
     "id": "leadership-and-authority-service",
@@ -1215,15 +1244,21 @@
     "status": "draft",
     "passageIds": [
       "mk-10-35-45",
+      "mt-20-20-28",
+      "mk-14-22-25",
+      "mt-26-17-30",
       "ro-03-21-26",
-      "ga-03-10-14"
+      "ga-03-10-14",
+      "1co-15-01-11"
     ],
     "sourceIds": [
-      "web-protestant-66"
+      "web-protestant-66",
+      "sblgnt-salvation-atonement",
+      "breytenbach-2014-mark-death"
     ],
-    "observation": "Mark uses ransom imagery; Paul connects Christ's death with redemption and release from the curse.",
-    "alternateReading": "Different metaphors may express overlapping claims without a single atonement mechanism.",
-    "limitation": "The Greek terms and their historical contexts require further study."
+    "observation": "Mark and Matthew use ransom language in a dispute over service. Matthew’s cup words link blood poured out with forgiveness, and Paul reports that Christ died for sins.",
+    "alternateReading": "Breytenbach reads the ransom and cup language together through Mark’s exchange imagery. Other readers connect the language of the many with Isaiah 53.",
+    "limitation": "The various expressions support redemptive significance. The sayings give no named payee and do not prescribe a single mechanism."
   },
   {
     "id": "atonement-and-repentance-forgiveness",
@@ -1238,11 +1273,56 @@
       "ro-03-21-26"
     ],
     "sourceIds": [
-      "web-protestant-66"
+      "web-protestant-66",
+      "sblgnt-salvation-atonement"
     ],
     "observation": "Gospel narratives depict forgiveness and salvation before the crucifixion; Paul connects redemption with Christ's death.",
     "alternateReading": "Narrative chronology does not exclude a theological account of the death's significance.",
     "limitation": "The passages do not specify a uniform causal theory of forgiveness."
+  },
+  {
+    "id": "atonement-and-repentance-luke-covenant-variant",
+    "comparisonId": "atonement-and-repentance",
+    "title": "Luke’s cup words and Paul’s received tradition",
+    "kind": "text-critical",
+    "assessment": "interpretation-dependent",
+    "status": "draft",
+    "passageIds": [
+      "lk-22-14-23",
+      "mk-14-22-25",
+      "mt-26-17-30",
+      "1co-11-17-34"
+    ],
+    "sourceIds": [
+      "web-protestant-66",
+      "sblgnt-salvation-atonement",
+      "net-luke22-covenant"
+    ],
+    "observation": "The longer Luke text and Paul name the new covenant in Jesus’ blood. The NET reports that Bezae and some Old Latin witnesses omit Luke 22:19b–20.",
+    "alternateReading": "Paul’s letter attests the formula in his received tradition. The similar Gospel wording may reflect shared liturgical tradition or literary influence.",
+    "limitation": "The NET note reports that P75 supports the longer text. The edition and witness reports do not establish how Luke’s wording relates to Paul’s letter."
+  },
+  {
+    "id": "atonement-and-repentance-hilasterion",
+    "comparisonId": "atonement-and-repentance",
+    "title": "The meaning of hilastērion in Romans 3:25",
+    "kind": "source-comparison",
+    "assessment": "interpretation-dependent",
+    "status": "draft",
+    "passageIds": [
+      "ro-03-21-26"
+    ],
+    "sourceIds": [
+      "web-protestant-66",
+      "sblgnt-salvation-atonement",
+      "net-romans3-hilasterion",
+      "bailey-1999-hilasterion",
+      "hultgren-2019-hilasterion",
+      "lxx-leviticus16-hilasterion"
+    ],
+    "observation": "WEBP gives atoning sacrifice and NET gives mercy seat. The Greek term names the ark cover in the Septuagint, which is associated with the atonement ritual.",
+    "alternateReading": "A mercy-seat reading identifies a scriptural image. Propitiation and expiation describe possible theological effects and need separate argument.",
+    "limitation": "Bailey and Hultgren were consulted at abstract level. The attachment of Paul’s blood phrase remains disputed."
   },
   {
     "id": "religious-exclusivity-inclusion",

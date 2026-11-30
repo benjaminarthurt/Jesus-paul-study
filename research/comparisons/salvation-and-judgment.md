@@ -3,11 +3,11 @@ title: Salvation, Faith, Deeds, and Final Judgment
 summary: Are the criteria for salvation and judgment in Jesus' teaching compatible with Paul's account of justification by faith?
 status: draft
 jesus: [mt-25-31-46, mt-19-16-30, mk-10-17-31, lk-13-22-30, lk-19-01-10, jn-05-19-30]
-paul: [ga-02-11-21, ro-03-28-31, ro-02-06-16, 2co-05-01-10, ga-05-02-06]
+paul: [ga-02-11-21, ro-03-28-31, ro-03-01-20, ro-03-21-26, ro-02-06-16, 2co-05-01-10, ga-05-02-06]
 context: [jn-03-16-21, eph-02-01-10]
-sourceIds: [web-protestant-66, sblgnt-john3-speech, voinov-2020-john3-speakers, niv-nlt-john3-boundaries]
+sourceIds: [web-protestant-66, sblgnt-john3-speech, voinov-2020-john3-speakers, niv-nlt-john3-boundaries, sblgnt-salvation-atonement, donahue-1986-matthew25, heil-1998-matthew25, du-toit-2016-romans2, gathercole-2002-romans2, matlock-2007-pistis, stubbs-2008-pistis]
 classification: apparent-tension
-reviewIds: [john-3-speech-boundary, romans-2-faith-deeds-judgment, augustine-grace-reception, luther-chief-article, calvin-james-and-paul, oca-final-judgment]
+reviewIds: [salvation-and-atonement-critical-collation, john-3-speech-boundary, romans-2-faith-deeds-judgment, augustine-grace-reception, luther-chief-article, calvin-james-and-paul, oca-final-judgment]
 ---
 ## Research question
 
@@ -15,7 +15,7 @@ Does Jesus make salvation depend on conduct while Paul makes it depend on faith?
 
 ## Gospel evidence
 
-[Matthew 25:31–46](https://ebible.org/engwebp/MAT25.htm) depicts the Son of Man judging people in relation to their treatment of the hungry, stranger, sick and imprisoned. The identity of the least ones in the scene is debated; the passage should not be reduced to a generic formula of salvation by charitable works.
+[Matthew 25:31–46](https://ebible.org/engwebp/MAT25.htm) depicts the Son of Man judging people in relation to their treatment of the hungry, stranger, sick and imprisoned. The king identifies himself with the least of his brothers. Donahue argues the phrase primarily refers to vulnerable disciples or missionaries, drawing on Matthew’s language of receiving the emissaries. A broader reading draws on the list of needs and the assembly of the nations. The scene makes the acts of mercy matter in the verdict. Its scope and the identity of those receiving care remain disputed. [Donahue](https://theologicalstudies.net/wp-content/uploads/2022/08/47.1.1.pdf).
 
 [Matthew 19](https://ebible.org/engwebp/MAT19.htm) and [Mark 10](https://ebible.org/engwebp/MRK10.htm) connect a question about eternal life with commandments, relinquishing possessions and following Jesus. Both accounts also emphasize divine possibility where human possibility fails.
 
@@ -25,9 +25,9 @@ Does Jesus make salvation depend on conduct while Paul makes it depend on faith?
 
 ## Pauline evidence
 
-[Galatians 2](https://ebible.org/engwebp/GAL02.htm) and [Romans 3](https://ebible.org/engwebp/ROM03.htm) contrast justification with works of the Law. The meaning and scope of works of the Law, and the relation between faith in Christ and Christ's faithfulness, require further linguistic and historical research.
+[Galatians 2](https://ebible.org/engwebp/GAL02.htm) and [Romans 3](https://ebible.org/engwebp/ROM03.htm) contrast justification with works of the Law. Galatians 2:16 and Romans 3:22 contain the debated genitive construction commonly read as “faith in Christ” or “Christ’s faithfulness.” Both also explicitly refer to people believing. [Greek collation and readings](/research-reviews/salvation-and-atonement-critical-collation/).
 
-However, [Romans 2:6–16](https://ebible.org/engwebp/ROM02.htm) describes impartial judgment according to deeds, and [2 Corinthians 5:1–10](https://ebible.org/engwebp/2CO05.htm) describes accountability before Christ's judgment seat. [Galatians 5:6](https://ebible.org/engwebp/GAL05.htm) connects faith with love in action. These are essential counterexamples to the claim that Paul considers conduct irrelevant.
+However, [Romans 2:6–16](https://ebible.org/engwebp/ROM02.htm) describes impartial judgment according to deeds, and [2 Corinthians 5:1–10](https://ebible.org/engwebp/2CO05.htm) describes accountability before Christ's judgment seat. [Galatians 5:6](https://ebible.org/engwebp/GAL05.htm) connects faith with love in action. Romans 2:13 also uses the future of the same verb for justification used in 3:20. Du Toit reads the positive statements in Romans 2 through the demands of the pre-Christ era, while Gathercole reads the obedience of the Gentiles through the promises of the new covenant. The difference matters when explaining how the chapter relates to Paul’s gospel.
 
 ## Competing readings
 
@@ -40,11 +40,9 @@ However, [Romans 2:6–16](https://ebible.org/engwebp/ROM02.htm) describes impar
 
 Debates over religious affiliation, charitable conduct, conversion, and the salvation of non-Christians cannot be settled by isolating one verse. The texts differ in audience, genre, vocabulary and historical setting. No modern denominational doctrine is treated as the default interpretive framework.
 
-## Verification queue
+## Research status
 
-Review Greek justification and faith terminology, Matthew 25's referent debate, Romans 2 in its larger argument, and competing scholarly models of Pauline judgment. Add a source-level evidence matrix and obtain independent review.
-
-**Disposition:** apparent tension concerning the relationship of faith, conduct and salvation; substantial counterevidence prevents a simple works-versus-faith dichotomy. Primary-text draft only.
+The Greek comparison and evidence ledger document judgment according to deeds, justification apart from works of the Law, and competing readings of Matthew 25 and Romans 2. Apparent tension remains over the relationship between faith, deeds and the favorable verdict. Independent review, fuller access to abstract-only arguments, and a wider treatment of the scope of works of the Law remain open.
 
 
 ## Disputed-authorship contextual witnesses
