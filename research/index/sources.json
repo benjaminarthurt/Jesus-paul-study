@@ -1673,5 +1673,101 @@
     "url": "https://www.blueletterbible.org/lxx/lev/16/14/s_106014",
     "accessScope": "selected-excerpt",
     "note": "The displayed Greek identifies the hilastērion on the ark and uses the term for the object on which blood is sprinkled."
+  },
+  {
+    "id": "sblgnt-christology-collation",
+    "type": "primary-edition",
+    "author": "Michael W. Holmes, editor",
+    "title": "The Greek New Testament: SBL Edition and apparatus",
+    "publisher": "Society of Biblical Literature and Logos Bible Software",
+    "year": 2010,
+    "location": "Selected passages in Mark 12, Luke 9, John 1, 5, 10, 14, 17 and 20, Romans 1 and 14, 1 Corinthians 8 and 15, Philippians 2 and Colossians 1.",
+    "url": "https://github.com/LogosBible/SBLGNT/tree/d7f35adca9ec410e1d1499c63b4dd989d76c8d4d/data",
+    "accessScope": "selected-excerpt",
+    "note": "Checked Greek wording, speakers and selected printed-edition variants at John 1:18 and 14:14."
+  },
+  {
+    "id": "net-john1-18-variant",
+    "type": "primary-edition",
+    "author": "NET Bible translation committee",
+    "title": "New English Translation, John 1:1 and 1:18",
+    "publisher": "Biblical Studies Press, Classic NET Bible online",
+    "year": null,
+    "location": "Text-critical note at John 1:18.",
+    "url": "https://classic.net.bible.org/passage.php?passage=joh+1%3A1%2C18",
+    "accessScope": "selected-excerpt",
+    "note": "Reports the God reading with and without the article and witnesses to the Son reading. Manuscript readings are reported through the note."
+  },
+  {
+    "id": "harner-1973-john1-predicate",
+    "type": "peer-reviewed-article",
+    "author": "Philip B. Harner",
+    "title": "Qualitative Anarthrous Predicate Nouns: Mark 15:39 and John 1:1",
+    "publisher": "Journal of Biblical Literature 92(1), 75–87",
+    "year": 1973,
+    "location": "John 1:1 discussion and conclusion, pp. 84–87.",
+    "url": "https://areopage.net/blog/wp-content/uploads/2015/10/Harner_1973_QualitativeAnarthrousPN.pdf",
+    "accessScope": "selected-excerpt",
+    "note": "Argues that the predicate in John 1:1 primarily characterizes the Word, in a sentence which also distinguishes the Word’s relationship to God."
+  },
+  {
+    "id": "moser-2024-preexistence",
+    "type": "scholarly-overview",
+    "author": "David Moser",
+    "title": "Jesus’ Preexistence and Incarnation",
+    "publisher": "St Andrews Encyclopaedia of Theology, University of St Andrews",
+    "year": 2024,
+    "location": "Sections on Gospel and Pauline evidence, particularly the discussion of John, 1 Corinthians 8 and Philippians 2.",
+    "url": "https://www.saet.ac.uk/Christianity/JesusPreexistenceandIncarnation/2024-06-20",
+    "accessScope": "selected-excerpt",
+    "note": "Summarizes Bauckham’s reading of the Shema and compares early Christian and later doctrinal formulations."
+  },
+  {
+    "id": "gaston-perry-2017-shema",
+    "type": "peer-reviewed-article",
+    "author": "Thomas Gaston and Andrew Perry",
+    "title": "Christological Monotheism: 1 Cor 8.6 and the Shema",
+    "publisher": "Horizons in Biblical Theology, Brill",
+    "year": 2017,
+    "location": "Article abstract reproduced on ResearchGate.",
+    "url": "https://www.researchgate.net/publication/320545266_Christological_Monotheism_1_Cor_86_and_the_Shema",
+    "accessScope": "publisher-abstract-only",
+    "note": "Questions whether the readers would recognize a Shema expansion or take the title Lord here as representing the divine name."
+  },
+  {
+    "id": "wright-philippians2-harpagmos",
+    "type": "academic-book",
+    "author": "N. T. Wright",
+    "title": "The Climax of the Covenant: Christ and the Law in Pauline Theology",
+    "publisher": "T&T Clark",
+    "year": 1991,
+    "location": "Selected excerpts from the chapter on Philippians 2, especially the discussion of harpagmos and advantage.",
+    "url": "https://static1.squarespace.com/static/569543b4bfe87360795306d6/t/59b7dea23c91f1bb0de22e53/1505222385639/JesusisLordNTWright.pdf",
+    "accessScope": "selected-excerpt",
+    "note": "Develops the reading of equality with God as an advantage that Christ did not exploit."
+  },
+  {
+    "id": "dunn-christology-in-the-making",
+    "type": "academic-book",
+    "author": "James D. G. Dunn",
+    "title": "Christology in the Making: An Inquiry into the Origins of the Doctrine of the Incarnation",
+    "publisher": "Second edition",
+    "year": 1989,
+    "location": "Second-edition preface and discussion of Philippians 2 and Adam.",
+    "url": "https://usuaris.tinet.cat/fqi_ct04/dunn_christology.pdf",
+    "accessScope": "selected-excerpt",
+    "note": "Reads the passage through the Christ–Adam contrast and questions whether it requires personal preexistence."
+  },
+  {
+    "id": "lxx-isaiah45-philippians",
+    "type": "primary-edition",
+    "author": "Septuagint translators",
+    "title": "Septuagint, Isaiah 45",
+    "publisher": "New Testament Archive, displayed Greek Septuagint",
+    "year": null,
+    "location": "Isaiah 45:22–23.",
+    "url": "https://ntarchive.org/bible/lxx/isaiah/45/",
+    "accessScope": "selected-excerpt",
+    "note": "The Greek text supplies the bending-knee and every-tongue language compared with Philippians 2:10–11."
   }
 ]

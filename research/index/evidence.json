@@ -1206,16 +1206,21 @@
     "assessment": "interpretation-dependent",
     "status": "draft",
     "passageIds": [
+      "jn-01-01-18",
       "jn-05-19-30",
+      "jn-17-01-05",
       "1co-08-04-06",
       "php-02-01-11"
     ],
     "sourceIds": [
-      "web-protestant-66"
+      "web-protestant-66",
+      "sblgnt-christology-collation",
+      "harner-1973-john1-predicate",
+      "moser-2024-preexistence"
     ],
-    "observation": "John describes the Son's life-giving role; Paul links Christ with creation and exaltation.",
-    "alternateReading": "Divine identity, delegated agency and exaltation are competing interpretive frameworks.",
-    "limitation": "Later creedal terminology cannot be assumed to exhaust the original meanings."
+    "observation": "John’s prologue predicates theos of the Word and describes creation through him. In John 5 Jesus says the Son gives life and receives judgment. In 1 Corinthians 8 Paul describes all things as through Christ.",
+    "alternateReading": "The language can be read through a framework of divine identity or of God’s empowered agency. Each reading must account for both elevated authority and the relationship to the Father.",
+    "limitation": "A narratorial claim, a speech attributed to Jesus and Paul’s confession are distinct witnesses. The relationship between those claims is interpretive."
   },
   {
     "id": "identity-and-divinity-subjection",
@@ -1226,14 +1231,81 @@
     "status": "draft",
     "passageIds": [
       "jn-14-01-14",
+      "jn-17-01-05",
+      "jn-20-11-18",
       "1co-15-12-28"
     ],
     "sourceIds": [
-      "web-protestant-66"
+      "web-protestant-66",
+      "sblgnt-christology-collation"
     ],
-    "observation": "John describes access to the Father through Jesus; Paul describes the Son's ultimate subjection to God.",
-    "alternateReading": "Functional subordination and claims about divine nature need not be identical questions.",
-    "limitation": "The passages do not independently settle later metaphysical disputes."
+    "observation": "John’s Jesus speaks of the Father’s works in him and calls the Father the only true God. Paul explicitly excepts God from those subjected to Christ and describes the Son’s eventual subjection.",
+    "alternateReading": "One reading understands subjection as the completion of the Son’s delegated rule. Another sees it as signaling a continuing hierarchy.",
+    "limitation": "Paul places the subjection in the context of the defeat of death and the handing over of rule. The passage does not resolve claims about divine nature on its own."
+  },
+  {
+    "id": "identity-and-divinity-shema",
+    "comparisonId": "identity-and-divinity",
+    "title": "One God and one Lord in the idol-food dispute",
+    "kind": "source-comparison",
+    "assessment": "interpretation-dependent",
+    "status": "draft",
+    "passageIds": [
+      "mk-12-28-34",
+      "1co-08-04-06"
+    ],
+    "sourceIds": [
+      "web-protestant-66",
+      "sblgnt-christology-collation",
+      "moser-2024-preexistence",
+      "gaston-perry-2017-shema"
+    ],
+    "observation": "Mark’s Jesus recites Israel’s confession. Paul distinguishes one God, from whom all things come, and one Lord, through whom all things exist.",
+    "alternateReading": "The Pauline wording may reformulate the Shema to include Jesus in divine identity. Gaston and Perry dispute that reading and the implication of the title Lord.",
+    "limitation": "Paul gives no citation formula in this passage. The analysis of Gaston and Perry is limited to the article abstract."
+  },
+  {
+    "id": "identity-and-divinity-philippians",
+    "comparisonId": "identity-and-divinity",
+    "title": "Christ’s humility, exaltation and the Isaiah echo",
+    "kind": "source-comparison",
+    "assessment": "interpretation-dependent",
+    "status": "draft",
+    "passageIds": [
+      "php-02-01-11",
+      "jn-17-01-05"
+    ],
+    "sourceIds": [
+      "web-protestant-66",
+      "sblgnt-christology-collation",
+      "wright-philippians2-harpagmos",
+      "dunn-christology-in-the-making",
+      "lxx-isaiah45-philippians"
+    ],
+    "observation": "Philippians portrays Christ taking servant form and God exalting him. Its language of universal homage echoes Isaiah 45:23. In John 17 Jesus speaks of glory before the world existed.",
+    "alternateReading": "Wright reads Philippians through equality already possessed. Dunn foregrounds the reversal of Adam’s pattern and disputes the need to assume personal preexistence.",
+    "limitation": "The timing of John’s prior glory is explicit. The allusion in Philippians and the word harpagmos do not settle the original form of the passage or its authorship."
+  },
+  {
+    "id": "identity-and-divinity-john-prologue-variant",
+    "comparisonId": "identity-and-divinity",
+    "title": "The God and Son readings in John 1:18",
+    "kind": "text-critical",
+    "assessment": "interpretation-dependent",
+    "status": "draft",
+    "passageIds": [
+      "jn-01-01-18",
+      "jn-20-24-29"
+    ],
+    "sourceIds": [
+      "web-protestant-66",
+      "sblgnt-christology-collation",
+      "net-john1-18-variant",
+      "harner-1973-john1-predicate"
+    ],
+    "observation": "John 1:18 varies between the God and Son readings. John 1:1 predicates theos of the Word, and John 20:28 records Thomas addressing Jesus as Lord and God.",
+    "alternateReading": "The title in John 1:18 changes with the reading, while both readings identify the one who makes the Father known.",
+    "limitation": "The manuscript evidence comes through the NET note and edition apparatus. The narrator’s claims and Thomas’s confession are distinct literary voices."
   },
   {
     "id": "atonement-and-repentance-death",
