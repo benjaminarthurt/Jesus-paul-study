@@ -40,15 +40,6 @@ Paul frames the collection as willing and proportionate, yet also uses examples,
 - [2 Corinthians 8 (WEBP)](https://ebible.org/engwebp/2CO08.htm)
 - [2 Corinthians 9 (WEBP)](https://ebible.org/engwebp/2CO09.htm)
 - [Romans 15 (WEBP)](https://ebible.org/engwebp/ROM15.htm)
-- John M. G. Barclay, [“Rich Poverty: 2 Corinthians 8.1–15 and the Social Meaning of Poverty and Wealth”](https://doi.org/10.1017/S002868852200039X), *New Testament Studies* 69 (2023): 243–257. The existing bibliography marks the open-access article as consulted, but this review has **not independently rechecked the full article**.
-- L. L. Welborn, [“‘That There May Be Equality’: The Contexts and Consequences of a Pauline Ideal”](https://doi.org/10.1017/S0028688512000306), *New Testament Studies* 59 (2013): 73–90. The project currently records **publisher abstract only**; do not attribute unseen detailed arguments to it.
+- The [critical collation](/research-reviews/wealth-poverty-critical-collation/) checks the Greek of capacity, equality, and compulsion, and compares Barclay’s and Welborn’s arguments. It also links the appeal to regular collection in 1 Corinthians 16 and moral debt in Romans 15:26–27.
 
-## Required verification
-
-1. Check the Greek distinctions among willing, command, compulsion, eagerness, and equality, with context and critical-text citations.
-2. Consult at least two full-text scholarly treatments of Pauline collection rhetoric and ancient patronage/honor.
-3. Assess whether the 8:13–15 equality language supports an economic principle beyond this particular collection.
-4. Cross-reference the collection with 1 Corinthians 16:1–4 and Romans 15:25–28 without conflating letter dates or audiences.
-5. Record stable passage IDs, translation comparison, exact source pages, reviewer and date before any research-status promotion.
-
-**Disposition:** qualified reading; genuine voluntariness language coexists with persuasive social pressure. Not independently source-checked.
+**Disposition:** Willingness language coexists with persuasive social pressure. An independent review still needs to evaluate the historical model of gift exchange and the scope of the equality principle.

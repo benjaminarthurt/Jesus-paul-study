@@ -39,15 +39,6 @@ Is the widow's gift praised as exemplary devotion, exposed as evidence of exploi
 - [Luke 21 (WEBP)](https://ebible.org/engwebp/LUK21.htm)
 - [2 Corinthians 8 (WEBP)](https://ebible.org/engwebp/2CO08.htm)
 - [2 Corinthians 9 (WEBP)](https://ebible.org/engwebp/2CO09.htm)
-- Adam Kubiś, [widow's offering article (2015)](https://doi.org/10.31743/ba.535): the project's existing record relies on an accessible abstract, **not** independently checked full text.
-- The existing [wealth-and-generosity comparison](/comparisons/wealth-and-generosity/) discusses an additional scholarly critique; source access must be checked at claim level before relying on details.
+- The [critical collation](/research-reviews/wealth-poverty-critical-collation/) records the Greek differences and evaluates Wright, Kubiś, and Otten with page citations. It supersedes the earlier abstract-only discussion of Kubiś and Otten.
 
-## Verification still required
-
-1. Check the exact Greek wording and variants in both Gospels, including terms describing poverty, livelihood and giving.
-2. Inspect contrasting full-text specialist treatments of exemplary-giving and exploitation-critical interpretations; cite exact pages.
-3. Compare the Markan and Lukan sequence verse by verse, documenting differences.
-4. Record how at least two named translations render the widow's remaining resources.
-5. Link stable passage IDs and secure independent reviewer/date before changing draft status.
-
-**Disposition:** unresolved competing interpretations; not independently source-checked.
+**Disposition:** Competing interpretations remain open. A second reviewer should check the Greek wording, narrative links, and scope of claims about the widow’s situation.
