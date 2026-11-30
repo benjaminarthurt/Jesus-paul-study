@@ -1097,14 +1097,16 @@
     "status": "draft",
     "passageIds": [
       "mk-13-28-37",
+      "mt-24-32-44",
       "1th-05-01-11"
     ],
     "sourceIds": [
-      "web-protestant-66"
+      "web-protestant-66",
+      "sblgnt-expectation-endurance"
     ],
-    "observation": "Mark warns that the hour is unknown; Paul depicts the day of the Lord arriving unexpectedly.",
-    "alternateReading": "The warnings may concern different audiences or stages of eschatological events.",
-    "limitation": "Shared vigilance does not resolve the chronology of the expected events."
+    "observation": "Mark and Matthew state that the day and hour are unknown. Matthew and 1 Thessalonians compare the arrival to that of a thief and call people to readiness.",
+    "alternateReading": "The images can reflect related teaching or a shared stock of imagery. The similarity does not require a common chronology.",
+    "limitation": "The Matthew 24:36 variant changes whether the Son is named. The warning about timing remains in both edition readings."
   },
   {
     "id": "end-times-expectations-imminence",
@@ -1114,15 +1116,22 @@
     "assessment": "interpretation-dependent",
     "status": "draft",
     "passageIds": [
+      "mk-13-24-27",
+      "mk-13-28-37",
       "mt-24-32-44",
+      "lk-21-29-36",
       "1th-04-13-18"
     ],
     "sourceIds": [
-      "web-protestant-66"
+      "web-protestant-66",
+      "sblgnt-expectation-endurance",
+      "hatina-1996-mark13",
+      "nelson-1995-matthew24",
+      "gathercole-1thess4-imminence"
     ],
-    "observation": "Matthew includes a generation saying; Paul uses first-person plural language for living believers at the coming.",
-    "alternateReading": "The generation referent and Paul's rhetorical identification with living believers are disputed.",
-    "limitation": "Neither wording alone establishes an unconditional date prediction."
+    "observation": "The three Synoptic accounts retain the generation saying. Paul uses the first person plural while describing the living who remain at the coming.",
+    "alternateReading": "Hatina reads Mark’s imagery as temple judgment. Nelson reads Matthew’s generation as a kind of unbelieving people. Gathercole compares readings of who remains in Paul.",
+    "limitation": "The Gospel scope of all these things and the restrictive force of Paul’s participle are separate issues. Each limits chronological conclusions."
   },
   {
     "id": "sexual-ethics-conduct",
@@ -1171,14 +1180,19 @@
     "passageIds": [
       "mt-05-01-12",
       "mk-13-09-13",
-      "ro-08-18-39"
+      "ro-08-05-17",
+      "ro-08-18-39",
+      "php-01-27-30"
     ],
     "sourceIds": [
-      "web-protestant-66"
+      "web-protestant-66",
+      "sblgnt-expectation-endurance",
+      "klinker-2022-paul-suffering",
+      "klinker-2026-matthew-persecution"
     ],
-    "observation": "Jesus blesses persecuted followers and urges perseverance; Paul contrasts suffering with future glory.",
-    "alternateReading": "Paul develops a wider account of suffering than persecution alone.",
-    "limitation": "The texts do not imply that all preventable suffering should be accepted."
+    "observation": "Matthew blesses those persecuted for righteousness or Jesus. Philippians describes suffering for Christ as granted, and Romans compares present suffering with future glory.",
+    "alternateReading": "Klinker-De Klerck distinguishes honor in suffering for Christ in Philippians from the broader burden of mortality in Romans.",
+    "limitation": "The texts identify different causes and circumstances of suffering. The descriptions give no uniform verdict on every hardship."
   },
   {
     "id": "suffering-and-persecution-retaliation",
@@ -1189,14 +1203,16 @@
     "status": "draft",
     "passageIds": [
       "mt-10-16-25",
+      "lk-06-27-36",
       "ro-12-14-21"
     ],
     "sourceIds": [
-      "web-protestant-66"
+      "web-protestant-66",
+      "sblgnt-expectation-endurance"
     ],
-    "observation": "Matthew anticipates hostility toward disciples; Paul calls for blessing persecutors and rejecting revenge.",
-    "alternateReading": "Matthew's mission instructions and Paul's community ethics address different situations.",
-    "limitation": "The selected passages do not provide exhaustive guidance for self-protection."
+    "observation": "Luke calls for blessing those who curse, and Paul calls for blessing persecutors. Matthew 10:23 directs the envoys to flee when persecuted.",
+    "alternateReading": "The mission instruction and the direction to avoid retaliation address different actions that can coexist.",
+    "limitation": "The shared injunction concerns how followers respond to hostility. The passages do not give an exhaustive account of self-protection."
   },
   {
     "id": "identity-and-divinity-divine-role",
@@ -1742,15 +1758,20 @@
     "kind": "textual-observation",
     "assessment": "agreement",
     "title": "Jesus directs attention to divine care",
-    "observation": "Jesus directs attention to divine care; Paul encourages prayer rather than anxiety.",
-    "alternateReading": "Paul's promise of peace does not necessarily imply resolution of material hardship.",
-    "limitation": "Neither text should be treated as a clinical treatment protocol for anxiety.",
+    "observation": "Luke and Philippians use the same verb for worry or concern. Luke connects trust to kingdom priorities and giving. Paul calls for prayer and thanksgiving.",
+    "alternateReading": "Paul commends Timothy’s concern with the same verb and uses a related noun for his own care for the churches.",
+    "limitation": "The passages address material concerns and communal life. Applying them to clinical conditions requires separate evidence.",
     "passageIds": [
       "lk-12-22-34",
-      "php-04-04-07"
+      "mt-06-25-34",
+      "php-04-04-07",
+      "php-02-19-30",
+      "2co-11-16-33"
     ],
     "sourceIds": [
-      "web-protestant-66"
+      "web-protestant-66",
+      "sblgnt-expectation-endurance",
+      "geminn-2026-luke-anxiety"
     ]
   },
   {
@@ -1760,15 +1781,17 @@
     "kind": "textual-observation",
     "assessment": "interpretation-dependent",
     "title": "Luke emphasizes divine care and kingdom priorities",
-    "observation": "Luke emphasizes divine care and kingdom priorities; Romans places suffering within future hope.",
-    "alternateReading": "Different emphases may reflect distinct audiences and theological arguments rather than contradiction.",
-    "limitation": "The relationship between present provision and future restoration needs further analysis.",
+    "observation": "Luke speaks of divine provision and giving. Romans describes creation and believers groaning, the Spirit helping in weakness, and hope for what is unseen.",
+    "alternateReading": "Present provision and future liberation express different aspects of trust. Moo proposes Isaiah as a source for Paul’s creation imagery.",
+    "limitation": "Paul includes persecution and famine among the hardships that cannot sever divine love. The passage gives no promise of immediate relief.",
     "passageIds": [
       "lk-12-22-34",
       "ro-08-18-39"
     ],
     "sourceIds": [
-      "web-protestant-66"
+      "web-protestant-66",
+      "sblgnt-expectation-endurance",
+      "moo-2008-romans8-creation"
     ]
   },
   {
