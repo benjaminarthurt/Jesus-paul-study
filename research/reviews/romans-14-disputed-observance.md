@@ -27,3 +27,7 @@ Paul's acceptance of divergent practices may extend Jesus' concern for human wel
 ## Verification queue
 
 Collate Greek and translations of Romans 14:5–6, Luke 6 and 13, and Galatians 4:10–11; obtain full scholarship on Luke's Sabbath controversies and the identity of the Roman observances. Compare 1 Corinthians 8–10 without assuming identical disputes. Keep draft status and retain the extension classification provisionally.
+
+## Follow-up collation, December 6, 2026
+
+Selected Greek wording and source arguments from the verification queue are checked in the [follow-up review](/research-reviews/discernment-speech-and-judgment-collation/). The historical and independent-review questions remain open.
