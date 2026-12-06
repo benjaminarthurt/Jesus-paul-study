@@ -2033,5 +2033,101 @@
     "accessScope": "publisher-abstract-only",
     "location": "Publisher abstract consulted for the December 6 comparison.",
     "note": "Distinguishes the nonexercise of a right to support from the claim that the Corinthians made an offer Paul rejected."
+  },
+  {
+    "id": "sblgnt-discernment-speech-judgment",
+    "type": "primary-edition",
+    "author": "Michael W. Holmes, editor",
+    "title": "SBL Greek New Testament",
+    "publisher": "Society of Biblical Literature and Logos Bible Software",
+    "year": 2010,
+    "url": "https://github.com/LogosBible/SBLGNT/tree/d7f35adca9ec410e1d1499c63b4dd989d76c8d4d/data",
+    "accessScope": "selected-excerpt",
+    "location": "Selected verses in Matthew 5, 7 and 23, Luke 6, 13 and 18, Romans 2, 12 and 14–15, 1 Corinthians 8 and 10, 2 Corinthians 13 and Galatians 4–5. Edition notes at Matthew 5:22, Luke 6:1 and Romans 14:6.",
+    "note": "The SBL Greek text and the comparisons of printed editions are drawn from the pinned release."
+  },
+  {
+    "id": "net-matthew-5-22-anger",
+    "type": "primary-edition",
+    "author": "Biblical Studies Press",
+    "title": "New English Translation, Matthew 5:22",
+    "publisher": "Biblical Studies Press",
+    "year": null,
+    "url": "https://www.biblegateway.com/passage/?search=Matt.5.22&version=NET",
+    "accessScope": "selected-excerpt",
+    "location": "First textual note at Matthew 5:22.",
+    "note": "Describes manuscript support for inclusion and omission of the qualification."
+  },
+  {
+    "id": "oliver-2013-torah-praxis",
+    "type": "academic-book",
+    "author": "Isaac Wilk Oliver",
+    "title": "Torah Praxis after 70 C.E.: Reading Matthew and Luke-Acts as Jewish Texts",
+    "publisher": "Mohr Siebeck",
+    "year": 2013,
+    "url": "https://doi.org/10.1628/978-3-16-152840-8",
+    "accessScope": "publisher-abstract-only",
+    "location": "Publisher summary of the monograph. The review separately links to selected passages of the 2012 dissertation.",
+    "note": "Reads Lukan Sabbath healing as compatible with ongoing Jewish Sabbath observance."
+  },
+  {
+    "id": "spitaler-2009-romans-households",
+    "type": "peer-reviewed-article",
+    "author": "Peter Spitaler",
+    "title": "Household Disputes in Rome (Romans 14:1–15:13)",
+    "publisher": "Revue Biblique 116(1), 44–69",
+    "year": 2009,
+    "url": "https://doi.org/10.2143/RBI.116.1.3206455",
+    "accessScope": "publisher-abstract-only",
+    "location": "Publisher abstract.",
+    "note": "Argues for a dispute rather than doubt reading of Romans 14:23 and locates that dispute in household gatherings."
+  },
+  {
+    "id": "case-2024-loves-limits",
+    "type": "peer-reviewed-article",
+    "author": "Brendan Case",
+    "title": "Love’s Limits in Paul of Tarsus and Seneca the Younger",
+    "publisher": "Religions 15(10), 1169",
+    "year": 2024,
+    "url": "https://doi.org/10.3390/rel15101169",
+    "accessScope": "selected-excerpt",
+    "location": "Section 5, verbal comparison of Romans 12:14, Matthew 5:44 and Luke 6:27–28.",
+    "note": "Argues for a probable echo of Jesus tradition in Romans 12:14."
+  },
+  {
+    "id": "klassen-1963-coals",
+    "type": "peer-reviewed-article",
+    "author": "William Klassen",
+    "title": "Coals of Fire: Sign of Repentance or Revenge?",
+    "publisher": "New Testament Studies 9(4), 337–350",
+    "year": 1963,
+    "url": "https://doi.org/10.1017/S0028688500002174",
+    "accessScope": "selected-excerpt",
+    "location": "Publisher extract opening the discussion of Romans 12:20.",
+    "note": "Documents an interpretive problem with the coals image alongside the instruction about treating enemies."
+  },
+  {
+    "id": "thorsteinsson-2003-romans-interlocutor",
+    "type": "academic-book",
+    "author": "Runar M. Thorsteinsson",
+    "title": "Paul’s Interlocutor in Romans 2: Function and Identity in the Context of Ancient Epistolography",
+    "publisher": "Almqvist & Wiksell, Coniectanea Biblica New Testament Series 40",
+    "year": 2003,
+    "url": "https://lup.lub.lu.se/search/publication/673262aa-a5cd-409a-ad2e-1504ae9d6900",
+    "accessScope": "selected-excerpt",
+    "location": "University repository abstract only.",
+    "note": "Argues for the same Gentile interlocutor in Romans 2:1–5 and 2:17–29."
+  },
+  {
+    "id": "young-2024-ethnic-ethics",
+    "type": "peer-reviewed-article",
+    "author": "Stephen L. Young",
+    "title": "Ethnic Ethics: Paul’s Eschatological Myth of Jewish Sin",
+    "publisher": "New Testament Studies 70(2), 235–248",
+    "year": 2024,
+    "url": "https://doi.org/10.1017/S0028688523000462",
+    "accessScope": "selected-excerpt",
+    "location": "Section 4 and notes on Romans 2:17–24.",
+    "note": "Understands the figure as a competing Jewish teacher of Gentiles and distinguishes the rhetorical depiction from a collective empirical description."
   }
 ]

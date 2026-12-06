@@ -15,3 +15,7 @@ Luke 6:37–42 and 18:9–14 criticize judgment without self-awareness. Romans 2
 
 ## Remaining work
 Read complete articles, obtain independent Lukan scholarship, verify Greek wording and distinguish rhetorical interlocutors from historical communities. Agreement is limited to the ethical pattern, not every theory of judgment.
+
+## Follow-up collation, December 6, 2026
+
+Selected Greek wording and source arguments from the verification queue are checked in the [follow-up review](/research-reviews/discernment-speech-and-judgment-collation/). The historical and independent-review questions remain open.

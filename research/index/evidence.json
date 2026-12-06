@@ -1615,16 +1615,21 @@
     "status": "draft",
     "kind": "textual-observation",
     "assessment": "agreement",
-    "title": "The Gospel illustration and Romans both challenge judgment that ignores one's own wrongdoing",
-    "observation": "The Gospel illustration and Romans both challenge judgment that ignores one's own wrongdoing.",
-    "alternateReading": "Romans may address a rhetorical interlocutor rather than a universal audience directly.",
-    "limitation": "The target and scope of judgment must be assessed in each literary context.",
+    "title": "Judging with one’s own wrongdoing in view",
+    "observation": "Luke and Matthew put self-correction before correcting another. Romans turns condemnation back on a judge who commits the same acts.",
+    "alternateReading": "Romans 2:1 can address the judging person broadly. Competing readings connect the addressee differently with the figure in verses 17–24.",
+    "limitation": "Romans 2:1 gives no ethnic identification. The rhetoric supplies no empirical account of the conduct of a whole historical community.",
     "passageIds": [
       "lk-06-37-42",
-      "ro-02-01-05"
+      "mt-07-01-06",
+      "ro-02-01-05",
+      "ro-02-17-29"
     ],
     "sourceIds": [
-      "web-protestant-66"
+      "web-protestant-66",
+      "sblgnt-discernment-speech-judgment",
+      "thorsteinsson-2003-romans-interlocutor",
+      "young-2024-ethnic-ethics"
     ]
   },
   {
@@ -1633,16 +1638,17 @@
     "status": "draft",
     "kind": "textual-observation",
     "assessment": "agreement",
-    "title": "Luke contrasts self-righteousness with humility",
-    "observation": "Luke contrasts self-righteousness with humility; Paul urges the Corinthians to examine themselves.",
-    "alternateReading": "Paul's test concerns faith and apostolic controversy rather than precisely the same moral failure.",
-    "limitation": "The common emphasis on self-assessment does not erase differing purposes.",
+    "title": "Self-righteousness and the demand for proof",
+    "observation": "Luke sets two prayers against each other. In 2 Corinthians, Paul redirects the community’s demand for proof from himself to them.",
+    "alternateReading": "The call to test oneself can be read as a response to an apostolic challenge with its own purpose.",
+    "limitation": "Luke’s parable and Paul’s letter address the religious standing of their hearers in different disputes.",
     "passageIds": [
       "lk-18-09-14",
       "2co-13-01-14"
     ],
     "sourceIds": [
-      "web-protestant-66"
+      "web-protestant-66",
+      "sblgnt-discernment-speech-judgment"
     ]
   },
   {
@@ -1651,16 +1657,19 @@
     "status": "draft",
     "kind": "textual-observation",
     "assessment": "interpretation-dependent",
-    "title": "Jesus challenges a Sabbath accusation",
-    "observation": "Jesus challenges a Sabbath accusation; Romans permits differing convictions about days and foods.",
-    "alternateReading": "Paul may address practices distinct from the Sabbath controversy in Luke.",
-    "limitation": "The identity of the disputed days and the role of Torah require further study.",
+    "title": "Sabbath disputes and differing valuations of days",
+    "observation": "Luke describes a Sabbath controversy, Romans recognizes differing valuations of days, and Galatians treats a pattern of calendrical observances as alarming.",
+    "alternateReading": "The Roman days may reflect Jewish observance, but Paul supplies no names and Galatians does not describe the same setting.",
+    "limitation": "The evidence does not identify the days or establish whether Paul allowed nonobservance of the weekly Sabbath in Rome.",
     "passageIds": [
       "lk-06-01-05",
-      "ro-14-01-12"
+      "ro-14-01-12",
+      "ga-04-01-11"
     ],
     "sourceIds": [
-      "web-protestant-66"
+      "web-protestant-66",
+      "sblgnt-discernment-speech-judgment",
+      "oliver-2013-torah-praxis"
     ]
   },
   {
@@ -1669,17 +1678,20 @@
     "status": "draft",
     "kind": "textual-observation",
     "assessment": "agreement",
-    "title": "Jesus prioritizes release from suffering",
-    "observation": "Jesus prioritizes release from suffering; Paul urges restraint where liberty could harm another.",
-    "alternateReading": "Paul's conscience argument is not identical to Jesus' defense of Sabbath healing.",
-    "limitation": "The kinds of harm and the religious obligations involved differ.",
+    "title": "Release from harm and restraint for another’s sake",
+    "observation": "Jesus argues that a woman ought to be released on the Sabbath. Romans and 1 Corinthians call on readers to avoid becoming a stumbling block.",
+    "alternateReading": "Spitaler reads Romans 14:23 in terms of interpersonal dispute. A common reading understands the eater to doubt the practice.",
+    "limitation": "First Corinthians 8 names conscience in an idol-food dispute. Romans 14 refers to faith and conviction in a dispute over foods and days.",
     "passageIds": [
       "lk-13-10-17",
       "ro-14-13-23",
+      "ro-15-01-13",
       "1co-08-01-13"
     ],
     "sourceIds": [
-      "web-protestant-66"
+      "web-protestant-66",
+      "sblgnt-discernment-speech-judgment",
+      "spitaler-2009-romans-households"
     ]
   },
   {
@@ -1814,17 +1826,22 @@
     "status": "draft",
     "kind": "textual-observation",
     "assessment": "agreement",
-    "title": "Jesus challenges insulting anger",
-    "observation": "Jesus challenges insulting anger; Paul warns against mutual destruction and urges blessing opponents.",
-    "alternateReading": "Correction and strong criticism may be distinguished from hostile retaliation.",
-    "limitation": "The exact boundaries of permissible rebuke require attention to context.",
+    "title": "Contempt, blessing, and polemical speech",
+    "observation": "Matthew connects anger and contempt with judgment and urges reconciliation. Luke calls for blessing those who curse, and Romans commands blessing of persecutors.",
+    "alternateReading": "Case reads Romans 12:14 as an echo of Jesus tradition. The verbal parallel does not identify a written source.",
+    "limitation": "The Matthew 5:22 variant affects the scope of the anger warning. Strong rebuke in Matthew 23 and Galatians 5 keeps the limits of the comparison open.",
     "passageIds": [
       "mt-05-21-48",
-      "ga-05-15-15",
-      "ro-12-14-21"
+      "lk-06-27-36",
+      "ro-12-14-21",
+      "mt-23-13-36",
+      "ga-05-07-12"
     ],
     "sourceIds": [
-      "web-protestant-66"
+      "web-protestant-66",
+      "sblgnt-discernment-speech-judgment",
+      "net-matthew-5-22-anger",
+      "case-2024-loves-limits"
     ]
   },
   {
@@ -1833,16 +1850,18 @@
     "status": "draft",
     "kind": "textual-observation",
     "assessment": "agreement",
-    "title": "Luke relates speech to the heart",
-    "observation": "Luke relates speech to the heart; Galatians contrasts destructive conduct with the Spirit's fruit.",
-    "alternateReading": "The Gospel image and Paul's account of spiritual agency are not identical explanations.",
-    "limitation": "The parallel concerns ethical disposition, not a complete shared psychology.",
+    "title": "Speech, the heart, and communal provocation",
+    "observation": "Luke treats speech as expressing what fills the heart. Galatians warns against mutual destruction and provocation and names gentleness and self-control as fruit of the Spirit.",
+    "alternateReading": "Luke’s image concerns what comes from a person. Paul gives the Spirit a role in how a community conducts itself.",
+    "limitation": "The shared ethical concern supports comparison without establishing the same account of moral agency.",
     "passageIds": [
       "lk-06-43-45",
+      "ga-05-15-15",
       "ga-05-16-26"
     ],
     "sourceIds": [
-      "web-protestant-66"
+      "web-protestant-66",
+      "sblgnt-discernment-speech-judgment"
     ]
   },
   {

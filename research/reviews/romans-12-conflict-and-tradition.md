@@ -16,3 +16,7 @@ Retain draft agreement between the Gospel warnings about harmful speech and Paul
 
 ## Remaining work
 Verify full metadata and articles, Greek verbal parallels, Jewish scriptural antecedents and Gospel scholarship. Similarity does not establish direct borrowing from written Gospels. Distinguish nonretaliation from silence about misconduct.
+
+## Follow-up collation, December 6, 2026
+
+Selected Greek wording and source arguments from the verification queue are checked in the [follow-up review](/research-reviews/discernment-speech-and-judgment-collation/). The historical and independent-review questions remain open.
