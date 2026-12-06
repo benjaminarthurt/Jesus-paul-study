@@ -1949,5 +1949,89 @@
     "url": "https://www.mohrsiebeck.com/en/book/food-offered-to-idols-in-roman-corinth-9783161574801/",
     "accessScope": "publisher-abstract-only",
     "note": "Identifies temple dining as Paul’s main concern and differentiates markets and private invitations."
+  },
+  {
+    "id": "sblgnt-service-status-support",
+    "type": "primary-edition",
+    "author": "Michael W. Holmes, editor",
+    "title": "SBL Greek New Testament",
+    "publisher": "Society of Biblical Literature and Logos Bible Software",
+    "year": 2010,
+    "url": "https://github.com/LogosBible/SBLGNT/tree/d7f35adca9ec410e1d1499c63b4dd989d76c8d4d/data/sblgnt/text",
+    "accessScope": "selected-excerpt",
+    "location": "Selected verses in Matthew 10 and 23, Mark 9–10, Luke 9–10, 12, 14 and 22, John 13, Romans 12, 1 Corinthians 1, 5 and 9, 2 Corinthians 1 and 11, Philippians 2 and 4, 1 Thessalonians 2, 4 and 5, and Philemon.",
+    "note": "Greek text consulted in the pinned LogosBible edition."
+  },
+  {
+    "id": "smit-2018-mark-service",
+    "type": "peer-reviewed-article",
+    "author": "Peter-Ben Smit",
+    "title": "Servant Leadership Revisited: διακονία, Masculinity and Martyrdom in Mark 10:42–45",
+    "publisher": "Ecclesiology 14(3), 284–305",
+    "year": 2018,
+    "url": "https://doi.org/10.1163/17455316-01403004",
+    "accessScope": "selected-excerpt",
+    "location": "Abstract and selected concluding discussion, pp. 303–305.",
+    "note": "Reads the pattern of service and self-offering in relation to ancient ideals of masculinity and leadership."
+  },
+  {
+    "id": "elliott-2011-philemon-power",
+    "type": "peer-reviewed-article",
+    "author": "Scott S. Elliott",
+    "title": "“Thanks, but no Thanks”: Tact, Persuasion, and the Negotiation of Power in Paul’s Letter to Philemon",
+    "publisher": "New Testament Studies 57(1), 51–64",
+    "year": 2011,
+    "url": "https://doi.org/10.1017/S0028688510000238",
+    "accessScope": "publisher-abstract-only",
+    "location": "Publisher abstract.",
+    "note": "Treats tact as a technique for exerting pressure within a negotiation over patronage and power."
+  },
+  {
+    "id": "solevag-kartzow-2023-luke-meal",
+    "type": "peer-reviewed-article",
+    "author": "Anna Rebecca Solevåg and Marianne Bjelland Kartzow",
+    "title": "The Ideal Meal: Masculinity and Disability among Host and Guests in Luke",
+    "publisher": "Biblical Theology Bulletin 53(4), 272–282",
+    "year": 2023,
+    "url": "https://doi.org/10.1177/01461079231210850",
+    "accessScope": "selected-excerpt",
+    "location": "Abstract and conclusion on Luke 14:12–14.",
+    "note": "Analyzes the guest lists in relation to hospitality, disability and social networks of reciprocity."
+  },
+  {
+    "id": "martin-nash-2015-philippians-hymnos",
+    "type": "peer-reviewed-article",
+    "author": "Michael Wade Martin and Bryan A. Nash",
+    "title": "Philippians 2:6–11 as Subversive Hymnos: A Study in the Light of Ancient Rhetorical Theory",
+    "publisher": "The Journal of Theological Studies 66(1), 90–138",
+    "year": 2015,
+    "url": "https://doi.org/10.1093/jts/flv010",
+    "accessScope": "publisher-abstract-only",
+    "location": "Publisher abstract.",
+    "note": "Argues that the passage uses hymnic conventions to reverse expectations of honor and shame."
+  },
+  {
+    "id": "lohr-2007-paul-tentmaking",
+    "type": "peer-reviewed-article",
+    "author": "Joel N. Lohr",
+    "title": "He Identified with the Lowly and Became a Slave to All: Paul’s Tentmaking as a Strategy for Mission",
+    "publisher": "Currents in Theology and Mission 34(3), 179–187",
+    "year": 2007,
+    "url": "https://scholarlycommons.pacific.edu/ed-facarticles/24/",
+    "accessScope": "selected-excerpt",
+    "location": "Repository abstract only.",
+    "note": "Reads Paul’s labor as identification with the lowly and argues that financial independence reduced obligations to patrons."
+  },
+  {
+    "id": "schellenberg-2018-corinthian-support",
+    "type": "peer-reviewed-article",
+    "author": "Ryan S. Schellenberg",
+    "title": "Did Paul Refuse an Offer of Support from the Corinthians?",
+    "publisher": "Journal for the Study of the New Testament 40(3), 312–336",
+    "year": 2018,
+    "url": "https://doi.org/10.1177/0142064X17753331",
+    "accessScope": "publisher-abstract-only",
+    "location": "Publisher abstract consulted for the December 6 comparison.",
+    "note": "Distinguishes the nonexercise of a right to support from the claim that the Corinthians made an offer Paul rejected."
   }
 ]

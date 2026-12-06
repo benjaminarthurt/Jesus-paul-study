@@ -17,3 +17,7 @@ Martin and Nash argue that the passage employs ancient hymnic conventions while 
 ## Limitations
 
 Distinguish voluntary relinquishment of privilege from imposed humiliation. Neither passage settles institutional hierarchy or requires tolerating abuse. Full articles, independent Lukan scholarship, Greek collation and the relationship between humility and exaltation remain to be examined. Draft only.
+
+## Follow-up collation, December 6, 2026
+
+The comparison of Luke 14 and Philippians 2 now includes the host's responsibility in Luke 14:12–14 and the shift from Christ's self-humbling to God's act of exaltation in Philippians 2:8–9. It also records selected Lukan scholarship on hospitality and reciprocity. [Service, social status, and mission support](/research-reviews/service-status-and-support-collation/)
