@@ -919,11 +919,37 @@
       "ga-02-01-10"
     ],
     "sourceIds": [
-      "web-protestant-66"
+      "web-protestant-66",
+      "sblgnt-mission-and-belonging",
+      "sim-2002-matthew-paul",
+      "nabre-matthew28-nations"
     ],
-    "observation": "Matthew narrates an Israel-focused initial mission and a later universal commission; Paul describes Gentile mission recognition.",
-    "alternateReading": "The universal commission may reflect later movement development rather than independently confirm historical sequence.",
-    "limitation": "Literary chronology is distinct from historical chronology."
+    "observation": "Matthew’s first commission confines the Twelve to Israel. The risen Jesus sends the eleven to disciple all nations. Paul gives an account of recognition for a Gentile mission already under way.",
+    "alternateReading": "Matthew’s final commission can reflect historical development. Sim argues that it also gives a Torah-observant alternative to Paul’s Gentile mission.",
+    "limitation": "Matthew’s commission contains no explicit circumcision requirement, and Paul does not cite the commission as his warrant."
+  },
+  {
+    "id": "mission-and-gentile-inclusion-israel-priority",
+    "comparisonId": "mission-and-gentile-inclusion",
+    "title": "Israel’s priority and help across boundaries",
+    "kind": "source-comparison",
+    "assessment": "interpretation-dependent",
+    "status": "draft",
+    "passageIds": [
+      "mk-07-24-30",
+      "mt-15-21-28",
+      "ro-11-01-24",
+      "ro-11-25-36"
+    ],
+    "sourceIds": [
+      "web-protestant-66",
+      "sblgnt-mission-and-belonging",
+      "vine-2020-canaanite",
+      "fredriksen-2010-nations"
+    ],
+    "observation": "Mark says to feed the children first. Matthew names Israel’s lost sheep. Both accounts end with aid to the daughter. Paul warns grafted Gentiles against boasting.",
+    "alternateReading": "The Gospel encounters permit aid within an Israel-focused ministry, and Romans depicts Gentile inclusion alongside Israel’s continuing claim.",
+    "limitation": "A specific act of aid cannot establish universal mission instructions. Romans 11 leaves disputed questions about all Israel and its timing."
   },
   {
     "id": "prayer-and-religious-practice-motivation",
@@ -1422,14 +1448,18 @@
     "passageIds": [
       "lk-09-49-50",
       "mt-28-16-20",
-      "ga-03-26-29"
+      "jn-04-07-42",
+      "ga-03-26-29",
+      "1th-01-02-10"
     ],
     "sourceIds": [
-      "web-protestant-66"
+      "web-protestant-66",
+      "sblgnt-mission-and-belonging",
+      "fredriksen-2010-nations"
     ],
-    "observation": "Luke discourages excluding an outsider acting in Jesus' name; Matthew and Paul extend participation across nations or ethnic groups.",
-    "alternateReading": "Ethnic inclusion and recognition of outsiders do not necessarily imply religious pluralism.",
-    "limitation": "The outsider's action in Jesus' name limits the scope of the example."
+    "observation": "Matthew extends the mission across nations, Samaritan townspeople confess Jesus in John, and Paul depicts ethnic inclusion in Christ alongside turning from idols.",
+    "alternateReading": "Fredriksen explains Gentile inclusion as compatible with exclusive worship of Israel’s God and ongoing ethnic distinction.",
+    "limitation": "Luke’s exorcist already acts in Jesus’ name. The texts give different grounds and settings for participation."
   },
   {
     "id": "religious-exclusivity-christ-centered",
@@ -1440,14 +1470,17 @@
     "status": "draft",
     "passageIds": [
       "jn-14-01-14",
+      "jn-10-11-21",
       "ro-03-28-31"
     ],
     "sourceIds": [
-      "web-protestant-66"
+      "web-protestant-66",
+      "sblgnt-mission-and-belonging",
+      "wallis-2021-john14"
     ],
-    "observation": "John presents Jesus as the way to the Father; Romans frames justification through faith in its Christ-centered argument.",
-    "alternateReading": "The texts address different questions about access and justification.",
-    "limitation": "Neither selected passage alone settles the fate of all non-Christians."
+    "observation": "John’s Jesus names himself as the way to the Father, and speaks elsewhere of gathering other sheep. Romans frames justification for Jew and Gentile in an argument about faith.",
+    "alternateReading": "Wallis reads mediation through the incarnate Logos as potentially broader than recognition of the historical Jesus.",
+    "limitation": "John 14 does not specify the fate of all people who never heard the proclamation. Romans addresses a distinct question about justification."
   },
   {
     "id": "spiritual-gifts-and-miracles-distributed",
@@ -1645,15 +1678,16 @@
     "kind": "textual-observation",
     "assessment": "interpretation-dependent",
     "title": "The Samaritan illustration challenges restrictive neighbor categories",
-    "observation": "The Samaritan illustration challenges restrictive neighbor categories; Paul limits internal discipline to insiders.",
-    "alternateReading": "A distinction in disciplinary jurisdiction can coexist with concern for outsiders.",
-    "limitation": "Neither text alone determines all membership or exclusion practices.",
+    "observation": "The Samaritan helps a traveler of unspecified affiliation. Paul distinguishes ordinary contact with outsiders from judging people who claim membership.",
+    "alternateReading": "The Samaritan story and the Corinthian disciplinary case concern different obligations and relationships.",
+    "limitation": "Neither passage addresses whether a disciplined member should receive emergency aid.",
     "passageIds": [
       "lk-10-25-37",
       "1co-05-01-13"
     ],
     "sourceIds": [
-      "web-protestant-66"
+      "web-protestant-66",
+      "sblgnt-mission-and-belonging"
     ]
   },
   {
@@ -1663,16 +1697,40 @@
     "kind": "textual-observation",
     "assessment": "agreement",
     "title": "Jesus rejects stopping an outsider acting in his name",
-    "observation": "Jesus rejects stopping an outsider acting in his name; Paul urges appropriate conduct toward outsiders.",
-    "alternateReading": "The outsider categories are not identical: one concerns an exorcist, the other broader social relations.",
-    "limitation": "These passages do not establish unrestricted acceptance of every external practice.",
+    "observation": "Jesus forbids stopping someone who acts in his name. Luke’s other saying addresses allegiance in a dispute about the source of Jesus’ exorcisms. Paul addresses how believers conduct themselves toward outsiders.",
+    "alternateReading": "The Gospel sayings distinguish affiliation with the traveling disciples from alignment with Jesus himself.",
+    "limitation": "The pronoun readings differ in Mark and Luke across editions. The basic instruction to allow the exorcist to continue remains.",
     "passageIds": [
+      "mk-09-38-41",
       "lk-09-49-50",
+      "lk-11-14-23",
       "1th-04-09-12"
     ],
     "sourceIds": [
-      "web-protestant-66"
+      "web-protestant-66",
+      "sblgnt-mission-and-belonging"
     ]
+  },
+  {
+    "id": "outsiders-and-community-boundaries-meal-settings",
+    "comparisonId": "outsiders-and-community-boundaries",
+    "title": "Ordinary meals, ritual meals and discipline",
+    "kind": "source-comparison",
+    "assessment": "interpretation-dependent",
+    "status": "draft",
+    "passageIds": [
+      "1co-05-01-13",
+      "1co-10-14-33",
+      "ga-02-11-21"
+    ],
+    "sourceIds": [
+      "web-protestant-66",
+      "sblgnt-mission-and-belonging",
+      "fotopoulos-2003-corinth-food"
+    ],
+    "observation": "Paul permits an ordinary invitation from an unbeliever, prohibits participation in rival worship and rejects Cephas’s withdrawal from Gentile believers.",
+    "alternateReading": "Fotopoulos identifies temple dining as the primary setting of the idol-food argument. The provisions for private meals turn on different circumstances.",
+    "limitation": "The exact reach of the disciplinary meal restriction in chapter 5 remains open. Fotopoulos was consulted through the publisher summary."
   },
   {
     "id": "work-and-material-support-mission-support",
