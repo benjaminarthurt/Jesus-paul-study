@@ -2129,5 +2129,113 @@
     "accessScope": "selected-excerpt",
     "location": "Section 4 and notes on Romans 2:17–24.",
     "note": "Understands the figure as a competing Jewish teacher of Gentiles and distinguishes the rhetorical depiction from a collective empirical description."
+  },
+  {
+    "id": "sblgnt-gifts-healing-signs",
+    "type": "primary-edition",
+    "author": "Michael W. Holmes, editor",
+    "title": "SBL Greek New Testament",
+    "publisher": "Society of Biblical Literature and Logos Bible Software",
+    "year": 2010,
+    "url": "https://github.com/LogosBible/SBLGNT/tree/d7f35adca9ec410e1d1499c63b4dd989d76c8d4d/data",
+    "accessScope": "selected-excerpt",
+    "location": "Selected verses in Mark 6 and 9, Luke 9–10, John 14 and 20, Romans 15, Galatians 3, 1 Corinthians 12–14 and 2 Corinthians 12. Printed-edition note for Mark 9:29.",
+    "note": "Pinned Greek text and edition note inspected."
+  },
+  {
+    "id": "klutz-2004-luke-exorcism",
+    "type": "academic-book",
+    "author": "Todd Klutz",
+    "title": "Discipleship and the Exorcism in Luke 9.37–43a",
+    "publisher": "Cambridge University Press, The Exorcism Stories in Luke-Acts, pp. 152–206",
+    "year": 2004,
+    "url": "https://doi.org/10.1017/CBO9780511488030.004",
+    "accessScope": "publisher-abstract-only",
+    "location": "Publisher chapter summary.",
+    "note": "Distinguishes the narrative presentations in the three Synoptics and emphasizes reading the episode within Luke’s surrounding narrative."
+  },
+  {
+    "id": "keener-2003-john-works",
+    "type": "academic-book",
+    "author": "Craig S. Keener",
+    "title": "The Gospel of John: A Commentary",
+    "publisher": "Hendrickson Publishers",
+    "year": 2003,
+    "url": "https://azbyka.ru/otechnik/world/the-gospel-of-john/28_32",
+    "accessScope": "selected-excerpt",
+    "location": "Commentary on John 14:12–14, section on disciples doing the same works.",
+    "note": "Discusses miraculous works in context and different senses in which the followers’ works could be greater."
+  },
+  {
+    "id": "kostenberger-1995-greater-works",
+    "type": "peer-reviewed-article",
+    "author": "Andreas J. Köstenberger",
+    "title": "The “Greater Works” of the Believer according to John 14:12",
+    "publisher": "Didaskalia 6, 36–45",
+    "year": 1995,
+    "url": "https://www.christianstudylibrary.org/link/john-1412-greater-works-believer",
+    "accessScope": "selected-excerpt",
+    "location": "Introduction and conclusions in the later Studies in John and Gender reprinting, consulted online.",
+    "note": "Reads the promise as the exalted Christ acting through believers after his earthly mission."
+  },
+  {
+    "id": "massmann-2024-strength-weakness",
+    "type": "peer-reviewed-article",
+    "author": "Alexander Massmann",
+    "title": "Fleshing Out the Strength of Weakness: Intercorporeality in the Theological Discourse on Disability",
+    "publisher": "Harvard Theological Review 117(2), 391–416",
+    "year": 2024,
+    "url": "https://doi.org/10.1017/S0017816024000063",
+    "accessScope": "selected-excerpt",
+    "location": "Discussion of gifts, weakness and mutual contribution in 1 Corinthians 12–14.",
+    "note": "Examines the relation between Paul’s emphasis on acts of power, body membership and upbuilding."
+  },
+  {
+    "id": "white-1992-gifts-duration",
+    "type": "peer-reviewed-article",
+    "author": "R. Fowler White",
+    "title": "Richard Gaffin and Wayne Grudem on 1 Cor 13:10: A Comparison of Cessationist and Noncessationist Argumentation",
+    "publisher": "Journal of the Evangelical Theological Society 35(2), 173–181",
+    "year": 1992,
+    "url": "https://etsjets.org/wp-content/uploads/2010/07/files_JETS-PDFs_35_35-2_JETS_35-2_173-181_White.pdf",
+    "accessScope": "selected-excerpt",
+    "location": "Opening, pp. 174–175 and 180–181.",
+    "note": "Compares Gaffin and Grudem from a position sympathetic to Gaffin. Used for the contrast as White presents it."
+  },
+  {
+    "id": "mcdougall-2003-gifts-cessation",
+    "type": "peer-reviewed-article",
+    "author": "Donald G. McDougall",
+    "title": "Cessationism in 1 Cor 13:8–12",
+    "publisher": "The Master’s Seminary Journal 14(2), 177–213",
+    "year": 2003,
+    "url": "https://tyndale.tms.edu/wp-content/uploads/2021/09/tmsj14g.pdf",
+    "accessScope": "selected-excerpt",
+    "location": "Opening summary of the church-maturation reading.",
+    "note": "Argues that completeness refers to the church maturing."
+  },
+  {
+    "id": "chrysostom-homily29-gifts",
+    "type": "primary-edition",
+    "author": "John Chrysostom",
+    "title": "Homily 29 on First Corinthians",
+    "publisher": "New Advent",
+    "year": null,
+    "url": "https://www.newadvent.org/fathers/220129.htm",
+    "accessScope": "selected-excerpt",
+    "location": "Opening on 1 Corinthians 12:1–2 in the linked English translation.",
+    "note": "Describes early gifts and says practices mentioned in the passage had ceased by his day."
+  },
+  {
+    "id": "augustine-city22-miracles",
+    "type": "primary-edition",
+    "author": "Augustine of Hippo",
+    "title": "City of God, Book 22, Chapter 8",
+    "publisher": "Fordham University Internet History Sourcebooks Project",
+    "year": null,
+    "url": "https://sourcebooks.fordham.edu/source/augustine-cityofgod-22-9-10.asp",
+    "accessScope": "selected-excerpt",
+    "location": "Opening argument and selected healing reports in chapter 8, English translation.",
+    "note": "Records reports Augustine interprets as miracles in his own time."
   }
 ]

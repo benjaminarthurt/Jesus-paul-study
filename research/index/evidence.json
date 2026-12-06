@@ -1492,39 +1492,92 @@
   {
     "id": "spiritual-gifts-and-miracles-distributed",
     "comparisonId": "spiritual-gifts-and-miracles",
-    "title": "Distributed spiritual activity",
+    "title": "Authority delegated in mission and gifts distributed in assembly",
     "kind": "textual-observation",
     "assessment": "agreement",
     "status": "draft",
     "passageIds": [
       "lk-09-01-06",
-      "1co-12-04-31"
+      "lk-09-49-50",
+      "lk-10-17-20",
+      "1co-12-04-31",
+      "ro-15-14-24"
     ],
     "sourceIds": [
-      "web-protestant-66"
+      "web-protestant-66",
+      "sblgnt-gifts-healing-signs",
+      "massmann-2024-strength-weakness"
     ],
-    "observation": "Luke depicts authority granted to disciples; Paul describes diverse gifts among community members.",
-    "alternateReading": "Mission authority and assembly gifts need not refer to identical phenomena.",
-    "limitation": "Narrative reports and community instructions have different evidential functions."
+    "observation": "Luke describes authority delegated by Jesus and activity in his name outside the disciples’ group. Paul describes healing among gifts distributed for common benefit and reports signs in his own mission.",
+    "alternateReading": "Luke’s commission names a set of envoys. Paul’s body image addresses many different roles and activities within an assembly.",
+    "limitation": "The shared pattern does not establish a common list of gifts, identical responsibilities, or historical dependence."
   },
   {
     "id": "spiritual-gifts-and-miracles-limits",
     "comparisonId": "spiritual-gifts-and-miracles",
-    "title": "Limits and priorities of gifts",
+    "title": "The limits of commission and the use of gifts",
     "kind": "textual-observation",
     "assessment": "interpretation-dependent",
     "status": "draft",
     "passageIds": [
       "lk-09-37-43",
+      "mk-09-14-29",
+      "2co-12-01-10",
+      "1co-13-01-13",
+      "1co-14-01-25",
+      "1co-14-26-40"
+    ],
+    "sourceIds": [
+      "web-protestant-66",
+      "sblgnt-gifts-healing-signs",
+      "klutz-2004-luke-exorcism",
+      "massmann-2024-strength-weakness"
+    ],
+    "observation": "Luke and Mark narrate a failed exorcism by the disciples. Paul recounts an unanswered request for relief and makes love and upbuilding conditions for beneficial assembly conduct.",
+    "alternateReading": "Mark addresses prayer in the private follow-up. Paul regulates how speech gifts function in a gathering; his thorn appears in a separate argument about power in weakness.",
+    "limitation": "The passages give no general explanation of failed healing, and the wording of Mark 9:29 varies across editions."
+  },
+  {
+    "id": "spiritual-gifts-and-miracles-greater-works",
+    "comparisonId": "spiritual-gifts-and-miracles",
+    "title": "Greater works and Jesus’ departure",
+    "kind": "textual-observation",
+    "assessment": "interpretation-dependent",
+    "status": "draft",
+    "passageIds": [
+      "jn-14-01-14",
+      "jn-20-30-31"
+    ],
+    "sourceIds": [
+      "web-protestant-66",
+      "sblgnt-gifts-healing-signs",
+      "keener-2003-john-works",
+      "kostenberger-1995-greater-works"
+    ],
+    "observation": "John 14:12 says believers will do Jesus’ works and greater works because he goes to the Father.",
+    "alternateReading": "Keener gives weight to miraculous signs. Köstenberger emphasizes the exalted Christ’s work through believers after Jesus’ earthly mission.",
+    "limitation": "The farewell speech does not name particular works or define the measure of greater."
+  },
+  {
+    "id": "spiritual-gifts-and-miracles-duration",
+    "comparisonId": "spiritual-gifts-and-miracles",
+    "title": "Partial knowledge, completeness, and the duration of gifts",
+    "kind": "textual-observation",
+    "assessment": "interpretation-dependent",
+    "status": "draft",
+    "passageIds": [
       "1co-13-01-13",
       "1co-14-26-40"
     ],
     "sourceIds": [
-      "web-protestant-66"
+      "web-protestant-66",
+      "sblgnt-gifts-healing-signs",
+      "white-1992-gifts-duration",
+      "mcdougall-2003-gifts-cessation"
     ],
-    "observation": "Luke narrates disciples' inability to heal; Paul prioritizes love and regulates assembly contributions.",
-    "alternateReading": "The passages address different limitations rather than a unified theory of miracles.",
-    "limitation": "They do not establish guaranteed healing or settle the duration of spiritual gifts."
+    "observation": "Paul contrasts love with gifts that end, and partial knowledge with what will be complete. He gives instructions for the gifts practiced in Corinth.",
+    "alternateReading": "A reading that locates completeness at Christ’s return can still differ on whether Paul dates the end of each gift. A different reading locates completeness in the maturation of the church.",
+    "limitation": "The timetable for each gift, including healings, is not specified in these passages."
   },
   {
     "id": "truthfulness-and-oaths-solemn-appeals",
