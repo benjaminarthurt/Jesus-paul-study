@@ -2237,5 +2237,89 @@
     "accessScope": "selected-excerpt",
     "location": "Opening argument and selected healing reports in chapter 8, English translation.",
     "note": "Records reports Augustine interprets as miracles in his own time."
+  },
+  {
+    "id": "sblgnt-prayer-sexual-ethics",
+    "type": "primary-edition",
+    "author": "Michael W. Holmes, editor",
+    "title": "SBL Greek New Testament",
+    "publisher": "Society of Biblical Literature and Logos Bible Software",
+    "year": 2010,
+    "url": "https://github.com/LogosBible/SBLGNT/tree/d7f35adca9ec410e1d1499c63b4dd989d76c8d4d/data",
+    "accessScope": "selected-excerpt",
+    "location": "Selected passages in Matthew 5–6, 18–19, Mark 10–11, Luke 11 and 18, 1 Corinthians 5–7, 11 and 14, Philippians 4, and 1 Thessalonians 4–5. Edition notes at Matthew 6:1 and 6:13, Luke 11:2 and 11:4, and Mark 11:25–26.",
+    "note": "Greek wording and printed-edition notes inspected."
+  },
+  {
+    "id": "gavin-2024-lords-prayer",
+    "type": "scholarly-overview",
+    "author": "John Gavin",
+    "title": "The Lord’s Prayer",
+    "publisher": "St Andrews Encyclopaedia of Theology",
+    "year": 2024,
+    "url": "https://www.saet.ac.uk/Christianity/TheLordsPrayer",
+    "accessScope": "selected-excerpt",
+    "location": "Section 2 on the biblical forms and early versions.",
+    "note": "Distinguishes the Matthean and Lukan forms and discusses transmission and liturgical reception."
+  },
+  {
+    "id": "didache-prayer-8",
+    "type": "primary-edition",
+    "author": "Anonymous",
+    "title": "Didache, chapter 8",
+    "publisher": "BibliaTheo, Roberts–Donaldson English translation",
+    "year": null,
+    "url": "https://www.bibliatheo.com/texts/the-didache/the-didache-the-lord-s-teaching-through-the-twelve-apostles-to-the-nations/8",
+    "accessScope": "selected-excerpt",
+    "location": "Chapter 8, verses 1–3.",
+    "note": "Early reception of the model prayer in a text prescribing three daily recitations."
+  },
+  {
+    "id": "net-mark-11-26-forgiveness",
+    "type": "primary-edition",
+    "author": "Biblical Studies Press",
+    "title": "New English Translation, Mark 11:25–26",
+    "publisher": "Biblical Studies Press",
+    "year": null,
+    "url": "https://www.biblegateway.com/passage/?search=Mark+11%3A25-26&version=NET",
+    "accessScope": "selected-excerpt",
+    "location": "Textual note to Mark 11:25 about the additional verse.",
+    "note": "Summarizes support across witnesses and proposes assimilation to Matthew 6:15."
+  },
+  {
+    "id": "fisk-1996-body-violation",
+    "type": "peer-reviewed-article",
+    "author": "Bruce N. Fisk",
+    "title": "ΠΟΡΝΕΥΕΙΝ As Body Violation: The Unique Nature of Sexual Sin in 1 Corinthians 6.18",
+    "publisher": "New Testament Studies 42(4), 540–558",
+    "year": 1996,
+    "url": "https://doi.org/10.1017/S002868850002141X",
+    "accessScope": "selected-excerpt",
+    "location": "Publisher extract introducing the alternative interpretations of 1 Corinthians 6:18.",
+    "note": "Distinguishes treating 6:18b as a Corinthian slogan from taking the whole verse as Paul’s own argument."
+  },
+  {
+    "id": "piotrowski-johnson-2022-corporate-temple",
+    "type": "peer-reviewed-article",
+    "author": "Nicholas G. Piotrowski with Ryan Johnson",
+    "title": "One Spirit, One Body, One Temple: Paul’s Corporate Temple Language in 1 Corinthians 6",
+    "publisher": "Journal of the Evangelical Theological Society 65(4), 733–752",
+    "year": 2022,
+    "url": "https://etsjets.org/wp-content/uploads/JETS_65.4_733-52_PiotrowskiJohnson.pdf",
+    "accessScope": "selected-excerpt",
+    "location": "Abstract and initial grammatical discussion, pp. 733–735.",
+    "note": "Argues that the temple in 6:19 is the corporate body of Christ."
+  },
+  {
+    "id": "smith-2001-own-vessel",
+    "type": "peer-reviewed-article",
+    "author": "Jay E. Smith",
+    "title": "1 Thessalonians 4:4: Breaking the Impasse",
+    "publisher": "Bulletin for Biblical Research 11(1)",
+    "year": 2001,
+    "url": "https://www.galaxie.com/article/bbr11-1-04",
+    "accessScope": "selected-excerpt",
+    "location": "Publisher-hosted abstract and opening discussion.",
+    "note": "Surveys wife and body readings of “vessel” and argues for a reading about bodily control, possibly more specifically a sexual referent."
   }
 ]

@@ -967,15 +967,42 @@
     "status": "draft",
     "passageIds": [
       "mt-06-05-15",
+      "mt-18-15-20",
       "php-04-04-07",
-      "1co-11-02-16"
+      "1co-11-02-16",
+      "1co-14-01-25"
     ],
     "sourceIds": [
-      "web-protestant-66"
+      "web-protestant-66",
+      "sblgnt-prayer-sexual-ethics",
+      "gavin-2024-lords-prayer"
     ],
-    "observation": "Matthew criticizes prayer for recognition; Paul encourages prayer and regulates assembly conduct.",
-    "alternateReading": "Private prayer instructions may be read more strictly than a critique of motivation.",
-    "limitation": "Neither text directly addresses modern state-sponsored religious practice."
+    "observation": "Matthew criticizes praying to be seen, directs private prayer, and elsewhere envisages shared petition. Paul asks whether a hearer can understand a prayer and say Amen.",
+    "alternateReading": "The singular command in Matthew 6:6 gives private prayer concrete force. The collective petitions in 6:9–13 alone do not specify a setting.",
+    "limitation": "The texts address different situations. They do not establish Paul’s dependence on a particular wording of the Gospel prayer."
+  },
+  {
+    "id": "prayer-and-religious-practice-persistence",
+    "comparisonId": "prayer-and-religious-practice",
+    "title": "Persistence and trusting in many words",
+    "kind": "textual-observation",
+    "assessment": "agreement",
+    "status": "draft",
+    "passageIds": [
+      "mt-06-05-15",
+      "lk-11-01-13",
+      "lk-18-01-08",
+      "1th-05-12-22"
+    ],
+    "sourceIds": [
+      "web-protestant-66",
+      "sblgnt-prayer-sexual-ethics",
+      "gavin-2024-lords-prayer",
+      "didache-prayer-8"
+    ],
+    "observation": "Matthew criticizes the assumption that many words secure an answer. Luke commends persistence and Paul calls for continuing prayer. The Didache supplies one early example of a repeated form.",
+    "alternateReading": "A reading that restricts repeated wording must account for Matthew’s explanation of the fault in 6:7 and distinguish the later Didache prescription.",
+    "limitation": "The evidence does not establish the frequency or exact wording expected of Jesus’ earliest followers."
   },
   {
     "id": "slavery-and-social-status-equality",
@@ -1169,39 +1196,67 @@
   {
     "id": "sexual-ethics-conduct",
     "comparisonId": "sexual-ethics",
-    "title": "Sexual conduct and discipleship",
+    "title": "Deliberate desire and the body’s allegiance",
     "kind": "textual-observation",
     "assessment": "agreement",
     "status": "draft",
     "passageIds": [
       "mt-05-21-48",
-      "1co-06-12-20"
+      "1co-06-12-20",
+      "1th-04-01-08"
     ],
     "sourceIds": [
-      "web-protestant-66"
+      "web-protestant-66",
+      "sblgnt-prayer-sexual-ethics",
+      "fisk-1996-body-violation",
+      "piotrowski-johnson-2022-corporate-temple",
+      "smith-2001-own-vessel"
     ],
-    "observation": "Matthew addresses adultery and desire; Paul grounds sexual conduct in bodily belonging to Christ.",
-    "alternateReading": "The passages address distinct acts and ethical rationales rather than identical rules.",
-    "limitation": "Ancient sexual terminology does not map automatically onto modern categories."
+    "observation": "Matthew links adultery in the heart to looking with desire. Paul treats sexual conduct in relation to bodily belonging and elsewhere warns against passion of desire.",
+    "alternateReading": "Paul’s temple metaphor can be read in terms of the individual body or the assembled body of Christ. The word for vessel in 1 Thessalonians is also contested.",
+    "limitation": "The particular acts and disputed terms require separate arguments before general application."
   },
   {
     "id": "sexual-ethics-scope",
     "comparisonId": "sexual-ethics",
-    "title": "Specific communal rules",
+    "title": "Assembly discipline and household obligations",
     "kind": "textual-observation",
     "assessment": "interpretation-dependent",
     "status": "draft",
     "passageIds": [
+      "mt-19-01-12",
       "mk-10-02-12",
       "1co-05-01-13",
+      "1co-07-01-09",
       "1co-07-10-16"
     ],
     "sourceIds": [
-      "web-protestant-66"
+      "web-protestant-66",
+      "sblgnt-prayer-sexual-ethics"
     ],
-    "observation": "Mark addresses divorce and remarriage; Paul treats misconduct and mixed-belief marriages.",
-    "alternateReading": "Paul may extend rather than contradict earlier teaching when addressing new cases.",
-    "limitation": "Silence in a Gospel passage cannot establish opposition to a Pauline rule."
+    "observation": "Mark and Matthew address divorce. First Corinthians 5 addresses a man who has his father’s wife, and chapter 7 addresses reciprocal marital obligations and mixed-belief marriages.",
+    "alternateReading": "Paul distinguishes the command he attributes to the Lord from his own guidance on a case outside the stated scope of the Gospel controversy.",
+    "limitation": "The disputed implications of Matthew’s exception and 1 Corinthians 7:15 require further argument."
+  },
+  {
+    "id": "sexual-ethics-one-flesh",
+    "comparisonId": "sexual-ethics",
+    "title": "Genesis 2:24 applied to different cases",
+    "kind": "textual-observation",
+    "assessment": "interpretation-dependent",
+    "status": "draft",
+    "passageIds": [
+      "mt-19-01-12",
+      "mk-10-02-12",
+      "1co-06-12-20"
+    ],
+    "sourceIds": [
+      "web-protestant-66",
+      "sblgnt-prayer-sexual-ethics"
+    ],
+    "observation": "Matthew and Mark cite the one-flesh phrase in a divorce debate. Paul uses it to explain the bodily union involved in sex with a prostitute.",
+    "alternateReading": "The shared wording can reflect independent uses of Genesis 2:24 in different arguments.",
+    "limitation": "The comparison does not identify a transmission route or establish a shared rule for the different cases."
   },
   {
     "id": "suffering-and-persecution-endurance",
