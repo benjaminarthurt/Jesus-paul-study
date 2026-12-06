@@ -877,34 +877,41 @@
     "status": "draft",
     "passageIds": [
       "mk-10-35-45",
+      "lk-22-24-38",
+      "jn-13-01-17",
       "php-02-01-11",
-      "phm-01-08-21"
+      "2co-01-12-24"
     ],
     "sourceIds": [
-      "web-protestant-66"
+      "web-protestant-66",
+      "sblgnt-service-status-support",
+      "smit-2018-mark-service"
     ],
-    "observation": "Mark rejects domination among disciples; Philippians commends humility and Philemon favors appeal.",
-    "alternateReading": "Paul's appeal can still carry substantial social pressure.",
-    "limitation": "Rhetorical claims of voluntary action do not prove absence of coercion."
+    "observation": "Mark and Luke associate greatness or leadership with serving. In John, Jesus washes feet as Teacher and Lord. Paul urges humility and disavows lording it over others’ faith.",
+    "alternateReading": "Jesus’ examples and Paul’s disavowal can describe how someone exercises authority while retaining a recognized role.",
+    "limitation": "The shared lordship vocabulary in Luke and 2 Corinthians supports a textual comparison. Dependence and later institutional application remain open."
   },
   {
     "id": "leadership-and-authority-disciplinary-power",
     "comparisonId": "leadership-and-authority",
-    "title": "Authority and institutional power",
+    "title": "Voluntary appeal and disciplinary authority",
     "kind": "textual-observation",
     "assessment": "interpretation-dependent",
     "status": "draft",
     "passageIds": [
       "mt-23-01-12",
       "1co-05-01-13",
-      "1th-05-12-22"
+      "1th-05-12-22",
+      "phm-01-08-21"
     ],
     "sourceIds": [
-      "web-protestant-66"
+      "web-protestant-66",
+      "sblgnt-service-status-support",
+      "elliott-2011-philemon-power"
     ],
-    "observation": "Matthew criticizes status seeking while Paul exercises disciplinary authority and recognizes leaders.",
-    "alternateReading": "Authority exercised as service need not conflict with the rejection of domination.",
-    "limitation": "Ancient assembly roles cannot be equated directly with modern clergy offices."
+    "observation": "Paul issues a disciplinary directive in 1 Corinthians 5. In Philemon he asks for voluntary agreement and anticipates obedience.",
+    "alternateReading": "Paul expresses a preference for consent. Elliott reads the tact of the appeal as also applying social pressure.",
+    "limitation": "The letter supplies Paul's appeal but leaves the recipients’ response and the precise scope of his expectation unstated."
   },
   {
     "id": "mission-and-gentile-inclusion-scope",
@@ -1567,16 +1574,20 @@
     "status": "draft",
     "kind": "textual-observation",
     "assessment": "agreement",
-    "title": "Luke reverses seating-related honor",
-    "observation": "Luke reverses seating-related honor; Philippians urges regard for others and invokes Christ's humility.",
-    "alternateReading": "The meal illustration and Christological example operate in different social settings.",
-    "limitation": "Neither passage alone resolves the legitimacy of formal leadership positions.",
+    "title": "Honor at the table and Christ’s self-humbling",
+    "observation": "Luke reverses rank among guests and directs the host to invite people who cannot repay. Philippians uses Christ’s self-humbling and God’s exaltation of him in an appeal against rivalry.",
+    "alternateReading": "Choosing a lower seat can be read as prudence. The reversal saying and the ensuing instruction to the host broaden the challenge to status and reciprocity.",
+    "limitation": "The texts use different settings and grounds for their appeals. The literary origin and genre of Philippians 2:6–11 remain debated.",
     "passageIds": [
       "lk-14-07-11",
+      "lk-14-12-14",
       "php-02-01-11"
     ],
     "sourceIds": [
-      "web-protestant-66"
+      "web-protestant-66",
+      "sblgnt-service-status-support",
+      "solevag-kartzow-2023-luke-meal",
+      "martin-nash-2015-philippians-hymnos"
     ]
   },
   {
@@ -1755,21 +1766,46 @@
     ]
   },
   {
+    "id": "work-and-material-support-local-and-outside-aid",
+    "comparisonId": "work-and-material-support",
+    "status": "draft",
+    "kind": "textual-observation",
+    "assessment": "interpretation-dependent",
+    "title": "Preaching without charge and receiving gifts",
+    "observation": "Paul says he forwent support in Corinth and took assistance from other assemblies. Philippians names gifts from the Philippians on several occasions.",
+    "alternateReading": "Lohr explains Paul’s Corinthian practice through social identification and patronage. Schellenberg questions whether an actual Corinthian offer was refused.",
+    "limitation": "Neither local nonpayment nor outside giving establishes a specific Corinthian offer, or a universal rule for paying teachers.",
+    "passageIds": [
+      "1co-09-01-18",
+      "1co-09-19-27",
+      "2co-11-01-15",
+      "php-04-10-20"
+    ],
+    "sourceIds": [
+      "web-protestant-66",
+      "sblgnt-service-status-support",
+      "lohr-2007-paul-tentmaking",
+      "schellenberg-2018-corinthian-support"
+    ]
+  },
+  {
     "id": "work-and-material-support-livelihood",
     "comparisonId": "work-and-material-support",
     "status": "draft",
     "kind": "textual-observation",
     "assessment": "interpretation-dependent",
     "title": "Luke directs attention away from anxiety over material needs",
-    "observation": "Luke directs attention away from anxiety over material needs; Paul urges quiet living and work.",
-    "alternateReading": "Trust in divine care need not prohibit productive work or planning.",
-    "limitation": "The relationship between mission circumstances and ordinary livelihood remains contextual.",
+    "observation": "Luke addresses material anxiety and directs disciples to give. First Thessalonians urges ordinary work and recalls the missionaries’ labor to avoid burdening the hearers.",
+    "alternateReading": "The statements about trust and material needs, communal livelihood and financing itinerant work answer different questions.",
+    "limitation": "The texts do not specify one funding arrangement for both household livelihood and mission.",
     "passageIds": [
       "lk-12-22-34",
+      "1th-02-01-12",
       "1th-04-09-12"
     ],
     "sourceIds": [
-      "web-protestant-66"
+      "web-protestant-66",
+      "sblgnt-service-status-support"
     ]
   },
   {

@@ -24,3 +24,7 @@ The Greek comparison below addresses the wording. The transmission of the tradit
 ## Greek wording checked November 29, 2026
 
 Matthew and Luke use a common formulation about a worker's worth, with different nouns for what is due. In Matthew the worker deserves food. In Luke the worker deserves pay, in an instruction permitting meals with the host. Paul's wording gives a livelihood to those who proclaim the gospel. The grammatical subject of the reported directive is the Lord. Paul resumes speaking about his own conduct immediately afterward. These forms support comparison of the entitlement while leaving the wording of any earlier oral tradition uncertain. The displayed SBLGNT passages were inspected alongside the English texts. [Matthew 10](/sources/#source-sblgnt-mission-matt10) · [Luke 10](/sources/#source-sblgnt-mission-luke10) · [1 Corinthians 9](/sources/#source-sblgnt-mission-1cor9) · [Comparative assessment](/comparisons/work-and-material-support/)
+
+## Follow-up collation, December 6, 2026
+
+Philippians 4:15–18 identifies the Philippians as donors, including more than one gift sent while Paul was in Thessalonica. In 2 Corinthians 11:7–9, other assemblies supply his needs while the Corinthians hear the message free of charge. These passages give concrete cases of gifts and local nonpayment. They leave uncertain which gifts, if any, are shared between the accounts and whether Corinth actually made an offer that Paul turned down. [Service, social status, and mission support](/research-reviews/service-status-and-support-collation/)
