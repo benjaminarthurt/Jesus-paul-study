@@ -1889,5 +1889,65 @@
     "url": "https://indieskriflig.org.za/index.php/skriflig/article/view/3216",
     "note": "Discusses the beatitude’s reversal of honor for persecuted followers and distinguishes it from valuing persecution itself.",
     "accessScope": "publisher-abstract-only"
+  },
+  {
+    "id": "sblgnt-mission-and-belonging",
+    "type": "primary-edition",
+    "author": "Michael W. Holmes, editor",
+    "title": "The Greek New Testament: SBL Edition and apparatus",
+    "publisher": "Society of Biblical Literature and Logos Bible Software",
+    "year": 2010,
+    "location": "Selected verses in Matthew 10, 12, 15 and 28; Mark 2, 7 and 9; Luke 9–11; John 4, 10 and 14; Galatians 2–3; Romans 3, 11 and 15; 1 Corinthians 5 and 10; 1 Thessalonians 1 and 4.",
+    "url": "https://github.com/LogosBible/SBLGNT/tree/d7f35adca9ec410e1d1499c63b4dd989d76c8d4d/data",
+    "accessScope": "selected-excerpt",
+    "note": "Checked speaker roles, mission vocabulary, table and worship distinctions, and the printed-edition differences at Mark 9:40 and Luke 9:50."
+  },
+  {
+    "id": "vine-2020-canaanite",
+    "type": "peer-reviewed-article",
+    "author": "Cedric Vine",
+    "title": "Repatriating the Canaanite Woman in the Gospel of Matthew",
+    "publisher": "Andrews University Seminary Studies 58(1), 7–32",
+    "year": 2020,
+    "location": "Opening comparison of Mark and Matthew and the author’s narrative thesis.",
+    "url": "https://digitalcommons.andrews.edu/auss/vol58/iss1/3/",
+    "accessScope": "selected-excerpt",
+    "note": "Argues that Matthew’s choice of Canaanite forms part of a wider narrative strategy concerning Israel and the nations."
+  },
+  {
+    "id": "nabre-matthew28-nations",
+    "type": "primary-edition",
+    "author": "Confraternity of Christian Doctrine",
+    "title": "New American Bible, Revised Edition, Matthew 28",
+    "publisher": "United States Conference of Catholic Bishops",
+    "year": 2011,
+    "location": "Translation and note at 28:19.",
+    "url": "https://bible.usccb.org/bible/matthew/28",
+    "accessScope": "selected-excerpt",
+    "note": "The note gives both the Gentile-nations reading and the broader reading which includes Jews."
+  },
+  {
+    "id": "wallis-2021-john14",
+    "type": "peer-reviewed-article",
+    "author": "Ian Wallis",
+    "title": "Difficult text: John 14.6 – is Jesus the only way?",
+    "publisher": "Theology 124(5)",
+    "year": 2021,
+    "location": "Argument about the Logos as the subject of the saying and concluding implications.",
+    "url": "https://doi.org/10.1177/0040571X211043174",
+    "accessScope": "selected-excerpt",
+    "note": "Reads the saying in light of the divine Logos incarnate in Jesus and considers the breadth of that mediation."
+  },
+  {
+    "id": "fotopoulos-2003-corinth-food",
+    "type": "academic-book",
+    "author": "John Fotopoulos",
+    "title": "Food Offered to Idols in Roman Corinth",
+    "publisher": "Mohr Siebeck, Wissenschaftliche Untersuchungen zum Neuen Testament 2/151",
+    "year": 2003,
+    "location": "Publisher summary.",
+    "url": "https://www.mohrsiebeck.com/en/book/food-offered-to-idols-in-roman-corinth-9783161574801/",
+    "accessScope": "publisher-abstract-only",
+    "note": "Identifies temple dining as Paul’s main concern and differentiates markets and private invitations."
   }
 ]
